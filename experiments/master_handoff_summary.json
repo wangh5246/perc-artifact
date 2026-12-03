@@ -1,0 +1,2021 @@
+{
+  "extrapolated_pi4_numbers": 0,
+  "frozen_immutability_verified": true,
+  "frozen_locks_audit": {
+    "drifted_count": 0,
+    "frozen_immutability_verified": true,
+    "lock_file": "<redacted-path>",
+    "lock_file_sha256": "ef35ce66f09c97f7fb0ec0bfdffcb7e749367dacaa00278cae8765bc9ca8c0a2",
+    "locked_files_total": 76,
+    "verified_unchanged": 76
+  },
+  "ready_for_phase2_manuscript": true,
+  "schema": "perc.unified.master_handoff.v1",
+  "status": "unified_PHASE1_HANDOFF_VERIFIED_OK",
+  "stream1_circuits": {
+    "active_relations_total": 20,
+    "binary_r1cs_raw_and_padded_qap_full_rank_zero_intersection_20_of_20": true,
+    "binary_zkey_distinct_20_of_20": true,
+    "frozen_relations": 12,
+    "live_snarkjs_sample_proofs_verified": 14,
+    "max_new_fft_power": 17,
+    "negative_soundness_tests_rejected": 20,
+    "new_8_v6_pool_relations": {
+      "rome_pool_dispute_close_lu_unified": {
+        "fft_power": 17,
+        "final_zkey_mib": 60.82,
+        "final_zkey_sha256": "1e34055b6b6e5591895aa40e08fe10ec8809bd0be7bb5b91c3179040d02a3baa",
+        "n_public": 13,
+        "o1_constraints": 122580,
+        "o2_constraints": 99737,
+        "raw_and_padded_qap_rank": 14,
+        "vkey_sha256": "5c747b15cc65bfcb0903c1f965ada7f23c1d75b5fb1a4372fdf1beaeed7ec9be"
+      },
+      "rome_pool_fast_close_unified": {
+        "fft_power": 15,
+        "final_zkey_mib": 20.79,
+        "final_zkey_sha256": "3a4f5a45e8a6100056e38ebfa09bb72975787f39af0dfc7ae747066158ddfab3",
+        "n_public": 13,
+        "o1_constraints": 48022,
+        "o2_constraints": 19366,
+        "raw_and_padded_qap_rank": 14,
+        "vkey_sha256": "79b0310be2ad00046c2c9d5860482ad2ba081bd62bccf3d40d32248a8d038b9f"
+      },
+      "rome_pool_tier1_update_unified": {
+        "fft_power": 15,
+        "final_zkey_mib": 27.82,
+        "final_zkey_sha256": "92b77960d39fdd71f12ff2e552ebe21ae5170c9cbec52474e852c284c455602c",
+        "n_public": 13,
+        "o1_constraints": 67389,
+        "o2_constraints": 26355,
+        "raw_and_padded_qap_rank": 14,
+        "vkey_sha256": "e1213ababa3b76f27e894bab7c4b9666c44f5bb59176fe10b92eb5194dad15d1"
+      },
+      "rome_pool_tier2_update_unified": {
+        "fft_power": 17,
+        "final_zkey_mib": 66.88,
+        "final_zkey_sha256": "b8a44cc303e2bf0b23a2a3cd1da6abf3dc58edafe72a12f0b22eabe95bfe3d3d",
+        "n_public": 13,
+        "o1_constraints": 140354,
+        "o2_constraints": 104939,
+        "raw_and_padded_qap_rank": 14,
+        "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3"
+      },
+      "taiwan_pool_dispute_close_lu_unified": {
+        "fft_power": 14,
+        "final_zkey_mib": 10.75,
+        "final_zkey_sha256": "5ae7aa75b1817961f485b2bfce21837b0c57d318496d1033411b4de0258e8de6",
+        "n_public": 14,
+        "o1_constraints": 25870,
+        "o2_constraints": 15765,
+        "raw_and_padded_qap_rank": 15,
+        "vkey_sha256": "8993b1c47850032f6b2565b397270c40b754f928a028a9636f9ed044dcb954fc"
+      },
+      "taiwan_pool_fast_close_unified": {
+        "fft_power": 14,
+        "final_zkey_mib": 15.87,
+        "final_zkey_sha256": "0bb0d4794049b0d0b7c2328e427ce84ce98e8788a16e23d60e0508df6d06a3b3",
+        "n_public": 14,
+        "o1_constraints": 36147,
+        "o2_constraints": 15966,
+        "raw_and_padded_qap_rank": 15,
+        "vkey_sha256": "aff765a88a124585ac475842bcebd46e09137424cb0d420dcb33ba076a6af090"
+      },
+      "taiwan_pool_tier1_update_unified": {
+        "fft_power": 15,
+        "final_zkey_mib": 19.25,
+        "final_zkey_sha256": "f873bd4e237ca390694b95f7addbb6c8d7d4919faca0823f400a440937f9aa76",
+        "n_public": 14,
+        "o1_constraints": 44813,
+        "o2_constraints": 19457,
+        "raw_and_padded_qap_rank": 15,
+        "vkey_sha256": "3715d1e439d559843b4338c5ddb0f0b181c95d5a36827009055dad3df5173137"
+      },
+      "taiwan_pool_tier2_update_unified": {
+        "fft_power": 15,
+        "final_zkey_mib": 13.72,
+        "final_zkey_sha256": "6e22fc1b4ab3202050399c8b9b4afd5e32511702bbfa3a0043e6e8aa4ba3cbf2",
+        "n_public": 14,
+        "o1_constraints": 33524,
+        "o2_constraints": 18390,
+        "raw_and_padded_qap_rank": 15,
+        "vkey_sha256": "f30682d9b6780e638e0a978f86817dd1a81d2f6c51fa91be46a3a9b0a42a919c"
+      }
+    },
+    "new_unified_v6_pool_relations": 8,
+    "pairwise_distinct_crs_20_of_20": true,
+    "receipt_path": "<redacted-path>",
+    "receipt_sha256": "71512df0d25586763e15a77876a99ea5f36b07717671a9a66436c4e2beebbb37",
+    "unified_state_schema": {
+      "arity": 11,
+      "domains": {
+        "rome_dual_frontier_pack": 205802,
+        "rome_state": 205104,
+        "rome_terminal": 205401,
+        "taiwan_dual_frontier_pack": 206802,
+        "taiwan_state": 206104,
+        "taiwan_terminal": 206401
+      },
+      "dual_frontier_packing": {
+        "rome": "PackDualFrontier396: 6 vertices/word (37b/vertex: live + 2*fMin + 2^19*fMax) x 66 words -> 5x Poseidon(16) (last padded with 14 zeros) -> Poseidon(6)(205802, h[0..4])",
+        "taiwan": "PackDualFrontier65: 8 vertices/word (31b/vertex: live + 2*fMin + 2^16*fMax) x 9 words -> Poseidon(10)(206802, words[0..8])"
+      },
+      "fields": [
+        "DOM",
+        "identity",
+        "revision",
+        "mask",
+        "count",
+        "upper",
+        "refund",
+        "blinding",
+        "salt",
+        "checkpoint",
+        "dualFrontierCommit"
+      ],
+      "genesis_dual_frontier": "fMin[entry]=0, fMax[entry]=0, live[entry]=1 (all other vertices 0)",
+      "hash": "Poseidon(11)",
+      "public_wire_layouts": {
+        "rome_pool_close (13 wires)": {
+          "0": "relTag",
+          "1": "sid",
+          "10": "refundDelta",
+          "11": "lowerBound",
+          "12": "disputeGap",
+          "2": "revision",
+          "3": "profile",
+          "4": "entry",
+          "5": "pkCommit",
+          "6": "deposit",
+          "7": "infraredMask",
+          "8": "prevState",
+          "9": "nextState"
+        },
+        "rome_pool_update (13 wires)": {
+          "0": "relTag",
+          "1": "sid",
+          "10": "cDeltaX",
+          "11": "cDeltaY",
+          "12": "charge",
+          "2": "revision",
+          "3": "profile",
+          "4": "entry",
+          "5": "pkCommit",
+          "6": "deposit",
+          "7": "infraredMask",
+          "8": "prevState",
+          "9": "nextState"
+        },
+        "taiwan_pool_close (14 wires)": {
+          "0": "relTag",
+          "1": "sid",
+          "10": "nextState",
+          "11": "refundDelta",
+          "12": "lowerBound",
+          "13": "disputeGap",
+          "2": "revision",
+          "3": "profile",
+          "4": "vehClass",
+          "5": "entry",
+          "6": "pkCommit",
+          "7": "deposit",
+          "8": "infraMask",
+          "9": "prevState"
+        },
+        "taiwan_pool_update (14 wires)": {
+          "0": "relTag",
+          "1": "sid",
+          "10": "nextState",
+          "11": "cDeltaX",
+          "12": "cDeltaY",
+          "13": "charge",
+          "2": "revision",
+          "3": "profile",
+          "4": "vehClass",
+          "5": "entry",
+          "6": "pkCommit",
+          "7": "deposit",
+          "8": "infraMask",
+          "9": "prevState"
+        }
+      }
+    }
+  },
+  "stream2_obu_pi": {
+    "algorithm1_all_pass": true,
+    "circuits_benchmarked_live_m4_and_pi4": 20,
+    "extrapolated_pi4_numbers": 0,
+    "live_pi4_canonical_64mib_proofs_snarkjs_verified": 8,
+    "max_new_v6_pi4_prover_vm_peak_mib": 14.36,
+    "max_new_v6_pi4_witness_rss_mib": 41.75,
+    "new_8_v6_live_perf": {
+      "rome_pool_dispute_close_lu_unified": {
+        "m4_wp_p50_ms": 304.08,
+        "m4_wp_p95_ms": 410.33,
+        "pi4_64mib_prove_rss_mib_max": 11.23,
+        "pi4_64mib_vm_peak_mib_max": 14.2,
+        "pi4_64mib_witness_rss_mib_max": 38.81,
+        "pi4_64mib_wp_p50_ms": 6487.56,
+        "pi4_64mib_wp_p95_ms": 6650.74
+      },
+      "rome_pool_fast_close_unified": {
+        "m4_wp_p50_ms": 176.86,
+        "m4_wp_p95_ms": 248.37,
+        "pi4_64mib_prove_rss_mib_max": 7.51,
+        "pi4_64mib_vm_peak_mib_max": 10.56,
+        "pi4_64mib_witness_rss_mib_max": 35.0,
+        "pi4_64mib_wp_p50_ms": 3207.26,
+        "pi4_64mib_wp_p95_ms": 3215.19
+      },
+      "rome_pool_tier1_update_unified": {
+        "m4_wp_p50_ms": 219.11,
+        "m4_wp_p95_ms": 313.11,
+        "pi4_64mib_prove_rss_mib_max": 7.76,
+        "pi4_64mib_vm_peak_mib_max": 10.77,
+        "pi4_64mib_witness_rss_mib_max": 37.29,
+        "pi4_64mib_wp_p50_ms": 3859.05,
+        "pi4_64mib_wp_p95_ms": 4042.94
+      },
+      "rome_pool_tier2_update_unified": {
+        "m4_wp_p50_ms": 350.43,
+        "m4_wp_p95_ms": 494.32,
+        "pi4_64mib_prove_rss_mib_max": 11.39,
+        "pi4_64mib_vm_peak_mib_max": 14.36,
+        "pi4_64mib_witness_rss_mib_max": 41.75,
+        "pi4_64mib_wp_p50_ms": 7135.16,
+        "pi4_64mib_wp_p95_ms": 7251.75
+      },
+      "taiwan_pool_dispute_close_lu_unified": {
+        "m4_wp_p50_ms": 83.99,
+        "m4_wp_p95_ms": 134.23,
+        "pi4_64mib_prove_rss_mib_max": 6.89,
+        "pi4_64mib_vm_peak_mib_max": 9.94,
+        "pi4_64mib_witness_rss_mib_max": 24.88,
+        "pi4_64mib_wp_p50_ms": 1385.42,
+        "pi4_64mib_wp_p95_ms": 1386.25
+      },
+      "taiwan_pool_fast_close_unified": {
+        "m4_wp_p50_ms": 125.82,
+        "m4_wp_p95_ms": 214.92,
+        "pi4_64mib_prove_rss_mib_max": 6.93,
+        "pi4_64mib_vm_peak_mib_max": 9.96,
+        "pi4_64mib_witness_rss_mib_max": 25.98,
+        "pi4_64mib_wp_p50_ms": 2231.54,
+        "pi4_64mib_wp_p95_ms": 2240.07
+      },
+      "taiwan_pool_tier1_update_unified": {
+        "m4_wp_p50_ms": 168.65,
+        "m4_wp_p95_ms": 224.56,
+        "pi4_64mib_prove_rss_mib_max": 7.51,
+        "pi4_64mib_vm_peak_mib_max": 10.56,
+        "pi4_64mib_witness_rss_mib_max": 27.11,
+        "pi4_64mib_wp_p50_ms": 2778.65,
+        "pi4_64mib_wp_p95_ms": 2795.3
+      },
+      "taiwan_pool_tier2_update_unified": {
+        "m4_wp_p50_ms": 115.24,
+        "m4_wp_p95_ms": 169.86,
+        "pi4_64mib_prove_rss_mib_max": 7.51,
+        "pi4_64mib_vm_peak_mib_max": 10.52,
+        "pi4_64mib_witness_rss_mib_max": 25.93,
+        "pi4_64mib_wp_p50_ms": 1957.49,
+        "pi4_64mib_wp_p95_ms": 1963.37
+      }
+    },
+    "oom_under_64mib_rlimit_as": 0,
+    "pi4_any_throttling": false,
+    "pi4_thermal_max_c_new8": 47.71,
+    "pi4_thermal_max_c_overall": 49.66,
+    "pool_update_plus_shortfall_sync": {
+      "by_wal_mode": {
+        "wal_full": {
+          "by_batch_size": {
+            "batch_1": {
+              "batch_size": 1,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 358.943,
+                  "n": 10,
+                  "p50": 251.668,
+                  "p95": 341.295,
+                  "p99": 355.413
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.211,
+                  "n": 10,
+                  "p50": 4067.001,
+                  "p95": 4091.197,
+                  "p99": 4102.408
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.806,
+                "batch_size": 1,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.554,
+                  "n": 100,
+                  "p50": 1.921,
+                  "p95": 2.059,
+                  "p99": 2.197
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 3.671,
+                  "n": 100,
+                  "p50": 1.988,
+                  "p95": 2.167,
+                  "p99": 2.322
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 0.916,
+                  "n": 100,
+                  "p50": 0.806,
+                  "p95": 0.883,
+                  "p99": 0.908
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.942,
+                  "n": 10,
+                  "p50": 195.618,
+                  "p95": 204.673,
+                  "p99": 208.888
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.913,
+                  "n": 10,
+                  "p50": 21.17,
+                  "p95": 39.998,
+                  "p99": 49.53
+                }
+              }
+            },
+            "batch_16": {
+              "batch_size": 16,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 360.337,
+                  "n": 10,
+                  "p50": 253.062,
+                  "p95": 342.689,
+                  "p99": 356.807
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4106.605,
+                  "n": 10,
+                  "p50": 4068.394,
+                  "p95": 4092.591,
+                  "p99": 4103.802
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.167,
+                "batch_size": 16,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.55,
+                  "n": 100,
+                  "p50": 3.33,
+                  "p95": 3.449,
+                  "p99": 3.535
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 3.801,
+                  "n": 100,
+                  "p50": 3.382,
+                  "p95": 3.554,
+                  "p99": 3.756
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.903,
+                  "n": 100,
+                  "p50": 2.671,
+                  "p95": 2.814,
+                  "p99": 2.867
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.942,
+                  "n": 10,
+                  "p50": 195.618,
+                  "p95": 204.673,
+                  "p99": 208.888
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.913,
+                  "n": 10,
+                  "p50": 21.17,
+                  "p95": 39.998,
+                  "p99": 49.53
+                }
+              }
+            },
+            "batch_4": {
+              "batch_size": 4,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 359.342,
+                  "n": 10,
+                  "p50": 252.067,
+                  "p95": 341.694,
+                  "p99": 355.812
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.61,
+                  "n": 10,
+                  "p50": 4067.399,
+                  "p95": 4091.596,
+                  "p99": 4102.807
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.413,
+                "batch_size": 4,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.551,
+                  "n": 100,
+                  "p50": 2.309,
+                  "p95": 2.478,
+                  "p99": 2.543
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.646,
+                  "n": 100,
+                  "p50": 2.387,
+                  "p95": 2.576,
+                  "p99": 2.618
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.077,
+                  "n": 100,
+                  "p50": 1.653,
+                  "p95": 1.824,
+                  "p99": 1.888
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.942,
+                  "n": 10,
+                  "p50": 195.618,
+                  "p95": 204.673,
+                  "p99": 208.888
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.913,
+                  "n": 10,
+                  "p50": 21.17,
+                  "p95": 39.998,
+                  "p99": 49.53
+                }
+              }
+            },
+            "batch_8": {
+              "batch_size": 8,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 359.539,
+                  "n": 10,
+                  "p50": 252.264,
+                  "p95": 341.891,
+                  "p99": 356.009
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.807,
+                  "n": 10,
+                  "p50": 4067.597,
+                  "p95": 4091.793,
+                  "p99": 4103.004
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.243,
+                "batch_size": 8,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.844,
+                  "n": 100,
+                  "p50": 2.52,
+                  "p95": 2.696,
+                  "p99": 2.762
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.961,
+                  "n": 100,
+                  "p50": 2.584,
+                  "p95": 2.795,
+                  "p99": 2.868
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.124,
+                  "n": 100,
+                  "p50": 1.941,
+                  "p95": 2.085,
+                  "p99": 2.118
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.942,
+                  "n": 10,
+                  "p50": 195.618,
+                  "p95": 204.673,
+                  "p99": 208.888
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.913,
+                  "n": 10,
+                  "p50": 21.17,
+                  "p95": 39.998,
+                  "p99": 49.53
+                }
+              }
+            }
+          },
+          "sqlite_cas_spend_ms": {
+            "max": 0.12,
+            "n": 100,
+            "p50": 0.065,
+            "p95": 0.091,
+            "p99": 0.119
+          },
+          "sqlite_durability": "WAL + PRAGMA synchronous=FULL"
+        },
+        "wal_normal": {
+          "by_batch_size": {
+            "batch_1": {
+              "batch_size": 1,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 358.847,
+                  "n": 10,
+                  "p50": 251.572,
+                  "p95": 341.199,
+                  "p99": 355.317
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.115,
+                  "n": 10,
+                  "p50": 4066.905,
+                  "p95": 4091.101,
+                  "p99": 4102.312
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.771,
+                "batch_size": 1,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.135,
+                  "n": 100,
+                  "p50": 1.869,
+                  "p95": 2.04,
+                  "p99": 2.116
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.183,
+                  "n": 100,
+                  "p50": 1.892,
+                  "p95": 2.075,
+                  "p99": 2.142
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 0.912,
+                  "n": 100,
+                  "p50": 0.771,
+                  "p95": 0.864,
+                  "p99": 0.898
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.89,
+                  "n": 10,
+                  "p50": 195.565,
+                  "p95": 204.621,
+                  "p99": 208.836
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.861,
+                  "n": 10,
+                  "p50": 21.118,
+                  "p95": 39.946,
+                  "p99": 49.478
+                }
+              }
+            },
+            "batch_16": {
+              "batch_size": 16,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 360.27,
+                  "n": 10,
+                  "p50": 252.995,
+                  "p95": 342.622,
+                  "p99": 356.74
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4106.538,
+                  "n": 10,
+                  "p50": 4068.327,
+                  "p95": 4092.524,
+                  "p99": 4103.735
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.164,
+                "batch_size": 16,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.479,
+                  "n": 100,
+                  "p50": 3.296,
+                  "p95": 3.45,
+                  "p99": 3.476
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 4.472,
+                  "n": 100,
+                  "p50": 3.315,
+                  "p95": 3.497,
+                  "p99": 3.527
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.929,
+                  "n": 100,
+                  "p50": 2.631,
+                  "p95": 2.785,
+                  "p99": 2.913
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.89,
+                  "n": 10,
+                  "p50": 195.565,
+                  "p95": 204.621,
+                  "p99": 208.836
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.861,
+                  "n": 10,
+                  "p50": 21.118,
+                  "p95": 39.946,
+                  "p99": 49.478
+                }
+              }
+            },
+            "batch_4": {
+              "batch_size": 4,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 359.172,
+                  "n": 10,
+                  "p50": 251.897,
+                  "p95": 341.524,
+                  "p99": 355.642
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.44,
+                  "n": 10,
+                  "p50": 4067.229,
+                  "p95": 4091.426,
+                  "p99": 4102.637
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.388,
+                "batch_size": 4,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.54,
+                  "n": 100,
+                  "p50": 2.196,
+                  "p95": 2.364,
+                  "p99": 2.455
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.573,
+                  "n": 100,
+                  "p50": 2.217,
+                  "p95": 2.4,
+                  "p99": 2.483
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 1.82,
+                  "n": 100,
+                  "p50": 1.55,
+                  "p95": 1.731,
+                  "p99": 1.782
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.89,
+                  "n": 10,
+                  "p50": 195.565,
+                  "p95": 204.621,
+                  "p99": 208.836
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.861,
+                  "n": 10,
+                  "p50": 21.118,
+                  "p95": 39.946,
+                  "p99": 49.478
+                }
+              }
+            },
+            "batch_8": {
+              "batch_size": 8,
+              "full_cold_sync_to_cash_ms": {
+                "m4_prover_plus_rust_batch": {
+                  "max": 359.451,
+                  "n": 10,
+                  "p50": 252.176,
+                  "p95": 341.803,
+                  "p99": 355.921
+                },
+                "pi4_64mib_prover_plus_rust_batch": {
+                  "max": 4105.719,
+                  "n": 10,
+                  "p50": 4067.508,
+                  "p95": 4091.705,
+                  "p99": 4102.916
+                }
+              },
+              "rust_batch_verify_ref": {
+                "amortized_per_proof_ms_p50": 0.236,
+                "batch_size": 8,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.796,
+                  "n": 100,
+                  "p50": 2.458,
+                  "p95": 2.643,
+                  "p99": 2.731
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.836,
+                  "n": 100,
+                  "p50": 2.496,
+                  "p95": 2.676,
+                  "p99": 2.773
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.212,
+                  "n": 100,
+                  "p50": 1.885,
+                  "p95": 2.06,
+                  "p99": 2.108
+                }
+              },
+              "steady_state_arrival_to_cash_ms": {
+                "obu_pi4_64mib_shortfall": {
+                  "max": 209.89,
+                  "n": 10,
+                  "p50": 195.565,
+                  "p95": 204.621,
+                  "p99": 208.836
+                },
+                "payer_m4_shortfall": {
+                  "max": 51.861,
+                  "n": 10,
+                  "p50": 21.118,
+                  "p95": 39.946,
+                  "p99": 49.478
+                }
+              }
+            }
+          },
+          "sqlite_cas_spend_ms": {
+            "max": 0.019,
+            "n": 100,
+            "p50": 0.013,
+            "p95": 0.014,
+            "p99": 0.016
+          },
+          "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL"
+        }
+      },
+      "rust_ark_bn254_pool_batch_ref": {
+        "iters": 100,
+        "schema": "perc.unified.rust_ark_bn254_pool_batch.v1",
+        "single_shortfall_verify_ms": {
+          "max": 0.964,
+          "n": 100,
+          "p50": 0.624,
+          "p95": 0.839,
+          "p99": 0.915
+        },
+        "update_relation": "rome_pool_tier1_update_unified",
+        "wal_modes": {
+          "wal_full": {
+            "batches": {
+              "batch_1": {
+                "amortized_per_proof_ms_p50": 0.806,
+                "batch_size": 1,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.554,
+                  "n": 100,
+                  "p50": 1.921,
+                  "p95": 2.059,
+                  "p99": 2.197
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 3.671,
+                  "n": 100,
+                  "p50": 1.988,
+                  "p95": 2.167,
+                  "p99": 2.322
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 0.916,
+                  "n": 100,
+                  "p50": 0.806,
+                  "p95": 0.883,
+                  "p99": 0.908
+                }
+              },
+              "batch_16": {
+                "amortized_per_proof_ms_p50": 0.167,
+                "batch_size": 16,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.55,
+                  "n": 100,
+                  "p50": 3.33,
+                  "p95": 3.449,
+                  "p99": 3.535
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 3.801,
+                  "n": 100,
+                  "p50": 3.382,
+                  "p95": 3.554,
+                  "p99": 3.756
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.903,
+                  "n": 100,
+                  "p50": 2.671,
+                  "p95": 2.814,
+                  "p99": 2.867
+                }
+              },
+              "batch_4": {
+                "amortized_per_proof_ms_p50": 0.413,
+                "batch_size": 4,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.551,
+                  "n": 100,
+                  "p50": 2.309,
+                  "p95": 2.478,
+                  "p99": 2.543
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.646,
+                  "n": 100,
+                  "p50": 2.387,
+                  "p95": 2.576,
+                  "p99": 2.618
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.077,
+                  "n": 100,
+                  "p50": 1.653,
+                  "p95": 1.824,
+                  "p99": 1.888
+                }
+              },
+              "batch_8": {
+                "amortized_per_proof_ms_p50": 0.243,
+                "batch_size": 8,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.844,
+                  "n": 100,
+                  "p50": 2.52,
+                  "p95": 2.696,
+                  "p99": 2.762
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.961,
+                  "n": 100,
+                  "p50": 2.584,
+                  "p95": 2.795,
+                  "p99": 2.868
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.124,
+                  "n": 100,
+                  "p50": 1.941,
+                  "p95": 2.085,
+                  "p99": 2.118
+                }
+              }
+            },
+            "sqlite_cas_spend_ms": {
+              "max": 0.12,
+              "n": 100,
+              "p50": 0.065,
+              "p95": 0.091,
+              "p99": 0.119
+            },
+            "sqlite_durability": "WAL + PRAGMA synchronous=FULL"
+          },
+          "wal_normal": {
+            "batches": {
+              "batch_1": {
+                "amortized_per_proof_ms_p50": 0.771,
+                "batch_size": 1,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.135,
+                  "n": 100,
+                  "p50": 1.869,
+                  "p95": 2.04,
+                  "p99": 2.116
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.183,
+                  "n": 100,
+                  "p50": 1.892,
+                  "p95": 2.075,
+                  "p99": 2.142
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 0.912,
+                  "n": 100,
+                  "p50": 0.771,
+                  "p95": 0.864,
+                  "p99": 0.898
+                }
+              },
+              "batch_16": {
+                "amortized_per_proof_ms_p50": 0.164,
+                "batch_size": 16,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 3.479,
+                  "n": 100,
+                  "p50": 3.296,
+                  "p95": 3.45,
+                  "p99": 3.476
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 4.472,
+                  "n": 100,
+                  "p50": 3.315,
+                  "p95": 3.497,
+                  "p99": 3.527
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.929,
+                  "n": 100,
+                  "p50": 2.631,
+                  "p95": 2.785,
+                  "p99": 2.913
+                }
+              },
+              "batch_4": {
+                "amortized_per_proof_ms_p50": 0.388,
+                "batch_size": 4,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.54,
+                  "n": 100,
+                  "p50": 2.196,
+                  "p95": 2.364,
+                  "p99": 2.455
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.573,
+                  "n": 100,
+                  "p50": 2.217,
+                  "p95": 2.4,
+                  "p99": 2.483
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 1.82,
+                  "n": 100,
+                  "p50": 1.55,
+                  "p95": 1.731,
+                  "p99": 1.782
+                }
+              },
+              "batch_8": {
+                "amortized_per_proof_ms_p50": 0.236,
+                "batch_size": 8,
+                "combined_b_updates_plus_shortfall_single_fe_ms": {
+                  "max": 2.796,
+                  "n": 100,
+                  "p50": 2.458,
+                  "p95": 2.643,
+                  "p99": 2.731
+                },
+                "combined_verify_plus_wal_commit_ms": {
+                  "max": 2.836,
+                  "n": 100,
+                  "p50": 2.496,
+                  "p95": 2.676,
+                  "p99": 2.773
+                },
+                "pool_update_batch_verify_ms": {
+                  "max": 2.212,
+                  "n": 100,
+                  "p50": 1.885,
+                  "p95": 2.06,
+                  "p99": 2.108
+                }
+              }
+            },
+            "sqlite_cas_spend_ms": {
+              "max": 0.019,
+              "n": 100,
+              "p50": 0.013,
+              "p95": 0.014,
+              "p99": 0.016
+            },
+            "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL"
+          }
+        }
+      },
+      "shortfall_relation": "pool_shortfall_range_b6",
+      "stage_breakdown_ms": {
+        "m4_pool_update_wp_ms": {
+          "max": 305.731,
+          "n": 10,
+          "p50": 229.461,
+          "p95": 299.998,
+          "p99": 304.584
+        },
+        "m4_shortfall_wp_ms": {
+          "max": 50.329,
+          "n": 10,
+          "p50": 19.666,
+          "p95": 38.402,
+          "p99": 47.943
+        },
+        "pi4_64mib_pool_update_prove_and_wire_ms": {
+          "max": 3893.969,
+          "n": 10,
+          "p50": 3869.036,
+          "p95": 3887.388,
+          "p99": 3892.653
+        },
+        "pi4_64mib_shortfall_prove_and_wire_ms": {
+          "max": 208.358,
+          "n": 10,
+          "p50": 194.137,
+          "p95": 203.125,
+          "p99": 207.312
+        },
+        "pi4_durable_receipt_ack_rtt_ms": {
+          "max": 1.189,
+          "n": 10,
+          "p50": 0.862,
+          "p95": 1.069,
+          "p99": 1.165
+        }
+      },
+      "trials": 10,
+      "update_relation": "rome_pool_tier1_update_unified"
+    },
+    "receipt_path": "<redacted-path>",
+    "receipt_sha256": "950f579792ebe9270b4a5c62d71c4ee19eec052b8cae5ef9656e56171d907688",
+    "single_proof_pool_close_sync": {
+      "rome_pool_dispute_close_lu_unified": {
+        "arrival_to_cash_ms": {
+          "wal_full": {
+            "m4_plus_rust_charger": {
+              "max": 438.576,
+              "n": 10,
+              "p50": 315.717,
+              "p95": 387.818,
+              "p99": 428.424
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 6726.452,
+              "n": 10,
+              "p50": 6489.968,
+              "p95": 6685.319,
+              "p99": 6718.225
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 6707.747,
+              "n": 10,
+              "p50": 6471.238,
+              "p95": 6666.947,
+              "p99": 6699.587
+            }
+          },
+          "wal_normal": {
+            "m4_plus_rust_charger": {
+              "max": 438.535,
+              "n": 10,
+              "p50": 315.676,
+              "p95": 387.777,
+              "p99": 428.383
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 6725.92,
+              "n": 10,
+              "p50": 6489.423,
+              "p95": 6684.78,
+              "p99": 6717.692
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 6707.706,
+              "n": 10,
+              "p50": 6471.197,
+              "p95": 6666.906,
+              "p99": 6699.546
+            }
+          }
+        },
+        "host_live_groth16_verify_ms": {
+          "max": 19.636,
+          "n": 10,
+          "p50": 17.721,
+          "p95": 19.243,
+          "p99": 19.557
+        },
+        "m4_witness_plus_prove_ms": {
+          "max": 437.054,
+          "n": 10,
+          "p50": 313.951,
+          "p95": 386.168,
+          "p99": 426.877
+        },
+        "pi4_64mib_prove_and_wire_ms": {
+          "max": 6705.935,
+          "n": 10,
+          "p50": 6469.436,
+          "p95": 6665.137,
+          "p99": 6697.775
+        },
+        "pi4_64mib_witness_plus_prove_ms": {
+          "max": 6627.796,
+          "n": 10,
+          "p50": 6430.088,
+          "p95": 6609.671,
+          "p99": 6624.171
+        },
+        "pi4_durable_receipt_ack_rtt_ms": {
+          "max": 1.141,
+          "n": 10,
+          "p50": 1.105,
+          "p95": 1.138,
+          "p99": 1.14
+        },
+        "pi4_prove_rss_mib_max": 11.23,
+        "pi4_prove_vm_peak_mib_max": 14.2,
+        "pi4_rlimit_as_mib": 64,
+        "pi4_witness_rss_mib_max": 38.81,
+        "python_sqlite_wal_full_commit_ms": {
+          "max": 1.117,
+          "n": 10,
+          "p50": 0.616,
+          "p95": 0.913,
+          "p99": 1.076
+        },
+        "python_sqlite_wal_normal_commit_ms": {
+          "max": 0.504,
+          "n": 10,
+          "p50": 0.086,
+          "p95": 0.358,
+          "p99": 0.475
+        },
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_single_close_ref": {
+          "iters": 100,
+          "n_public": 13,
+          "relation": "rome_pool_dispute_close_lu_unified",
+          "rust_verify_single_ms": {
+            "max": 0.962,
+            "n": 100,
+            "p50": 0.614,
+            "p95": 0.794,
+            "p99": 0.846
+          },
+          "schema": "perc.unified.rust_ark_bn254_single_close.v1",
+          "wal_modes": {
+            "wal_full": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.111,
+                "n": 100,
+                "p50": 0.058,
+                "p95": 0.083,
+                "p99": 0.095
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=FULL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.846,
+                "n": 100,
+                "p50": 0.686,
+                "p95": 0.759,
+                "p99": 0.826
+              }
+            },
+            "wal_normal": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.034,
+                "n": 100,
+                "p50": 0.017,
+                "p95": 0.022,
+                "p99": 0.033
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.706,
+                "n": 100,
+                "p50": 0.609,
+                "p95": 0.669,
+                "p99": 0.695
+              }
+            }
+          }
+        },
+        "single_proof_zero_residual_close": true,
+        "trials": 10,
+        "wp_plus_verify_ms": {
+          "m4_plus_host_snarkjs_verify": {
+            "max": 444.892,
+            "n": 10,
+            "p50": 331.351,
+            "p95": 398.566,
+            "p99": 435.627
+          },
+          "m4_plus_rust_verify": {
+            "max": 437.668,
+            "n": 10,
+            "p50": 314.565,
+            "p95": 386.782,
+            "p99": 427.491
+          },
+          "pi4_64mib_plus_host_snarkjs_verify": {
+            "max": 6646.559,
+            "n": 10,
+            "p50": 6443.825,
+            "p95": 6628.078,
+            "p99": 6642.863
+          },
+          "pi4_64mib_plus_rust_verify": {
+            "max": 6628.41,
+            "n": 10,
+            "p50": 6430.702,
+            "p95": 6610.285,
+            "p99": 6624.785
+          }
+        }
+      },
+      "rome_pool_fast_close_unified": {
+        "arrival_to_cash_ms": {
+          "wal_full": {
+            "m4_plus_rust_charger": {
+              "max": 278.363,
+              "n": 10,
+              "p50": 189.762,
+              "p95": 239.8,
+              "p99": 270.65
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 3394.888,
+              "n": 10,
+              "p50": 3253.665,
+              "p95": 3340.46,
+              "p99": 3384.003
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 3376.971,
+              "n": 10,
+              "p50": 3235.021,
+              "p95": 3322.642,
+              "p99": 3366.105
+            }
+          },
+          "wal_normal": {
+            "m4_plus_rust_charger": {
+              "max": 278.322,
+              "n": 10,
+              "p50": 189.721,
+              "p95": 239.759,
+              "p99": 270.609
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 3394.462,
+              "n": 10,
+              "p50": 3253.113,
+              "p95": 3339.989,
+              "p99": 3383.567
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 3376.93,
+              "n": 10,
+              "p50": 3234.979,
+              "p95": 3322.601,
+              "p99": 3366.064
+            }
+          }
+        },
+        "host_live_groth16_verify_ms": {
+          "max": 23.771,
+          "n": 10,
+          "p50": 18.525,
+          "p95": 22.13,
+          "p99": 23.443
+        },
+        "m4_witness_plus_prove_ms": {
+          "max": 276.563,
+          "n": 10,
+          "p50": 188.051,
+          "p95": 237.955,
+          "p99": 268.842
+        },
+        "pi4_64mib_prove_and_wire_ms": {
+          "max": 3375.203,
+          "n": 10,
+          "p50": 3233.26,
+          "p95": 3320.848,
+          "p99": 3364.332
+        },
+        "pi4_64mib_witness_plus_prove_ms": {
+          "max": 3362.998,
+          "n": 10,
+          "p50": 3220.22,
+          "p95": 3308.619,
+          "p99": 3352.122
+        },
+        "pi4_durable_receipt_ack_rtt_ms": {
+          "max": 1.154,
+          "n": 10,
+          "p50": 1.02,
+          "p95": 1.122,
+          "p99": 1.148
+        },
+        "pi4_prove_rss_mib_max": 7.51,
+        "pi4_prove_vm_peak_mib_max": 10.56,
+        "pi4_rlimit_as_mib": 64,
+        "pi4_witness_rss_mib_max": 35.0,
+        "python_sqlite_wal_full_commit_ms": {
+          "max": 0.842,
+          "n": 10,
+          "p50": 0.615,
+          "p95": 0.764,
+          "p99": 0.827
+        },
+        "python_sqlite_wal_normal_commit_ms": {
+          "max": 0.185,
+          "n": 10,
+          "p50": 0.091,
+          "p95": 0.172,
+          "p99": 0.182
+        },
+        "relation": "rome_pool_fast_close_unified",
+        "rust_ark_bn254_single_close_ref": {
+          "iters": 100,
+          "n_public": 13,
+          "relation": "rome_pool_fast_close_unified",
+          "rust_verify_single_ms": {
+            "max": 1.286,
+            "n": 100,
+            "p50": 0.69,
+            "p95": 1.167,
+            "p99": 1.286
+          },
+          "schema": "perc.unified.rust_ark_bn254_single_close.v1",
+          "wal_modes": {
+            "wal_full": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.113,
+                "n": 100,
+                "p50": 0.057,
+                "p95": 0.074,
+                "p99": 0.108
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=FULL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.791,
+                "n": 100,
+                "p50": 0.685,
+                "p95": 0.736,
+                "p99": 0.777
+              }
+            },
+            "wal_normal": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.022,
+                "n": 100,
+                "p50": 0.016,
+                "p95": 0.021,
+                "p99": 0.021
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.759,
+                "n": 100,
+                "p50": 0.612,
+                "p95": 0.68,
+                "p99": 0.702
+              }
+            }
+          }
+        },
+        "single_proof_zero_residual_close": true,
+        "trials": 10,
+        "wp_plus_verify_ms": {
+          "m4_plus_host_snarkjs_verify": {
+            "max": 300.334,
+            "n": 10,
+            "p50": 205.742,
+            "p95": 259.578,
+            "p99": 292.183
+          },
+          "m4_plus_rust_verify": {
+            "max": 277.253,
+            "n": 10,
+            "p50": 188.741,
+            "p95": 238.645,
+            "p99": 269.531
+          },
+          "pi4_64mib_plus_host_snarkjs_verify": {
+            "max": 3381.079,
+            "n": 10,
+            "p50": 3238.979,
+            "p95": 3326.583,
+            "p99": 3370.18
+          },
+          "pi4_64mib_plus_rust_verify": {
+            "max": 3363.688,
+            "n": 10,
+            "p50": 3220.909,
+            "p95": 3309.309,
+            "p99": 3352.812
+          }
+        }
+      },
+      "taiwan_pool_dispute_close_lu_unified": {
+        "arrival_to_cash_ms": {
+          "wal_full": {
+            "m4_plus_rust_charger": {
+              "max": 148.407,
+              "n": 10,
+              "p50": 93.994,
+              "p95": 124.522,
+              "p99": 143.63
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 1457.189,
+              "n": 10,
+              "p50": 1415.538,
+              "p95": 1439.657,
+              "p99": 1453.683
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 1439.144,
+              "n": 10,
+              "p50": 1398.012,
+              "p95": 1421.913,
+              "p99": 1435.698
+            }
+          },
+          "wal_normal": {
+            "m4_plus_rust_charger": {
+              "max": 148.364,
+              "n": 10,
+              "p50": 93.951,
+              "p95": 124.479,
+              "p99": 143.587
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 1456.657,
+              "n": 10,
+              "p50": 1415.014,
+              "p95": 1439.1,
+              "p99": 1453.146
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 1439.101,
+              "n": 10,
+              "p50": 1397.97,
+              "p95": 1421.87,
+              "p99": 1435.655
+            }
+          }
+        },
+        "host_live_groth16_verify_ms": {
+          "max": 18.303,
+          "n": 10,
+          "p50": 17.445,
+          "p95": 18.218,
+          "p99": 18.286
+        },
+        "m4_witness_plus_prove_ms": {
+          "max": 146.691,
+          "n": 10,
+          "p50": 92.271,
+          "p95": 122.804,
+          "p99": 141.914
+        },
+        "pi4_64mib_prove_and_wire_ms": {
+          "max": 1437.496,
+          "n": 10,
+          "p50": 1396.327,
+          "p95": 1420.242,
+          "p99": 1434.045
+        },
+        "pi4_64mib_witness_plus_prove_ms": {
+          "max": 1425.681,
+          "n": 10,
+          "p50": 1384.754,
+          "p95": 1408.633,
+          "p99": 1422.271
+        },
+        "pi4_durable_receipt_ack_rtt_ms": {
+          "max": 1.031,
+          "n": 10,
+          "p50": 1.012,
+          "p95": 1.031,
+          "p99": 1.031
+        },
+        "pi4_prove_rss_mib_max": 6.95,
+        "pi4_prove_vm_peak_mib_max": 9.94,
+        "pi4_rlimit_as_mib": 64,
+        "pi4_witness_rss_mib_max": 24.88,
+        "python_sqlite_wal_full_commit_ms": {
+          "max": 2.348,
+          "n": 10,
+          "p50": 0.626,
+          "p95": 1.839,
+          "p99": 2.246
+        },
+        "python_sqlite_wal_normal_commit_ms": {
+          "max": 1.531,
+          "n": 10,
+          "p50": 0.092,
+          "p95": 0.893,
+          "p99": 1.403
+        },
+        "relation": "taiwan_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_single_close_ref": {
+          "iters": 100,
+          "n_public": 14,
+          "relation": "taiwan_pool_dispute_close_lu_unified",
+          "rust_verify_single_ms": {
+            "max": 0.95,
+            "n": 100,
+            "p50": 0.637,
+            "p95": 0.867,
+            "p99": 0.941
+          },
+          "schema": "perc.unified.rust_ark_bn254_single_close.v1",
+          "wal_modes": {
+            "wal_full": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.122,
+                "n": 100,
+                "p50": 0.059,
+                "p95": 0.101,
+                "p99": 0.11
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=FULL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.815,
+                "n": 100,
+                "p50": 0.694,
+                "p95": 0.778,
+                "p99": 0.804
+              }
+            },
+            "wal_normal": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.032,
+                "n": 100,
+                "p50": 0.016,
+                "p95": 0.023,
+                "p99": 0.025
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.724,
+                "n": 100,
+                "p50": 0.615,
+                "p95": 0.666,
+                "p99": 0.722
+              }
+            }
+          }
+        },
+        "single_proof_zero_residual_close": true,
+        "trials": 10,
+        "wp_plus_verify_ms": {
+          "m4_plus_host_snarkjs_verify": {
+            "max": 164.376,
+            "n": 10,
+            "p50": 109.82,
+            "p95": 140.405,
+            "p99": 159.582
+          },
+          "m4_plus_rust_verify": {
+            "max": 147.328,
+            "n": 10,
+            "p50": 92.909,
+            "p95": 123.441,
+            "p99": 142.551
+          },
+          "pi4_64mib_plus_host_snarkjs_verify": {
+            "max": 1443.794,
+            "n": 10,
+            "p50": 1402.291,
+            "p95": 1426.426,
+            "p99": 1440.32
+          },
+          "pi4_64mib_plus_rust_verify": {
+            "max": 1426.318,
+            "n": 10,
+            "p50": 1385.39,
+            "p95": 1409.27,
+            "p99": 1422.908
+          }
+        }
+      },
+      "taiwan_pool_fast_close_unified": {
+        "arrival_to_cash_ms": {
+          "wal_full": {
+            "m4_plus_rust_charger": {
+              "max": 194.085,
+              "n": 10,
+              "p50": 136.918,
+              "p95": 180.666,
+              "p99": 191.401
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 2278.89,
+              "n": 10,
+              "p50": 2265.315,
+              "p95": 2276.485,
+              "p99": 2278.409
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 2261.182,
+              "n": 10,
+              "p50": 2249.715,
+              "p95": 2259.348,
+              "p99": 2260.815
+            }
+          },
+          "wal_normal": {
+            "m4_plus_rust_charger": {
+              "max": 194.045,
+              "n": 10,
+              "p50": 136.877,
+              "p95": 180.626,
+              "p99": 191.361
+            },
+            "pi4_64mib_plus_python_charger": {
+              "max": 2278.383,
+              "n": 10,
+              "p50": 2265.003,
+              "p95": 2275.957,
+              "p99": 2277.898
+            },
+            "pi4_64mib_plus_rust_charger": {
+              "max": 2261.142,
+              "n": 10,
+              "p50": 2249.675,
+              "p95": 2259.308,
+              "p99": 2260.775
+            }
+          }
+        },
+        "host_live_groth16_verify_ms": {
+          "max": 18.425,
+          "n": 10,
+          "p50": 17.57,
+          "p95": 18.411,
+          "p99": 18.422
+        },
+        "m4_witness_plus_prove_ms": {
+          "max": 192.603,
+          "n": 10,
+          "p50": 135.369,
+          "p95": 179.107,
+          "p99": 189.904
+        },
+        "pi4_64mib_prove_and_wire_ms": {
+          "max": 2259.581,
+          "n": 10,
+          "p50": 2248.112,
+          "p95": 2257.831,
+          "p99": 2259.231
+        },
+        "pi4_64mib_witness_plus_prove_ms": {
+          "max": 2246.837,
+          "n": 10,
+          "p50": 2236.186,
+          "p95": 2244.652,
+          "p99": 2246.4
+        },
+        "pi4_durable_receipt_ack_rtt_ms": {
+          "max": 1.078,
+          "n": 10,
+          "p50": 0.971,
+          "p95": 1.049,
+          "p99": 1.073
+        },
+        "pi4_prove_rss_mib_max": 6.91,
+        "pi4_prove_vm_peak_mib_max": 9.96,
+        "pi4_rlimit_as_mib": 64,
+        "pi4_witness_rss_mib_max": 25.98,
+        "python_sqlite_wal_full_commit_ms": {
+          "max": 0.709,
+          "n": 10,
+          "p50": 0.433,
+          "p95": 0.683,
+          "p99": 0.704
+        },
+        "python_sqlite_wal_normal_commit_ms": {
+          "max": 1.075,
+          "n": 10,
+          "p50": 0.081,
+          "p95": 0.633,
+          "p99": 0.986
+        },
+        "relation": "taiwan_pool_fast_close_unified",
+        "rust_ark_bn254_single_close_ref": {
+          "iters": 100,
+          "n_public": 14,
+          "relation": "taiwan_pool_fast_close_unified",
+          "rust_verify_single_ms": {
+            "max": 1.01,
+            "n": 100,
+            "p50": 0.641,
+            "p95": 0.847,
+            "p99": 0.916
+          },
+          "schema": "perc.unified.rust_ark_bn254_single_close.v1",
+          "wal_modes": {
+            "wal_full": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.11,
+                "n": 100,
+                "p50": 0.057,
+                "p95": 0.083,
+                "p99": 0.105
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=FULL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.781,
+                "n": 100,
+                "p50": 0.688,
+                "p95": 0.746,
+                "p99": 0.767
+              }
+            },
+            "wal_normal": {
+              "sqlite_cas_commit_ms": {
+                "max": 0.029,
+                "n": 100,
+                "p50": 0.017,
+                "p95": 0.021,
+                "p99": 0.024
+              },
+              "sqlite_durability": "WAL + PRAGMA synchronous=NORMAL",
+              "verify_plus_sqlite_cas_commit_ms": {
+                "max": 0.716,
+                "n": 100,
+                "p50": 0.612,
+                "p95": 0.682,
+                "p99": 0.707
+              }
+            }
+          }
+        },
+        "single_proof_zero_residual_close": true,
+        "trials": 10,
+        "wp_plus_verify_ms": {
+          "m4_plus_host_snarkjs_verify": {
+            "max": 200.804,
+            "n": 10,
+            "p50": 150.68,
+            "p95": 187.259,
+            "p99": 198.095
+          },
+          "m4_plus_rust_verify": {
+            "max": 193.244,
+            "n": 10,
+            "p50": 136.01,
+            "p95": 179.748,
+            "p99": 190.545
+          },
+          "pi4_64mib_plus_host_snarkjs_verify": {
+            "max": 2264.651,
+            "n": 10,
+            "p50": 2251.369,
+            "p95": 2262.372,
+            "p99": 2264.195
+          },
+          "pi4_64mib_plus_rust_verify": {
+            "max": 2247.478,
+            "n": 10,
+            "p50": 2236.827,
+            "p95": 2245.293,
+            "p99": 2247.041
+          }
+        }
+      }
+    },
+    "sub_receipts": {
+      "unified_20_circuits_m4_pi4_receipt.json": "592183e02d43c6bd264f1319753217edadb7f7a68b5eb928f95dd6f142dc176a",
+      "unified_algorithm1_pi4_receipt.json": "d732fe5c930d2ed082984d7de06cbbdebeee2a19c0c33fd09882b8988cbc9dfc",
+      "unified_sync_arrival_to_cash_receipt.json": "fa6273666f5dd87243241a9f5943cc3a44a3f2ea108c61156e7dd6a919fc92c3"
+    },
+    "sync_arrival_to_cash_all_pass": true
+  },
+  "stream3_ledger_formal": {
+    "formal_mapping_path": "<redacted-path>",
+    "formal_mapping_sha256": "61cc3709842e813f972fc4b2d50aa4b9023de71c00d819bbd111969e167e0853",
+    "negative_guards_byte_identical": 4,
+    "operator_uncovered_risk": 0,
+    "overdraft_events": 0,
+    "receipt_path": "<redacted-path>",
+    "receipt_sha256": "d6a4661e95f4304568ad5d2b65ae35e5aa96b52473ccb8a344ede2ef0a4ccb1b",
+    "replay_unique_proofs_snarkjs_verified": 14,
+    "rust_1fe_batch_distinct_relations": 5,
+    "rust_1fe_batch_live_verify_ms": 5.158,
+    "rust_1fe_batch_proof_evals": 16,
+    "rust_live_replay_verified": true,
+    "rust_unit_tests_live_passed": 4,
+    "same_vehicle_fault_to_clearing_summary": {
+      "B_0": 443697,
+      "account": "rome_fleet_unified",
+      "deposit_D": 147200,
+      "operator_uncovered_risk": 0,
+      "overdraft_events": 0,
+      "session_V1_fault_to_exact_immediate_clearing": {
+        "Q_1_public": 1660,
+        "R_1_hidden": 20000,
+        "closed_while_s_spent_gt_0": true,
+        "hidden_residual_D_minus_Q1_minus_R1": 125540,
+        "immediate_credit_at_t_cash": 145540,
+        "path": "Enroll(Poseidon11) -> rome_pool_tier1_update_unified(M_infra=0) -> rome_pool_tier2_update_unified(waived outage M_infra=16 + deltaR=0 cover + opened) -> single-proof rome_pool_dispute_close_lu_unified(L_*=U^*=Q_1, gap=0, refund=0)",
+        "sid": "91343334178205787972253439396779634826",
+        "t_cash": 350
+      },
+      "session_V2_fault_to_provisional_dispute_escrow_and_resolution": {
+        "L_star_public": 1700,
+        "Q_2_resolved": 2536,
+        "R_2_hidden": 20000,
+        "U_star_public": 19300,
+        "arrival_A_admitted_immediately_at_t_cash": {
+          "blocked_before_t_cash": true,
+          "sigma": 17203,
+          "t": 305
+        },
+        "arrival_B_admitted_at_t_resolve": {
+          "blocked_before_t_resolve": true,
+          "sigma": 2099,
+          "t": 405
+        },
+        "dispute_gap_locked": 17600,
+        "immediate_spendable_credit_at_t_cash_D_minus_Ustar": 127900,
+        "opening_hash_sha256": "091f6b80b407a616dacbdcb781aae496a381d85be80ef216c1ccb2cef4b4e15e",
+        "path": "Enroll(Poseidon11) -> rome_pool_tier1_update_unified(M_infra=0) -> rome_pool_tier2_update_unified(uncorroborated outage k=5) -> single-proof rome_pool_dispute_close_lu_unified(L_*<U^*, gap>0, refund=0) -> Ed25519 ResolveDisputeEscrow(Q_2 in [L_*, U^*])",
+        "resolution_unlock_at_t_resolve_Ustar_minus_Q2": 16764,
+        "sid": "18409693526217017273940033810436611417",
+        "t_cash": 300,
+        "t_resolve": 400
+      },
+      "session_V3_clean_anchor_and_fast_close": {
+        "Q_3_public": 3820,
+        "R_3_hidden": 11578,
+        "closed_while_s_spent_gt_0": true,
+        "final_C_pool_identity": [
+          "0",
+          "1"
+        ],
+        "sid": "27143244230929157320260759700952276599",
+        "t_cash": 450
+      }
+    },
+    "tlc_depth": 22,
+    "tlc_distinct_states": 947921,
+    "tlc_generated_states": 2958424,
+    "tlc_mutants_caught": "6/6",
+    "tlc_python_bfs_exact_parity": true,
+    "tlc_violations": 0,
+    "trace_path": "<redacted-path>",
+    "trace_sha256": "18ca7cb5be4680068aefb9cfadba2cf4c83521de990dc3070b5a022945808446"
+  },
+  "stream4_privacy_fleet": {
+    "receipt_path": "<redacted-path>",
+    "receipt_sha256": "a70e1efe010b3954fcbbe12c13f1d13c9ecccc705a44cb96db4ba73fd406c099",
+    "sub_receipts": {
+      "unified_task1_thm3c_hard_solvency.json": "152dd5999c5b7f2b599ab79e5a126d31cb643621075bfc4496645769193e4496",
+      "unified_task2_direction_b_multiplicity.json": "2bee759f40a26fbb4253169ebe2417ba143646348045736b982c5cab78dd47e9",
+      "unified_task3_direction_a_band_and_cost.json": "3858692973fbcb76131cc1cefd080db84dd95cd4d71330729b15598e3afe7f69",
+      "unified_task4_unified_clock_and_subfleets.json": "e91953509b5e9ee4e1e29153065f8c2577903f7d80d96f69a6e67db51bcb9447"
+    },
+    "task1_thm3c_dense_beta_grid": 56,
+    "task1_thm3c_dp_lps_verified": 504,
+    "task2_rome_r2_total": 4950,
+    "task2_rome_unrestricted_total": 5055,
+    "task2_taiwan_split": {
+      "cat1_unique_route": 15071,
+      "cat2_multi_route_equal_fare": 1849,
+      "cat3_route_and_fare_ambiguous": 2000,
+      "total": 18920,
+      "verified_witness_pairs": 1849
+    },
+    "task3_equal_capital_matched_points": 20,
+    "task3_identity_checks": 1060,
+    "task4_co_realized_overdrafts": 0,
+    "task4_co_realized_rows_verified": 162,
+    "task4_legacy_18_48s_clock_eliminated": true,
+    "task4_tcb_retention_cohorts": 8,
+    "task4_timing_profiles": {
+      "m4_v6_unified_dispute_close": {
+        "platform": "Apple M4 LIVE unified (pool_tier2_update_unified + single-proof pool_dispute_close_lu_unified + Rust verify)",
+        "rome_close_exact_ms": 314.56,
+        "rome_close_ms": 315,
+        "rome_service_exact_ms": 351.12,
+        "rome_service_ms": 352,
+        "source": "unified_obu_pi_receipt.json live M4 p50",
+        "taiwan_close_exact_ms": 92.91,
+        "taiwan_close_ms": 93,
+        "taiwan_service_exact_ms": 115.88,
+        "taiwan_service_ms": 116
+      },
+      "m4_v6_unified_fast_close": {
+        "platform": "Apple M4 LIVE unified (pool_tier1_update_unified + single-proof pool_fast_close_unified + Rust verify)",
+        "rome_close_exact_ms": 188.74,
+        "rome_close_ms": 189,
+        "rome_service_exact_ms": 219.8,
+        "rome_service_ms": 220,
+        "source": "unified_obu_pi_receipt.json live M4 p50",
+        "taiwan_close_exact_ms": 136.01,
+        "taiwan_close_ms": 137,
+        "taiwan_service_exact_ms": 169.29,
+        "taiwan_service_ms": 170
+      },
+      "pi4_same_task_isolated_tcb": {
+        "platform": "Raspberry Pi 4 LIVE (software-isolated OS process TCB + ECDSA-P256)",
+        "rome_close_exact_ms": 0.5472,
+        "rome_close_ms": 1,
+        "rome_service_exact_ms": 0.4711,
+        "rome_service_ms": 1,
+        "source": "unified_same_task_tcb_receipt.json (read-only ref)",
+        "taiwan_close_exact_ms": 0.4789,
+        "taiwan_close_ms": 1,
+        "taiwan_service_exact_ms": 0.4688,
+        "taiwan_service_ms": 1
+      },
+      "pi4_v6_unified_dispute_close_64mib": {
+        "platform": "Raspberry Pi 4 LIVE unified (64 MiB RLIMIT_AS, pool_tier2_update_unified + single-proof pool_dispute_close_lu_unified + Rust verify)",
+        "rome_close_exact_ms": 6430.7,
+        "rome_close_ms": 6431,
+        "rome_close_wal_full_exact_ms": 6471.24,
+        "rome_service_exact_ms": 7135.85,
+        "rome_service_ms": 7136,
+        "source": "unified_obu_pi_receipt.json live Pi 4 64MiB p50 (NO legacy 18.48s clock)",
+        "taiwan_close_exact_ms": 1385.39,
+        "taiwan_close_ms": 1386,
+        "taiwan_close_wal_full_exact_ms": 1398.01,
+        "taiwan_service_exact_ms": 1958.13,
+        "taiwan_service_ms": 1959
+      },
+      "pi4_v6_unified_fast_close_64mib": {
+        "platform": "Raspberry Pi 4 LIVE unified (64 MiB RLIMIT_AS, pool_tier1_update_unified + single-proof pool_fast_close_unified + Rust verify)",
+        "rome_close_exact_ms": 3220.91,
+        "rome_close_ms": 3221,
+        "rome_close_wal_full_exact_ms": 3235.02,
+        "rome_service_exact_ms": 3859.74,
+        "rome_service_ms": 3860,
+        "source": "unified_obu_pi_receipt.json live Pi 4 64MiB p50 (NO legacy 18.48s clock)",
+        "taiwan_close_exact_ms": 2236.83,
+        "taiwan_close_ms": 2237,
+        "taiwan_close_wal_full_exact_ms": 2249.72,
+        "taiwan_service_exact_ms": 2779.29,
+        "taiwan_service_ms": 2780
+      },
+      "pi4_v6_unified_fast_close_wal_full_64mib": {
+        "platform": "Raspberry Pi 4 LIVE unified (64 MiB RLIMIT_AS, arrival-to-cash WAL FULL)",
+        "rome_close_exact_ms": 3235.02,
+        "rome_close_ms": 3236,
+        "rome_service_exact_ms": 3859.74,
+        "rome_service_ms": 3860,
+        "source": "unified_obu_pi_receipt.json live Pi 4 64MiB arrival-to-cash WAL FULL p50",
+        "taiwan_close_exact_ms": 2249.72,
+        "taiwan_close_ms": 2250,
+        "taiwan_service_exact_ms": 2779.29,
+        "taiwan_service_ms": 2780
+      },
+      "plaintext_exact_zero_proving_overhead": {
+        "platform": "Plaintext Exact ideal clock (0 ms proving ceiling)",
+        "rome_close_exact_ms": 0.0,
+        "rome_close_ms": 0,
+        "rome_service_exact_ms": 0.0,
+        "rome_service_ms": 0,
+        "source": "idealized 0 ms ceiling",
+        "taiwan_close_exact_ms": 0.0,
+        "taiwan_close_ms": 0,
+        "taiwan_service_exact_ms": 0.0,
+        "taiwan_service_ms": 0
+      }
+    }
+  },
+  "unified_root": "<redacted-path>",
+  "verified_at_utc": "2026-12-02T09:36:51.815541+00:00",
+  "verifier_agent": "sys-verifier"
+}

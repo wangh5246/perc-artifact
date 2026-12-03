@@ -1,0 +1,400 @@
+{
+  "artifact_sha256": {
+    "PoolDisputeLifecycle.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle.tla": "4d494fa619aed5ef01ffc86905640376f36816ab500452f6d1ec45049d9cee5a",
+    "PoolDisputeLifecycle_DoubleResolveEscrow.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_DoubleResolveEscrow.tla": "65510049de2cfc3a89b69c1f1d82fb1109f47fea42a5b1c8c893377e9f3f5b92",
+    "PoolDisputeLifecycle_DoubleResolveEscrow_TTrace_1796196101.bin": "0f031ba014e60c8ebf70129c7eff583d60b3c51037470a88520c24f9dc315a22",
+    "PoolDisputeLifecycle_DoubleResolveEscrow_TTrace_1796196101.tla": "55a21a8dfb661fb88ef6646f13c756559c558217f0fd8dd4a8c7fae12ae4424d",
+    "PoolDisputeLifecycle_LeakingCloseResidual.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_LeakingCloseResidual.tla": "f8ccfa315435d8831ac94a19f9186769fb211e526d24811574f87f04930cf407",
+    "PoolDisputeLifecycle_LeakingCloseResidual_TTrace_1796196104.bin": "984a03d58172b40a130f9e5cd8170a211b50e47242ff08039c6bdc808e0a14b5",
+    "PoolDisputeLifecycle_LeakingCloseResidual_TTrace_1796196104.tla": "e40d02c47570845987988be980dc17d254f19b4556072ae41700c03c2a7c3d62",
+    "PoolDisputeLifecycle_NoDecommitClose.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_NoDecommitClose.tla": "89ab73466d762e51175ed9f835497f02d5a3024d340a1455e38ac168457215a4",
+    "PoolDisputeLifecycle_NoDecommitClose_TTrace_1796196091.bin": "f673ba35e2565d596d949c2212152d57689984e3ee693ad26e05a0878ef400e4",
+    "PoolDisputeLifecycle_NoDecommitClose_TTrace_1796196091.tla": "1bd0645bf3e8ec796097844277375109701ce0ba3118ec00bdd5c9accdc63781",
+    "PoolDisputeLifecycle_NoPoolVersionGuard.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_NoPoolVersionGuard.tla": "0051eb78f812dfa75429999dbc8dc0b705912e1b0e467f951a0f6408afa7b917",
+    "PoolDisputeLifecycle_NoPoolVersionGuard_TTrace_1796196087.bin": "6aaaf2dc02cc25da6bce8c70491ffb877849fb2635884ec629df50947e05c47f",
+    "PoolDisputeLifecycle_NoPoolVersionGuard_TTrace_1796196087.tla": "cadf4b5a013262e7acd06afe0f5719ef5714ea0c9bb3010a19d7535c1b4dab44",
+    "PoolDisputeLifecycle_NoRevCASGuard.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_NoRevCASGuard.tla": "ed12ad34819907bcdeeb5dae4374e8c92ce02f31780d7aebf97b963f20e52a58",
+    "PoolDisputeLifecycle_NoRevCASGuard_TTrace_1796196094.bin": "fd21af75b89f49d7bccf3ab70bc57bc8a731346c96a6cebb9ba7380cb68a5460",
+    "PoolDisputeLifecycle_NoRevCASGuard_TTrace_1796196094.tla": "bfc8b1d9e056313344b2a9e2806704abbb2c8614100a4cb6f00ad266c0a27b61",
+    "PoolDisputeLifecycle_OvercreditDisputeClose.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "PoolDisputeLifecycle_OvercreditDisputeClose.tla": "9fd8ca0ed5d158a56fd48791516ecc26141b5d83f76373c1a8ee35ad52ba6a8c",
+    "PoolDisputeLifecycle_OvercreditDisputeClose_TTrace_1796196098.bin": "1b290ac163562ae6272987bfe184ccf4fbfc9064e428f327b15a67d951c8fd5e",
+    "PoolDisputeLifecycle_OvercreditDisputeClose_TTrace_1796196098.tla": "765c182602c71e855d5e4a0067b15fc576c6b3c7fc6fe1ffd088d083f57908d5",
+    "tlc_v6_mutant_doubleresolveescrow_output.txt": "8bd16240d7113b7a08ad33d085e908890655ecf35fa9a27574047562e8504c77",
+    "tlc_v6_mutant_leakingcloseresidual_output.txt": "d08c43632197280d2994755e80c4fe9949b5fae3afd361e6b6c1b50987c3d1e7",
+    "tlc_v6_mutant_nodecommitclose_output.txt": "f9fbb38214e3739bf7795fb9150ccc974ae6c78f3cabe6f1d1cf4efbf7ae0d48",
+    "tlc_v6_mutant_nopoolversionguard_output.txt": "c770506694ff64fc66e82775060a6cc440c2e57db6a17bcd3934f46f10b1889e",
+    "tlc_v6_mutant_norevcasguard_output.txt": "518373b2035998d878772680d5525e4900fa90fca47a268fe6d3cdf1db41e1d3",
+    "tlc_v6_mutant_overcreditdisputeclose_output.txt": "82535771bdbe7ec87209022e5dd8eeaaced99b4a980eb465e0364e387c80522c",
+    "tlc_v6_safe_output.txt": "94867b686962a8eb2ca9dddd66bf941cf8f7029234bdab228bbf9c74deeda758",
+    "verify_v6_tla_bfs.py": "4f7285e8560f09ce1c94e80f03a0423b0db12b96fd1199661d2c91998dc87e9a"
+  },
+  "explicit_model_boundaries": {
+    "bounded_state_space": "Bounded fleet (NumVehicles=3, NumWorkers=2, InitB0=5, Deposit=3, ExactToll=1, LowerBound=0, UpperBound=2, MaxRev=1). Bounded model checking verifies protocol-logic & race safety within bounds, not an unbounded implementation refinement proof.",
+    "cryptographic_abstraction": "Groth16 knowledge soundness (enforcing 0 <= R_v <= D - U^* and R_pool >= sigma), BabyJubJub Pedersen hiding/binding, Poseidon collision resistance, and Ed25519 signature unforgeability on missing-slot dispute resolutions are assumed action guards, not proved by TLC.",
+    "storage_abstraction": "SQLite WAL BEGIN IMMEDIATE serialization and single-query tear-free snapshot isolation are assumed atomic in TLC and separately tested in Rust multi-threaded unit tests."
+  },
+  "one_to_one_ledger_to_tla_mapping": [
+    {
+      "enforcing_actions": [
+        "EnrollBaseSolvent",
+        "CommitWorker(ARRIVE_SHORTFALL|UPDATE|FAST_CLOSE|DISPUTE_CLOSE)",
+        "ResolveDisputeEscrow",
+        "ExpireDisputeEscrow",
+        "TimeoutSession"
+      ],
+      "notes": "Monotonically bumped inside BEGIN IMMEDIATE; shortfall arrivals CAS-check (expectedPoolVersion, expectedSpendSeq).",
+      "protected_invariants": [
+        "NoStaleShortfallSpend",
+        "ZeroOverdraft"
+      ],
+      "sqlite_rust_field": "accounts.pool_version / accounts.spend_seq",
+      "tla_variable": "poolVersion, spendSeq"
+    },
+    {
+      "enforcing_actions": [
+        "EnrollBaseSolvent",
+        "CommitWorker(ARRIVE_SHORTFALL|FAST_CLOSE|DISPUTE_CLOSE)",
+        "ResolveDisputeEscrow",
+        "TimeoutSession"
+      ],
+      "notes": "B_base = funded - sum_closed Q - sum_escrow (L_* + gap) - sum_active D. Immediately credits D - Q (fast close) or D - U^* (provisional dispute close) at t_cash, and U^* - Q_true at t_resolve.",
+      "protected_invariants": [
+        "ZeroOverdraft",
+        "CloseAndEscrowConservation"
+      ],
+      "sqlite_rust_field": "accounts.b_base / accounts.s_spent",
+      "tla_variable": "bBase, sSpent"
+    },
+    {
+      "enforcing_actions": [
+        "CommitWorker(DISPUTE_CLOSE)",
+        "ResolveDisputeEscrow",
+        "ExpireDisputeEscrow"
+      ],
+      "notes": "Holds disputed interval U^* - L_* in DISPUTE_ESCROW so operator has 0 uncovered risk while undisputed D - U^* is spendable immediately at t_cash.",
+      "protected_invariants": [
+        "CloseAndEscrowConservation",
+        "ZeroOverdraft"
+      ],
+      "sqlite_rust_field": "accounts.dispute_locked_total / sessions.dispute_locked",
+      "tla_variable": "disputeLockedTotal, disputeLocked[v]"
+    },
+    {
+      "enforcing_actions": [
+        "CommitWorker(UPDATE|FAST_CLOSE|DISPUTE_CLOSE)",
+        "TimeoutSession"
+      ],
+      "notes": "Homomorphic BabyJubJub Pedersen sum over ACTIVE sessions only; C_{R,v} is retired on FAST_CLOSE, DISPUTE_CLOSE, or TIMEOUT.",
+      "protected_invariants": [
+        "ZeroOverdraft",
+        "CloseAndEscrowConservation"
+      ],
+      "sqlite_rust_field": "accounts.(pool_cx, pool_cy) / sessions.(comm_x, comm_y)",
+      "tla_variable": "cPool, sessionComm[v]"
+    },
+    {
+      "enforcing_actions": [
+        "CommitWorker(FAST_CLOSE|DISPUTE_CLOSE)",
+        "ResolveDisputeEscrow",
+        "ExpireDisputeEscrow",
+        "TimeoutSession"
+      ],
+      "notes": "Strict phase CAS prevents double close, update after close, and double dispute resolution.",
+      "protected_invariants": [
+        "SingleCreditPerRev",
+        "CloseAndEscrowConservation"
+      ],
+      "sqlite_rust_field": "sessions.phase (ACTIVE -> CLOSED | ACTIVE -> DISPUTE_ESCROW -> CLOSED | ACTIVE -> TIMEOUT)",
+      "tla_variable": "phase[v], resolveCount[v]"
+    },
+    {
+      "enforcing_actions": [
+        "CommitWorker(FAST_CLOSE|DISPUTE_CLOSE)"
+      ],
+      "notes": "Emits ONLY (sid, Q_i, 0, tx_hash, pool_ver') or (sid, L_*, dispute_gap, tx_hash, pool_ver') with zero leakage of hidden R_i.",
+      "protected_invariants": [
+        "ZeroResidualLeak",
+        "CloseAndEscrowConservation"
+      ],
+      "sqlite_rust_field": "refund_wire == 0 guard on admit_zero_residual_fast_close & admit_provisional_dispute_close",
+      "tla_variable": "closeTranscript[v].leaksR"
+    }
+  ],
+  "schema": "perc.unified.tla_ledger_mapping.v1",
+  "status": "PASS",
+  "unified_pool_dispute_lifecycle_model": {
+    "all_reachability_witnesses_hit": true,
+    "cfg_path": "<redacted-path>",
+    "constants": {
+      "Deposit": 3,
+      "DisputeGap": 2,
+      "ExactToll": 1,
+      "InitB0": 5,
+      "LowerBound": 0,
+      "MaxRev": 1,
+      "NumVehicles": 3,
+      "NumWorkers": 2,
+      "UpperBound": 2
+    },
+    "mutants_caught": 6,
+    "mutants_total": 6,
+    "negative_mutants": {
+      "DoubleResolveEscrow": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "SingleCreditPerRev",
+          "CloseAndEscrowConservation"
+        ],
+        "python_bfs": {
+          "distinct_states": 466,
+          "elapsed_s": 0.002,
+          "first_violation": {
+            "action": "ResolveDisputeEscrow",
+            "depth": 6,
+            "invariants": [
+              "SingleCreditPerRev",
+              "CloseAndEscrowConservation"
+            ]
+          },
+          "generated_states": 630,
+          "max_depth": 6,
+          "passed": false
+        },
+        "removed_guard": "phase[v] == DISPUTE_ESCROW terminal guard preventing double-resolution unlock",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 6,
+          "distinct_states": 460,
+          "generated_states": 604,
+          "no_error": false,
+          "queue_left": 299,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "SingleCreditPerRev"
+        },
+        "tlc_output": "<redacted-path>"
+      },
+      "LeakingCloseResidual": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "ZeroResidualLeak"
+        ],
+        "python_bfs": {
+          "distinct_states": 45,
+          "elapsed_s": 0.0,
+          "first_violation": {
+            "action": "CommitFastClose",
+            "depth": 4,
+            "invariants": [
+              "ZeroResidualLeak"
+            ]
+          },
+          "generated_states": 45,
+          "max_depth": 4,
+          "passed": false
+        },
+        "removed_guard": "refundWire === 0 Zero-Residual-Leak guard on Fast-Close and Provisional Dispute Close",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 4,
+          "distinct_states": 39,
+          "generated_states": 39,
+          "no_error": false,
+          "queue_left": 24,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "ZeroResidualLeak"
+        },
+        "tlc_output": "<redacted-path>"
+      },
+      "NoDecommitClose": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "CloseAndEscrowConservation"
+        ],
+        "python_bfs": {
+          "distinct_states": 363,
+          "elapsed_s": 0.002,
+          "first_violation": {
+            "action": "CommitFastClose",
+            "depth": 6,
+            "invariants": [
+              "CloseAndEscrowConservation"
+            ]
+          },
+          "generated_states": 473,
+          "max_depth": 6,
+          "passed": false
+        },
+        "removed_guard": "Homomorphic C_pool <- C_pool - C_{R,v} decommitment on Fast-Close and Provisional Dispute Close",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 7,
+          "distinct_states": 967,
+          "generated_states": 1380,
+          "no_error": false,
+          "queue_left": 630,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "CloseAndEscrowConservation"
+        },
+        "tlc_output": "<redacted-path>"
+      },
+      "NoPoolVersionGuard": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "NoStaleShortfallSpend",
+          "ZeroOverdraft"
+        ],
+        "python_bfs": {
+          "distinct_states": 1059,
+          "elapsed_s": 0.008,
+          "first_violation": {
+            "action": "CommitArriveNoPoolVer",
+            "depth": 7,
+            "invariants": [
+              "NoStaleShortfallSpend"
+            ]
+          },
+          "generated_states": 1507,
+          "max_depth": 7,
+          "passed": false
+        },
+        "removed_guard": "expectedPoolVersion == poolVersion /\\ expectedSpendSeq == spendSeq CAS guard in ARRIVE_SHORTFALL",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 8,
+          "distinct_states": 2707,
+          "generated_states": 4234,
+          "no_error": false,
+          "queue_left": 1769,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "NoStaleShortfallSpend"
+        },
+        "tlc_output": "<redacted-path>"
+      },
+      "NoRevCASGuard": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "SingleCreditPerRev"
+        ],
+        "python_bfs": {
+          "distinct_states": 336,
+          "elapsed_s": 0.002,
+          "first_violation": {
+            "action": "CommitUpdateNoRevCAS",
+            "depth": 6,
+            "invariants": [
+              "SingleCreditPerRev"
+            ]
+          },
+          "generated_states": 431,
+          "max_depth": 6,
+          "passed": false
+        },
+        "removed_guard": "rev[v] == expectedRev CAS predecessor check on UPDATE",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 7,
+          "distinct_states": 836,
+          "generated_states": 1178,
+          "no_error": false,
+          "queue_left": 548,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "SingleCreditPerRev"
+        },
+        "tlc_output": "<redacted-path>"
+      },
+      "OvercreditDisputeClose": {
+        "caught_by_both": true,
+        "cfg": "<redacted-path>",
+        "expected_invariants": [
+          "CloseAndEscrowConservation",
+          "ZeroOverdraft"
+        ],
+        "python_bfs": {
+          "distinct_states": 51,
+          "elapsed_s": 0.0,
+          "first_violation": {
+            "action": "CommitDisputeClose",
+            "depth": 4,
+            "invariants": [
+              "CloseAndEscrowConservation"
+            ]
+          },
+          "generated_states": 51,
+          "max_depth": 4,
+          "passed": false
+        },
+        "removed_guard": "Escrow holdback (credits D - L_* instead of D - U^* immediately at t_cash in DISPUTE_CLOSE)",
+        "tla": "<redacted-path>",
+        "tlc": {
+          "depth": 5,
+          "distinct_states": 90,
+          "generated_states": 106,
+          "no_error": false,
+          "queue_left": 62,
+          "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+          "violated_invariant": "CloseAndEscrowConservation"
+        },
+        "tlc_output": "<redacted-path>"
+      }
+    },
+    "python_bfs_safe": {
+      "action_counts": {
+        "BeginVerifyDisputeClose": 115554,
+        "BeginVerifyFastClose": 115554,
+        "BeginVerifyPoolUpdate": 59484,
+        "BeginVerifyShortfallArrival": 1176,
+        "CommitArriveRejectStale": 140100,
+        "CommitArriveShortfall": 1176,
+        "CommitDisputeClose": 115554,
+        "CommitDisputeCloseRejectCAS": 334860,
+        "CommitFastClose": 115554,
+        "CommitFastCloseRejectCAS": 334860,
+        "CommitUpdate": 59484,
+        "CommitUpdateRejectCAS": 339816,
+        "EnrollBaseSolvent": 19785,
+        "ExpireDisputeEscrow": 202134,
+        "ResolveDisputeEscrow": 606402,
+        "TimeoutSession": 396930
+      },
+      "distinct_states": 947921,
+      "elapsed_s": 14.789,
+      "first_violation": null,
+      "generated_states": 2958424,
+      "max_depth": 22,
+      "passed": true,
+      "reachability_witnesses": {
+        "dispute_close_while_s_spent_gt_0": true,
+        "dispute_expired_at_upper": true,
+        "dispute_resolved_q_lt_upper": true,
+        "fast_close_while_s_spent_gt_0": true,
+        "immediate_spend_during_dispute_escrow": true,
+        "post_resolve_shortfall_arrival": true,
+        "stale_pool_version_reject": true
+      }
+    },
+    "spec_path": "<redacted-path>",
+    "tlc_safe": {
+      "depth": 22,
+      "distinct_states": 947921,
+      "generated_states": 2958424,
+      "no_error": true,
+      "queue_left": 0,
+      "tlc_version": "2026.11.28.004411 (rev: 40a7882)",
+      "violated_invariant": null
+    },
+    "tlc_safe_output": "<redacted-path>",
+    "tlc_vs_bfs_exact_parity": true
+  }
+}

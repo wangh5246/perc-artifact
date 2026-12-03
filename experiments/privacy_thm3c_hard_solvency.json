@@ -1,0 +1,5175 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "beta_0_5_strictly_positive_under_thm3c": true,
+    "binary_and_multi_outcome_lps_tight_within_1e_11": true,
+    "dense_grid_covers_beta_0_to_0_5": true,
+    "dp_delta_ge_1_minus_beta_all_eps_tight_within_1e_11": true,
+    "real_hold_classes_verified": true
+  },
+  "elapsed_s": 0.664,
+  "generated_at": "2026-12-02T15:07:15+0800",
+  "real_hold_classes_realization": {
+    "rome_radius2_8slot": {
+      "all_pairs_satisfy_thm3c_hard_solvency_bound": true,
+      "beta_0_5_example_thm3c_vs_thm3a": {
+        "beta": 0.5,
+        "thm3a_lmax_bits": 0.0,
+        "thm3a_tv_lb": 0.0,
+        "thm3c_lmax_bits": 0.5849625007,
+        "thm3c_min_delta_all_eps": 0.5,
+        "thm3c_tv_lb": 0.5
+      },
+      "n_trips": 330,
+      "nontrivial_class_ticks": 44,
+      "ordered_separable_release_pairs": 22611,
+      "total_hold_classes": 14
+    },
+    "taiwan_holdout": {
+      "all_pairs_satisfy_thm3c_hard_solvency_bound": true,
+      "beta_0_5_example_thm3c_vs_thm3a": {
+        "beta": 0.5,
+        "thm3a_lmax_bits": 0.0,
+        "thm3a_tv_lb": 0.0,
+        "thm3c_lmax_bits": 0.5849625007,
+        "thm3c_min_delta_all_eps": 0.5,
+        "thm3c_tv_lb": 0.5
+      },
+      "n_trips": 2000,
+      "nontrivial_class_ticks": 3517,
+      "ordered_separable_release_pairs": 6849,
+      "total_hold_classes": 95
+    }
+  },
+  "schema": "perc.unified.task1.thm3c_hard_solvency.v1",
+  "theorem_3c_verification": {
+    "all_binary_and_multi_outcome_tight_within_1e_11": true,
+    "all_dp_eps_independent_tight_within_1e_11": true,
+    "dense_grid": [
+      {
+        "beta": 0.0,
+        "beta_exact": "0",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 1.0,
+          "lmax_tightening_gain_bits": 0.0,
+          "tv_lb_1_minus_2beta": 1.0,
+          "tv_tightening_gain_beta": 0.0
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 1.0,
+          "lp_binary_min_lmax_bits": 1.0,
+          "lp_binary_min_tv": 1.0,
+          "lp_multi_outcome_6_min_lmax_bits": 1.0,
+          "lp_multi_outcome_6_min_tv": 1.0,
+          "min_delta_all_eps": 1.0,
+          "tv_exact": "1",
+          "tv_lb": 1.0,
+          "uniform_bayes_gain_lb_pp": 50.0,
+          "witness_binary_lmax_bits": 1.0,
+          "witness_binary_tv": 1.0,
+          "witness_uniform_bayes_gain_pp": 50.0
+        },
+        "utility_floor_1_minus_beta": 1.0
+      },
+      {
+        "beta": 0.001,
+        "beta_exact": "1/1000",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9985565831,
+          "lmax_tightening_gain_bits": 0.000721889,
+          "tv_lb_1_minus_2beta": 0.998,
+          "tv_tightening_gain_beta": 0.001
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.999,
+              "gap": 0.0,
+              "lp_min_delta": 0.999,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9992784721,
+          "lp_binary_min_lmax_bits": 0.9992784721,
+          "lp_binary_min_tv": 0.999,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9992784721,
+          "lp_multi_outcome_6_min_tv": 0.999,
+          "min_delta_all_eps": 0.999,
+          "tv_exact": "999/1000",
+          "tv_lb": 0.999,
+          "uniform_bayes_gain_lb_pp": 49.95,
+          "witness_binary_lmax_bits": 0.9992784721,
+          "witness_binary_tv": 0.999,
+          "witness_uniform_bayes_gain_pp": 49.95
+        },
+        "utility_floor_1_minus_beta": 0.999
+      },
+      {
+        "beta": 0.005,
+        "beta_exact": "1/200",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9927684308,
+          "lmax_tightening_gain_bits": 0.0036203157,
+          "tv_lb_1_minus_2beta": 0.99,
+          "tv_tightening_gain_beta": 0.005
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.995,
+              "gap": 0.0,
+              "lp_min_delta": 0.995,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9963887464,
+          "lp_binary_min_lmax_bits": 0.9963887464,
+          "lp_binary_min_tv": 0.995,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9963887464,
+          "lp_multi_outcome_6_min_tv": 0.995,
+          "min_delta_all_eps": 0.995,
+          "tv_exact": "199/200",
+          "tv_lb": 0.995,
+          "uniform_bayes_gain_lb_pp": 49.75,
+          "witness_binary_lmax_bits": 0.9963887464,
+          "witness_binary_tv": 0.995,
+          "witness_uniform_bayes_gain_pp": 49.75
+        },
+        "utility_floor_1_minus_beta": 0.995
+      },
+      {
+        "beta": 0.01,
+        "beta_exact": "1/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9855004303,
+          "lmax_tightening_gain_bits": 0.0072680005,
+          "tv_lb_1_minus_2beta": 0.98,
+          "tv_tightening_gain_beta": 0.01
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9927684308,
+          "lp_binary_min_lmax_bits": 0.9927684308,
+          "lp_binary_min_tv": 0.99,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9927684308,
+          "lp_multi_outcome_6_min_tv": 0.99,
+          "min_delta_all_eps": 0.99,
+          "tv_exact": "99/100",
+          "tv_lb": 0.99,
+          "uniform_bayes_gain_lb_pp": 49.5,
+          "witness_binary_lmax_bits": 0.9927684308,
+          "witness_binary_tv": 0.99,
+          "witness_uniform_bayes_gain_pp": 49.5
+        },
+        "utility_floor_1_minus_beta": 0.99
+      },
+      {
+        "beta": 0.02,
+        "beta_exact": "1/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9708536543,
+          "lmax_tightening_gain_bits": 0.014646776,
+          "tv_lb_1_minus_2beta": 0.96,
+          "tv_tightening_gain_beta": 0.02
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.98,
+              "gap": 0.0,
+              "lp_min_delta": 0.98,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9855004303,
+          "lp_binary_min_lmax_bits": 0.9855004303,
+          "lp_binary_min_tv": 0.98,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9855004303,
+          "lp_multi_outcome_6_min_tv": 0.98,
+          "min_delta_all_eps": 0.98,
+          "tv_exact": "49/50",
+          "tv_lb": 0.98,
+          "uniform_bayes_gain_lb_pp": 49.0,
+          "witness_binary_lmax_bits": 0.9855004303,
+          "witness_binary_tv": 0.98,
+          "witness_uniform_bayes_gain_pp": 49.0
+        },
+        "utility_floor_1_minus_beta": 0.98
+      },
+      {
+        "beta": 0.025,
+        "beta_exact": "1/40",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.963474124,
+          "lmax_tightening_gain_bits": 0.0183785293,
+          "tv_lb_1_minus_2beta": 0.95,
+          "tv_tightening_gain_beta": 0.025
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.975,
+              "gap": 0.0,
+              "lp_min_delta": 0.975,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9818526533,
+          "lp_binary_min_lmax_bits": 0.9818526533,
+          "lp_binary_min_tv": 0.975,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9818526533,
+          "lp_multi_outcome_6_min_tv": 0.975,
+          "min_delta_all_eps": 0.975,
+          "tv_exact": "39/40",
+          "tv_lb": 0.975,
+          "uniform_bayes_gain_lb_pp": 48.75,
+          "witness_binary_lmax_bits": 0.9818526533,
+          "witness_binary_tv": 0.975,
+          "witness_uniform_bayes_gain_pp": 48.75
+        },
+        "utility_floor_1_minus_beta": 0.975
+      },
+      {
+        "beta": 0.03,
+        "beta_exact": "3/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9560566524,
+          "lmax_tightening_gain_bits": 0.0221389773,
+          "tv_lb_1_minus_2beta": 0.94,
+          "tv_tightening_gain_beta": 0.03
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.97,
+              "gap": 0.0,
+              "lp_min_delta": 0.97,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9781956297,
+          "lp_binary_min_lmax_bits": 0.9781956297,
+          "lp_binary_min_tv": 0.97,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9781956297,
+          "lp_multi_outcome_6_min_tv": 0.97,
+          "min_delta_all_eps": 0.97,
+          "tv_exact": "97/100",
+          "tv_lb": 0.97,
+          "uniform_bayes_gain_lb_pp": 48.5,
+          "witness_binary_lmax_bits": 0.9781956297,
+          "witness_binary_tv": 0.97,
+          "witness_uniform_bayes_gain_pp": 48.5
+        },
+        "utility_floor_1_minus_beta": 0.97
+      },
+      {
+        "beta": 0.04,
+        "beta_exact": "1/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9411063109,
+          "lmax_tightening_gain_bits": 0.0297473434,
+          "tv_lb_1_minus_2beta": 0.92,
+          "tv_tightening_gain_beta": 0.04
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.96,
+              "gap": 0.0,
+              "lp_min_delta": 0.96,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9708536543,
+          "lp_binary_min_lmax_bits": 0.9708536543,
+          "lp_binary_min_tv": 0.96,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9708536543,
+          "lp_multi_outcome_6_min_tv": 0.96,
+          "min_delta_all_eps": 0.96,
+          "tv_exact": "24/25",
+          "tv_lb": 0.96,
+          "uniform_bayes_gain_lb_pp": 48.0,
+          "witness_binary_lmax_bits": 0.9708536543,
+          "witness_binary_tv": 0.96,
+          "witness_uniform_bayes_gain_pp": 48.0
+        },
+        "utility_floor_1_minus_beta": 0.96
+      },
+      {
+        "beta": 0.05,
+        "beta_exact": "1/20",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9259994186,
+          "lmax_tightening_gain_bits": 0.0374747054,
+          "tv_lb_1_minus_2beta": 0.9,
+          "tv_tightening_gain_beta": 0.05
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.963474124,
+          "lp_binary_min_lmax_bits": 0.963474124,
+          "lp_binary_min_tv": 0.95,
+          "lp_multi_outcome_6_min_lmax_bits": 0.963474124,
+          "lp_multi_outcome_6_min_tv": 0.95,
+          "min_delta_all_eps": 0.95,
+          "tv_exact": "19/20",
+          "tv_lb": 0.95,
+          "uniform_bayes_gain_lb_pp": 47.5,
+          "witness_binary_lmax_bits": 0.963474124,
+          "witness_binary_tv": 0.95,
+          "witness_uniform_bayes_gain_pp": 47.5
+        },
+        "utility_floor_1_minus_beta": 0.95
+      },
+      {
+        "beta": 0.06,
+        "beta_exact": "3/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9107326619,
+          "lmax_tightening_gain_bits": 0.0453239905,
+          "tv_lb_1_minus_2beta": 0.88,
+          "tv_tightening_gain_beta": 0.06
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.94,
+              "gap": 0.0,
+              "lp_min_delta": 0.94,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9560566524,
+          "lp_binary_min_lmax_bits": 0.9560566524,
+          "lp_binary_min_tv": 0.94,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9560566524,
+          "lp_multi_outcome_6_min_tv": 0.94,
+          "min_delta_all_eps": 0.94,
+          "tv_exact": "47/50",
+          "tv_lb": 0.94,
+          "uniform_bayes_gain_lb_pp": 47.0,
+          "witness_binary_lmax_bits": 0.9560566524,
+          "witness_binary_tv": 0.94,
+          "witness_uniform_bayes_gain_pp": 47.0
+        },
+        "utility_floor_1_minus_beta": 0.94
+      },
+      {
+        "beta": 0.07,
+        "beta_exact": "7/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8953026213,
+          "lmax_tightening_gain_bits": 0.0532982262,
+          "tv_lb_1_minus_2beta": 0.86,
+          "tv_tightening_gain_beta": 0.07
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.93,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.93,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9486008475,
+          "lp_binary_min_lmax_bits": 0.9486008475,
+          "lp_binary_min_tv": 0.93,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9486008475,
+          "lp_multi_outcome_6_min_tv": 0.93,
+          "min_delta_all_eps": 0.93,
+          "tv_exact": "93/100",
+          "tv_lb": 0.93,
+          "uniform_bayes_gain_lb_pp": 46.5,
+          "witness_binary_lmax_bits": 0.9486008475,
+          "witness_binary_tv": 0.93,
+          "witness_uniform_bayes_gain_pp": 46.5
+        },
+        "utility_floor_1_minus_beta": 0.93
+      },
+      {
+        "beta": 0.08,
+        "beta_exact": "2/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8797057663,
+          "lmax_tightening_gain_bits": 0.0614005447,
+          "tv_lb_1_minus_2beta": 0.84,
+          "tv_tightening_gain_beta": 0.08
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.92,
+              "gap": 0.0,
+              "lp_min_delta": 0.92,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9411063109,
+          "lp_binary_min_lmax_bits": 0.9411063109,
+          "lp_binary_min_tv": 0.92,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9411063109,
+          "lp_multi_outcome_6_min_tv": 0.92,
+          "min_delta_all_eps": 0.92,
+          "tv_exact": "23/25",
+          "tv_lb": 0.92,
+          "uniform_bayes_gain_lb_pp": 46.0,
+          "witness_binary_lmax_bits": 0.9411063109,
+          "witness_binary_tv": 0.92,
+          "witness_uniform_bayes_gain_pp": 46.0
+        },
+        "utility_floor_1_minus_beta": 0.92
+      },
+      {
+        "beta": 0.09,
+        "beta_exact": "9/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8639384504,
+          "lmax_tightening_gain_bits": 0.0696341878,
+          "tv_lb_1_minus_2beta": 0.82,
+          "tv_tightening_gain_beta": 0.09
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.91,
+              "gap": 0.0,
+              "lp_min_delta": 0.91,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9335726383,
+          "lp_binary_min_lmax_bits": 0.9335726383,
+          "lp_binary_min_tv": 0.91,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9335726383,
+          "lp_multi_outcome_6_min_tv": 0.91,
+          "min_delta_all_eps": 0.91,
+          "tv_exact": "91/100",
+          "tv_lb": 0.91,
+          "uniform_bayes_gain_lb_pp": 45.5,
+          "witness_binary_lmax_bits": 0.9335726383,
+          "witness_binary_tv": 0.91,
+          "witness_uniform_bayes_gain_pp": 45.5
+        },
+        "utility_floor_1_minus_beta": 0.91
+      },
+      {
+        "beta": 0.1,
+        "beta_exact": "1/10",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8479969066,
+          "lmax_tightening_gain_bits": 0.078002512,
+          "tv_lb_1_minus_2beta": 0.8,
+          "tv_tightening_gain_beta": 0.1
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9259994186,
+          "lp_binary_min_lmax_bits": 0.9259994186,
+          "lp_binary_min_tv": 0.9,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9259994186,
+          "lp_multi_outcome_6_min_tv": 0.9,
+          "min_delta_all_eps": 0.9,
+          "tv_exact": "9/10",
+          "tv_lb": 0.9,
+          "uniform_bayes_gain_lb_pp": 45.0,
+          "witness_binary_lmax_bits": 0.9259994186,
+          "witness_binary_tv": 0.9,
+          "witness_uniform_bayes_gain_pp": 45.0
+        },
+        "utility_floor_1_minus_beta": 0.9
+      },
+      {
+        "beta": 0.11,
+        "beta_exact": "11/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8318772412,
+          "lmax_tightening_gain_bits": 0.0865089933,
+          "tv_lb_1_minus_2beta": 0.78,
+          "tv_tightening_gain_beta": 0.11
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.89,
+              "gap": 0.0,
+              "lp_min_delta": 0.89,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9183862344,
+          "lp_binary_min_lmax_bits": 0.9183862344,
+          "lp_binary_min_tv": 0.89,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9183862344,
+          "lp_multi_outcome_6_min_tv": 0.89,
+          "min_delta_all_eps": 0.89,
+          "tv_exact": "89/100",
+          "tv_lb": 0.89,
+          "uniform_bayes_gain_lb_pp": 44.5,
+          "witness_binary_lmax_bits": 0.9183862344,
+          "witness_binary_tv": 0.89,
+          "witness_uniform_bayes_gain_pp": 44.5
+        },
+        "utility_floor_1_minus_beta": 0.89
+      },
+      {
+        "beta": 0.12,
+        "beta_exact": "3/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8155754289,
+          "lmax_tightening_gain_bits": 0.095157233,
+          "tv_lb_1_minus_2beta": 0.76,
+          "tv_tightening_gain_beta": 0.12
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.88,
+              "gap": 0.0,
+              "lp_min_delta": 0.88,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9107326619,
+          "lp_binary_min_lmax_bits": 0.9107326619,
+          "lp_binary_min_tv": 0.88,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9107326619,
+          "lp_multi_outcome_6_min_tv": 0.88,
+          "min_delta_all_eps": 0.88,
+          "tv_exact": "22/25",
+          "tv_lb": 0.88,
+          "uniform_bayes_gain_lb_pp": 44.0,
+          "witness_binary_lmax_bits": 0.9107326619,
+          "witness_binary_tv": 0.88,
+          "witness_uniform_bayes_gain_pp": 44.0
+        },
+        "utility_floor_1_minus_beta": 0.88
+      },
+      {
+        "beta": 0.125,
+        "beta_exact": "1/8",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8073549221,
+          "lmax_tightening_gain_bits": 0.0995356736,
+          "tv_lb_1_minus_2beta": 0.75,
+          "tv_tightening_gain_beta": 0.125
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.875,
+              "gap": 0.0,
+              "lp_min_delta": 0.875,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9068905956,
+          "lp_binary_min_lmax_bits": 0.9068905956,
+          "lp_binary_min_tv": 0.875,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9068905956,
+          "lp_multi_outcome_6_min_tv": 0.875,
+          "min_delta_all_eps": 0.875,
+          "tv_exact": "7/8",
+          "tv_lb": 0.875,
+          "uniform_bayes_gain_lb_pp": 43.75,
+          "witness_binary_lmax_bits": 0.9068905956,
+          "witness_binary_tv": 0.875,
+          "witness_uniform_bayes_gain_pp": 43.75
+        },
+        "utility_floor_1_minus_beta": 0.875
+      },
+      {
+        "beta": 0.13,
+        "beta_exact": "13/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.7990873061,
+          "lmax_tightening_gain_bits": 0.103950964,
+          "tv_lb_1_minus_2beta": 0.74,
+          "tv_tightening_gain_beta": 0.13
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.87,
+              "gap": 0.0,
+              "lp_min_delta": 0.87,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9030382701,
+          "lp_binary_min_lmax_bits": 0.9030382701,
+          "lp_binary_min_tv": 0.87,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9030382701,
+          "lp_multi_outcome_6_min_tv": 0.87,
+          "min_delta_all_eps": 0.87,
+          "tv_exact": "87/100",
+          "tv_lb": 0.87,
+          "uniform_bayes_gain_lb_pp": 43.5,
+          "witness_binary_lmax_bits": 0.9030382701,
+          "witness_binary_tv": 0.87,
+          "witness_uniform_bayes_gain_pp": 43.5
+        },
+        "utility_floor_1_minus_beta": 0.87
+      },
+      {
+        "beta": 0.14,
+        "beta_exact": "7/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.7824085649,
+          "lmax_tightening_gain_bits": 0.1128940564,
+          "tv_lb_1_minus_2beta": 0.72,
+          "tv_tightening_gain_beta": 0.14
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.86,
+              "gap": 0.0,
+              "lp_min_delta": 0.86,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8953026213,
+          "lp_binary_min_lmax_bits": 0.8953026213,
+          "lp_binary_min_tv": 0.86,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8953026213,
+          "lp_multi_outcome_6_min_tv": 0.86,
+          "min_delta_all_eps": 0.86,
+          "tv_exact": "43/50",
+          "tv_lb": 0.86,
+          "uniform_bayes_gain_lb_pp": 43.0,
+          "witness_binary_lmax_bits": 0.8953026213,
+          "witness_binary_tv": 0.86,
+          "witness_uniform_bayes_gain_pp": 43.0
+        },
+        "utility_floor_1_minus_beta": 0.86
+      },
+      {
+        "beta": 0.15,
+        "beta_exact": "3/20",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.7655347464,
+          "lmax_tightening_gain_bits": 0.1219905244,
+          "tv_lb_1_minus_2beta": 0.7,
+          "tv_tightening_gain_beta": 0.15
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.85,
+              "gap": 0.0,
+              "lp_min_delta": 0.85,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8875252707,
+          "lp_binary_min_lmax_bits": 0.8875252707,
+          "lp_binary_min_tv": 0.85,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8875252707,
+          "lp_multi_outcome_6_min_tv": 0.85,
+          "min_delta_all_eps": 0.85,
+          "tv_exact": "17/20",
+          "tv_lb": 0.85,
+          "uniform_bayes_gain_lb_pp": 42.5,
+          "witness_binary_lmax_bits": 0.8875252707,
+          "witness_binary_tv": 0.85,
+          "witness_uniform_bayes_gain_pp": 42.5
+        },
+        "utility_floor_1_minus_beta": 0.85
+      },
+      {
+        "beta": 0.16,
+        "beta_exact": "4/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.748461233,
+          "lmax_tightening_gain_bits": 0.1312445333,
+          "tv_lb_1_minus_2beta": 0.68,
+          "tv_tightening_gain_beta": 0.16
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.84,
+              "gap": 0.0,
+              "lp_min_delta": 0.84,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8797057663,
+          "lp_binary_min_lmax_bits": 0.8797057663,
+          "lp_binary_min_tv": 0.84,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8797057663,
+          "lp_multi_outcome_6_min_tv": 0.84,
+          "min_delta_all_eps": 0.84,
+          "tv_exact": "21/25",
+          "tv_lb": 0.84,
+          "uniform_bayes_gain_lb_pp": 42.0,
+          "witness_binary_lmax_bits": 0.8797057663,
+          "witness_binary_tv": 0.84,
+          "witness_uniform_bayes_gain_pp": 42.0
+        },
+        "utility_floor_1_minus_beta": 0.84
+      },
+      {
+        "beta": 0.17,
+        "beta_exact": "17/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.7311832416,
+          "lmax_tightening_gain_bits": 0.1406604069,
+          "tv_lb_1_minus_2beta": 0.66,
+          "tv_tightening_gain_beta": 0.17
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.83,
+              "gap": 0.0,
+              "lp_min_delta": 0.83,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8718436485,
+          "lp_binary_min_lmax_bits": 0.8718436485,
+          "lp_binary_min_tv": 0.83,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8718436485,
+          "lp_multi_outcome_6_min_tv": 0.83,
+          "min_delta_all_eps": 0.83,
+          "tv_exact": "83/100",
+          "tv_lb": 0.83,
+          "uniform_bayes_gain_lb_pp": 41.5,
+          "witness_binary_lmax_bits": 0.8718436485,
+          "witness_binary_tv": 0.83,
+          "witness_uniform_bayes_gain_pp": 41.5
+        },
+        "utility_floor_1_minus_beta": 0.83
+      },
+      {
+        "beta": 0.18,
+        "beta_exact": "9/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.7136958148,
+          "lmax_tightening_gain_bits": 0.1502426356,
+          "tv_lb_1_minus_2beta": 0.64,
+          "tv_tightening_gain_beta": 0.18
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.82,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.82,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8639384504,
+          "lp_binary_min_lmax_bits": 0.8639384504,
+          "lp_binary_min_tv": 0.82,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8639384504,
+          "lp_multi_outcome_6_min_tv": 0.82,
+          "min_delta_all_eps": 0.82,
+          "tv_exact": "41/50",
+          "tv_lb": 0.82,
+          "uniform_bayes_gain_lb_pp": 41.0,
+          "witness_binary_lmax_bits": 0.8639384504,
+          "witness_binary_tv": 0.82,
+          "witness_uniform_bayes_gain_pp": 41.0
+        },
+        "utility_floor_1_minus_beta": 0.82
+      },
+      {
+        "beta": 0.19,
+        "beta_exact": "19/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6959938131,
+          "lmax_tightening_gain_bits": 0.1599958842,
+          "tv_lb_1_minus_2beta": 0.62,
+          "tv_tightening_gain_beta": 0.19
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.81,
+              "gap": 0.0,
+              "lp_min_delta": 0.81,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8559896973,
+          "lp_binary_min_lmax_bits": 0.8559896973,
+          "lp_binary_min_tv": 0.81,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8559896973,
+          "lp_multi_outcome_6_min_tv": 0.81,
+          "min_delta_all_eps": 0.81,
+          "tv_exact": "81/100",
+          "tv_lb": 0.81,
+          "uniform_bayes_gain_lb_pp": 40.5,
+          "witness_binary_lmax_bits": 0.8559896973,
+          "witness_binary_tv": 0.81,
+          "witness_uniform_bayes_gain_pp": 40.5
+        },
+        "utility_floor_1_minus_beta": 0.81
+      },
+      {
+        "beta": 0.2,
+        "beta_exact": "1/5",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6780719051,
+          "lmax_tightening_gain_bits": 0.1699250014,
+          "tv_lb_1_minus_2beta": 0.6,
+          "tv_tightening_gain_beta": 0.2
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8479969066,
+          "lp_binary_min_lmax_bits": 0.8479969066,
+          "lp_binary_min_tv": 0.8,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8479969066,
+          "lp_multi_outcome_6_min_tv": 0.8,
+          "min_delta_all_eps": 0.8,
+          "tv_exact": "4/5",
+          "tv_lb": 0.8,
+          "uniform_bayes_gain_lb_pp": 40.0,
+          "witness_binary_lmax_bits": 0.8479969066,
+          "witness_binary_tv": 0.8,
+          "witness_uniform_bayes_gain_pp": 40.0
+        },
+        "utility_floor_1_minus_beta": 0.8
+      },
+      {
+        "beta": 0.21,
+        "beta_exact": "21/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6599245584,
+          "lmax_tightening_gain_bits": 0.1800350291,
+          "tv_lb_1_minus_2beta": 0.58,
+          "tv_tightening_gain_beta": 0.21
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.79,
+              "gap": 0.0,
+              "lp_min_delta": 0.79,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8399595875,
+          "lp_binary_min_lmax_bits": 0.8399595875,
+          "lp_binary_min_tv": 0.79,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8399595875,
+          "lp_multi_outcome_6_min_tv": 0.79,
+          "min_delta_all_eps": 0.79,
+          "tv_exact": "79/100",
+          "tv_lb": 0.79,
+          "uniform_bayes_gain_lb_pp": 39.5,
+          "witness_binary_lmax_bits": 0.8399595875,
+          "witness_binary_tv": 0.79,
+          "witness_uniform_bayes_gain_pp": 39.5
+        },
+        "utility_floor_1_minus_beta": 0.79
+      },
+      {
+        "beta": 0.22,
+        "beta_exact": "11/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6415460291,
+          "lmax_tightening_gain_bits": 0.1903312121,
+          "tv_lb_1_minus_2beta": 0.56,
+          "tv_tightening_gain_beta": 0.22
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.78,
+              "gap": 0.0,
+              "lp_min_delta": 0.78,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8318772412,
+          "lp_binary_min_lmax_bits": 0.8318772412,
+          "lp_binary_min_tv": 0.78,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8318772412,
+          "lp_multi_outcome_6_min_tv": 0.78,
+          "min_delta_all_eps": 0.78,
+          "tv_exact": "39/50",
+          "tv_lb": 0.78,
+          "uniform_bayes_gain_lb_pp": 39.0,
+          "witness_binary_lmax_bits": 0.8318772412,
+          "witness_binary_tv": 0.78,
+          "witness_uniform_bayes_gain_pp": 39.0
+        },
+        "utility_floor_1_minus_beta": 0.78
+      },
+      {
+        "beta": 0.23,
+        "beta_exact": "23/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6229303509,
+          "lmax_tightening_gain_bits": 0.2008190094,
+          "tv_lb_1_minus_2beta": 0.54,
+          "tv_tightening_gain_beta": 0.23
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.77,
+              "gap": 0.0,
+              "lp_min_delta": 0.77,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8237493603,
+          "lp_binary_min_lmax_bits": 0.8237493603,
+          "lp_binary_min_tv": 0.77,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8237493603,
+          "lp_multi_outcome_6_min_tv": 0.77,
+          "min_delta_all_eps": 0.77,
+          "tv_exact": "77/100",
+          "tv_lb": 0.77,
+          "uniform_bayes_gain_lb_pp": 38.5,
+          "witness_binary_lmax_bits": 0.8237493603,
+          "witness_binary_tv": 0.77,
+          "witness_uniform_bayes_gain_pp": 38.5
+        },
+        "utility_floor_1_minus_beta": 0.77
+      },
+      {
+        "beta": 0.24,
+        "beta_exact": "6/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6040713237,
+          "lmax_tightening_gain_bits": 0.2115041052,
+          "tv_lb_1_minus_2beta": 0.52,
+          "tv_tightening_gain_beta": 0.24
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.76,
+              "gap": 0.0,
+              "lp_min_delta": 0.76,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8155754289,
+          "lp_binary_min_lmax_bits": 0.8155754289,
+          "lp_binary_min_tv": 0.76,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8155754289,
+          "lp_multi_outcome_6_min_tv": 0.76,
+          "min_delta_all_eps": 0.76,
+          "tv_exact": "19/25",
+          "tv_lb": 0.76,
+          "uniform_bayes_gain_lb_pp": 38.0,
+          "witness_binary_lmax_bits": 0.8155754289,
+          "witness_binary_tv": 0.76,
+          "witness_uniform_bayes_gain_pp": 38.0
+        },
+        "utility_floor_1_minus_beta": 0.76
+      },
+      {
+        "beta": 0.25,
+        "beta_exact": "1/4",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5849625007,
+          "lmax_tightening_gain_bits": 0.2223924213,
+          "tv_lb_1_minus_2beta": 0.5,
+          "tv_tightening_gain_beta": 0.25
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8073549221,
+          "lp_binary_min_lmax_bits": 0.8073549221,
+          "lp_binary_min_tv": 0.75,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8073549221,
+          "lp_multi_outcome_6_min_tv": 0.75,
+          "min_delta_all_eps": 0.75,
+          "tv_exact": "3/4",
+          "tv_lb": 0.75,
+          "uniform_bayes_gain_lb_pp": 37.5,
+          "witness_binary_lmax_bits": 0.8073549221,
+          "witness_binary_tv": 0.75,
+          "witness_uniform_bayes_gain_pp": 37.5
+        },
+        "utility_floor_1_minus_beta": 0.75
+      },
+      {
+        "beta": 0.26,
+        "beta_exact": "13/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5655971759,
+          "lmax_tightening_gain_bits": 0.2334901302,
+          "tv_lb_1_minus_2beta": 0.48,
+          "tv_tightening_gain_beta": 0.26
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.74,
+              "gap": 0.0,
+              "lp_min_delta": 0.74,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7990873061,
+          "lp_binary_min_lmax_bits": 0.7990873061,
+          "lp_binary_min_tv": 0.74,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7990873061,
+          "lp_multi_outcome_6_min_tv": 0.74,
+          "min_delta_all_eps": 0.74,
+          "tv_exact": "37/50",
+          "tv_lb": 0.74,
+          "uniform_bayes_gain_lb_pp": 37.0,
+          "witness_binary_lmax_bits": 0.7990873061,
+          "witness_binary_tv": 0.74,
+          "witness_uniform_bayes_gain_pp": 37.0
+        },
+        "utility_floor_1_minus_beta": 0.74
+      },
+      {
+        "beta": 0.27,
+        "beta_exact": "27/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5459683691,
+          "lmax_tightening_gain_bits": 0.2448036688,
+          "tv_lb_1_minus_2beta": 0.46,
+          "tv_tightening_gain_beta": 0.27
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.73,
+              "gap": 0.0,
+              "lp_min_delta": 0.73,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7907720379,
+          "lp_binary_min_lmax_bits": 0.7907720379,
+          "lp_binary_min_tv": 0.73,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7907720379,
+          "lp_multi_outcome_6_min_tv": 0.73,
+          "min_delta_all_eps": 0.73,
+          "tv_exact": "73/100",
+          "tv_lb": 0.73,
+          "uniform_bayes_gain_lb_pp": 36.5,
+          "witness_binary_lmax_bits": 0.7907720379,
+          "witness_binary_tv": 0.73,
+          "witness_uniform_bayes_gain_pp": 36.5
+        },
+        "utility_floor_1_minus_beta": 0.73
+      },
+      {
+        "beta": 0.28,
+        "beta_exact": "7/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5260688117,
+          "lmax_tightening_gain_bits": 0.2563397533,
+          "tv_lb_1_minus_2beta": 0.44,
+          "tv_tightening_gain_beta": 0.28
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.72,
+              "gap": 0.0,
+              "lp_min_delta": 0.72,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7824085649,
+          "lp_binary_min_lmax_bits": 0.7824085649,
+          "lp_binary_min_tv": 0.72,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7824085649,
+          "lp_multi_outcome_6_min_tv": 0.72,
+          "min_delta_all_eps": 0.72,
+          "tv_exact": "18/25",
+          "tv_lb": 0.72,
+          "uniform_bayes_gain_lb_pp": 36.0,
+          "witness_binary_lmax_bits": 0.7824085649,
+          "witness_binary_tv": 0.72,
+          "witness_uniform_bayes_gain_pp": 36.0
+        },
+        "utility_floor_1_minus_beta": 0.72
+      },
+      {
+        "beta": 0.29,
+        "beta_exact": "29/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5058909297,
+          "lmax_tightening_gain_bits": 0.2681053954,
+          "tv_lb_1_minus_2beta": 0.42,
+          "tv_tightening_gain_beta": 0.29
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.71,
+              "gap": 0.0,
+              "lp_min_delta": 0.71,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7739963251,
+          "lp_binary_min_lmax_bits": 0.7739963251,
+          "lp_binary_min_tv": 0.71,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7739963251,
+          "lp_multi_outcome_6_min_tv": 0.71,
+          "min_delta_all_eps": 0.71,
+          "tv_exact": "71/100",
+          "tv_lb": 0.71,
+          "uniform_bayes_gain_lb_pp": 35.5,
+          "witness_binary_lmax_bits": 0.7739963251,
+          "witness_binary_tv": 0.71,
+          "witness_uniform_bayes_gain_pp": 35.5
+        },
+        "utility_floor_1_minus_beta": 0.71
+      },
+      {
+        "beta": 0.3,
+        "beta_exact": "3/10",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.4854268272,
+          "lmax_tightening_gain_bits": 0.2801079192,
+          "tv_lb_1_minus_2beta": 0.4,
+          "tv_tightening_gain_beta": 0.3
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.7,
+              "gap": 0.0,
+              "lp_min_delta": 0.7,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7655347464,
+          "lp_binary_min_lmax_bits": 0.7655347464,
+          "lp_binary_min_tv": 0.7,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7655347464,
+          "lp_multi_outcome_6_min_tv": 0.7,
+          "min_delta_all_eps": 0.7,
+          "tv_exact": "7/10",
+          "tv_lb": 0.7,
+          "uniform_bayes_gain_lb_pp": 35.0,
+          "witness_binary_lmax_bits": 0.7655347464,
+          "witness_binary_tv": 0.7,
+          "witness_uniform_bayes_gain_pp": 35.0
+        },
+        "utility_floor_1_minus_beta": 0.7
+      },
+      {
+        "beta": 0.31,
+        "beta_exact": "31/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.464668267,
+          "lmax_tightening_gain_bits": 0.2923549795,
+          "tv_lb_1_minus_2beta": 0.38,
+          "tv_tightening_gain_beta": 0.31
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.69,
+              "gap": 0.0,
+              "lp_min_delta": 0.69,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7570232465,
+          "lp_binary_min_lmax_bits": 0.7570232465,
+          "lp_binary_min_tv": 0.69,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7570232465,
+          "lp_multi_outcome_6_min_tv": 0.69,
+          "min_delta_all_eps": 0.69,
+          "tv_exact": "69/100",
+          "tv_lb": 0.69,
+          "uniform_bayes_gain_lb_pp": 34.5,
+          "witness_binary_lmax_bits": 0.7570232465,
+          "witness_binary_tv": 0.69,
+          "witness_uniform_bayes_gain_pp": 34.5
+        },
+        "utility_floor_1_minus_beta": 0.69
+      },
+      {
+        "beta": 0.32,
+        "beta_exact": "8/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.4436066515,
+          "lmax_tightening_gain_bits": 0.3048545815,
+          "tv_lb_1_minus_2beta": 0.36,
+          "tv_tightening_gain_beta": 0.32
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.68,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.68,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.748461233,
+          "lp_binary_min_lmax_bits": 0.748461233,
+          "lp_binary_min_tv": 0.68,
+          "lp_multi_outcome_6_min_lmax_bits": 0.748461233,
+          "lp_multi_outcome_6_min_tv": 0.68,
+          "min_delta_all_eps": 0.68,
+          "tv_exact": "17/25",
+          "tv_lb": 0.68,
+          "uniform_bayes_gain_lb_pp": 34.0,
+          "witness_binary_lmax_bits": 0.748461233,
+          "witness_binary_tv": 0.68,
+          "witness_uniform_bayes_gain_pp": 34.0
+        },
+        "utility_floor_1_minus_beta": 0.68
+      },
+      {
+        "beta": 0.33,
+        "beta_exact": "33/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.4222330007,
+          "lmax_tightening_gain_bits": 0.317615102,
+          "tv_lb_1_minus_2beta": 0.34,
+          "tv_tightening_gain_beta": 0.33
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.67,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.67,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7398481027,
+          "lp_binary_min_lmax_bits": 0.7398481027,
+          "lp_binary_min_tv": 0.67,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7398481027,
+          "lp_multi_outcome_6_min_tv": 0.67,
+          "min_delta_all_eps": 0.67,
+          "tv_exact": "67/100",
+          "tv_lb": 0.67,
+          "uniform_bayes_gain_lb_pp": 33.5,
+          "witness_binary_lmax_bits": 0.7398481027,
+          "witness_binary_tv": 0.67,
+          "witness_uniform_bayes_gain_pp": 33.5
+        },
+        "utility_floor_1_minus_beta": 0.67
+      },
+      {
+        "beta": 0.333333,
+        "beta_exact": "1/3",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.4150374993,
+          "lmax_tightening_gain_bits": 0.3219280949,
+          "tv_lb_1_minus_2beta": 0.333333333333,
+          "tv_tightening_gain_beta": 0.333333333333
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.666666666667,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.666666666667,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7369655942,
+          "lp_binary_min_lmax_bits": 0.7369655942,
+          "lp_binary_min_tv": 0.666666666667,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7369655942,
+          "lp_multi_outcome_6_min_tv": 0.666666666667,
+          "min_delta_all_eps": 0.666666666667,
+          "tv_exact": "2/3",
+          "tv_lb": 0.666666666667,
+          "uniform_bayes_gain_lb_pp": 33.333333,
+          "witness_binary_lmax_bits": 0.7369655942,
+          "witness_binary_tv": 0.666666666667,
+          "witness_uniform_bayes_gain_pp": 33.333333
+        },
+        "utility_floor_1_minus_beta": 0.666667
+      },
+      {
+        "beta": 0.34,
+        "beta_exact": "17/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.4005379296,
+          "lmax_tightening_gain_bits": 0.330645312,
+          "tv_lb_1_minus_2beta": 0.32,
+          "tv_tightening_gain_beta": 0.34
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.66,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.66,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7311832416,
+          "lp_binary_min_lmax_bits": 0.7311832416,
+          "lp_binary_min_tv": 0.66,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7311832416,
+          "lp_multi_outcome_6_min_tv": 0.66,
+          "min_delta_all_eps": 0.66,
+          "tv_exact": "33/50",
+          "tv_lb": 0.66,
+          "uniform_bayes_gain_lb_pp": 33.0,
+          "witness_binary_lmax_bits": 0.7311832416,
+          "witness_binary_tv": 0.66,
+          "witness_uniform_bayes_gain_pp": 33.0
+        },
+        "utility_floor_1_minus_beta": 0.66
+      },
+      {
+        "beta": 0.35,
+        "beta_exact": "7/20",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.3785116233,
+          "lmax_tightening_gain_bits": 0.3439544012,
+          "tv_lb_1_minus_2beta": 0.3,
+          "tv_tightening_gain_beta": 0.35
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.65,
+              "gap": 0.0,
+              "lp_min_delta": 0.65,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7224660245,
+          "lp_binary_min_lmax_bits": 0.7224660245,
+          "lp_binary_min_tv": 0.65,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7224660245,
+          "lp_multi_outcome_6_min_tv": 0.65,
+          "min_delta_all_eps": 0.65,
+          "tv_exact": "13/20",
+          "tv_lb": 0.65,
+          "uniform_bayes_gain_lb_pp": 32.5,
+          "witness_binary_lmax_bits": 0.7224660245,
+          "witness_binary_tv": 0.65,
+          "witness_uniform_bayes_gain_pp": 32.5
+        },
+        "utility_floor_1_minus_beta": 0.65
+      },
+      {
+        "beta": 0.36,
+        "beta_exact": "9/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.3561438102,
+          "lmax_tightening_gain_bits": 0.3575520046,
+          "tv_lb_1_minus_2beta": 0.28,
+          "tv_tightening_gain_beta": 0.36
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.64,
+              "gap": 0.0,
+              "lp_min_delta": 0.64,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7136958148,
+          "lp_binary_min_lmax_bits": 0.7136958148,
+          "lp_binary_min_tv": 0.64,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7136958148,
+          "lp_multi_outcome_6_min_tv": 0.64,
+          "min_delta_all_eps": 0.64,
+          "tv_exact": "16/25",
+          "tv_lb": 0.64,
+          "uniform_bayes_gain_lb_pp": 32.0,
+          "witness_binary_lmax_bits": 0.7136958148,
+          "witness_binary_tv": 0.64,
+          "witness_uniform_bayes_gain_pp": 32.0
+        },
+        "utility_floor_1_minus_beta": 0.64
+      },
+      {
+        "beta": 0.37,
+        "beta_exact": "37/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.3334237337,
+          "lmax_tightening_gain_bits": 0.3714482307,
+          "tv_lb_1_minus_2beta": 0.26,
+          "tv_tightening_gain_beta": 0.37
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.63,
+              "gap": 0.0,
+              "lp_min_delta": 0.63,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.7048719645,
+          "lp_binary_min_lmax_bits": 0.7048719645,
+          "lp_binary_min_tv": 0.63,
+          "lp_multi_outcome_6_min_lmax_bits": 0.7048719645,
+          "lp_multi_outcome_6_min_tv": 0.63,
+          "min_delta_all_eps": 0.63,
+          "tv_exact": "63/100",
+          "tv_lb": 0.63,
+          "uniform_bayes_gain_lb_pp": 31.5,
+          "witness_binary_lmax_bits": 0.7048719645,
+          "witness_binary_tv": 0.63,
+          "witness_uniform_bayes_gain_pp": 31.5
+        },
+        "utility_floor_1_minus_beta": 0.63
+      },
+      {
+        "beta": 0.38,
+        "beta_exact": "19/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.3103401206,
+          "lmax_tightening_gain_bits": 0.3856536925,
+          "tv_lb_1_minus_2beta": 0.24,
+          "tv_tightening_gain_beta": 0.38
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.62,
+              "gap": 0.0,
+              "lp_min_delta": 0.62,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6959938131,
+          "lp_binary_min_lmax_bits": 0.6959938131,
+          "lp_binary_min_tv": 0.62,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6959938131,
+          "lp_multi_outcome_6_min_tv": 0.62,
+          "min_delta_all_eps": 0.62,
+          "tv_exact": "31/50",
+          "tv_lb": 0.62,
+          "uniform_bayes_gain_lb_pp": 31.0,
+          "witness_binary_lmax_bits": 0.6959938131,
+          "witness_binary_tv": 0.62,
+          "witness_uniform_bayes_gain_pp": 31.0
+        },
+        "utility_floor_1_minus_beta": 0.62
+      },
+      {
+        "beta": 0.39,
+        "beta_exact": "39/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.2868811478,
+          "lmax_tightening_gain_bits": 0.4001795406,
+          "tv_lb_1_minus_2beta": 0.22,
+          "tv_tightening_gain_beta": 0.39
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.61,
+              "gap": 0.0,
+              "lp_min_delta": 0.61,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6870606883,
+          "lp_binary_min_lmax_bits": 0.6870606883,
+          "lp_binary_min_tv": 0.61,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6870606883,
+          "lp_multi_outcome_6_min_tv": 0.61,
+          "min_delta_all_eps": 0.61,
+          "tv_exact": "61/100",
+          "tv_lb": 0.61,
+          "uniform_bayes_gain_lb_pp": 30.5,
+          "witness_binary_lmax_bits": 0.6870606883,
+          "witness_binary_tv": 0.61,
+          "witness_uniform_bayes_gain_pp": 30.5
+        },
+        "utility_floor_1_minus_beta": 0.61
+      },
+      {
+        "beta": 0.4,
+        "beta_exact": "2/5",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.2630344058,
+          "lmax_tightening_gain_bits": 0.4150374993,
+          "tv_lb_1_minus_2beta": 0.2,
+          "tv_tightening_gain_beta": 0.4
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.6,
+              "gap": 0.0,
+              "lp_min_delta": 0.6,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6780719051,
+          "lp_binary_min_lmax_bits": 0.6780719051,
+          "lp_binary_min_tv": 0.6,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6780719051,
+          "lp_multi_outcome_6_min_tv": 0.6,
+          "min_delta_all_eps": 0.6,
+          "tv_exact": "3/5",
+          "tv_lb": 0.6,
+          "uniform_bayes_gain_lb_pp": 30.0,
+          "witness_binary_lmax_bits": 0.6780719051,
+          "witness_binary_tv": 0.6,
+          "witness_uniform_bayes_gain_pp": 30.0
+        },
+        "utility_floor_1_minus_beta": 0.6
+      },
+      {
+        "beta": 0.41,
+        "beta_exact": "41/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.2387868596,
+          "lmax_tightening_gain_bits": 0.4302399059,
+          "tv_lb_1_minus_2beta": 0.18,
+          "tv_tightening_gain_beta": 0.41
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.59,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.59,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6690267655,
+          "lp_binary_min_lmax_bits": 0.6690267655,
+          "lp_binary_min_tv": 0.59,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6690267655,
+          "lp_multi_outcome_6_min_tv": 0.59,
+          "min_delta_all_eps": 0.59,
+          "tv_exact": "59/100",
+          "tv_lb": 0.59,
+          "uniform_bayes_gain_lb_pp": 29.5,
+          "witness_binary_lmax_bits": 0.6690267655,
+          "witness_binary_tv": 0.59,
+          "witness_uniform_bayes_gain_pp": 29.5
+        },
+        "utility_floor_1_minus_beta": 0.59
+      },
+      {
+        "beta": 0.42,
+        "beta_exact": "21/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.2141248054,
+          "lmax_tightening_gain_bits": 0.445799753,
+          "tv_lb_1_minus_2beta": 0.16,
+          "tv_tightening_gain_beta": 0.42
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.58,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.58,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6599245584,
+          "lp_binary_min_lmax_bits": 0.6599245584,
+          "lp_binary_min_tv": 0.58,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6599245584,
+          "lp_multi_outcome_6_min_tv": 0.58,
+          "min_delta_all_eps": 0.58,
+          "tv_exact": "29/50",
+          "tv_lb": 0.58,
+          "uniform_bayes_gain_lb_pp": 29.0,
+          "witness_binary_lmax_bits": 0.6599245584,
+          "witness_binary_tv": 0.58,
+          "witness_uniform_bayes_gain_pp": 29.0
+        },
+        "utility_floor_1_minus_beta": 0.58
+      },
+      {
+        "beta": 0.43,
+        "beta_exact": "43/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.1890338244,
+          "lmax_tightening_gain_bits": 0.4617307347,
+          "tv_lb_1_minus_2beta": 0.14,
+          "tv_tightening_gain_beta": 0.43
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.57,
+              "gap": 1.1102230246251565e-16,
+              "lp_min_delta": 0.57,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6507645591,
+          "lp_binary_min_lmax_bits": 0.6507645591,
+          "lp_binary_min_tv": 0.57,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6507645591,
+          "lp_multi_outcome_6_min_tv": 0.57,
+          "min_delta_all_eps": 0.57,
+          "tv_exact": "57/100",
+          "tv_lb": 0.57,
+          "uniform_bayes_gain_lb_pp": 28.5,
+          "witness_binary_lmax_bits": 0.6507645591,
+          "witness_binary_tv": 0.57,
+          "witness_uniform_bayes_gain_pp": 28.5
+        },
+        "utility_floor_1_minus_beta": 0.57
+      },
+      {
+        "beta": 0.44,
+        "beta_exact": "11/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.1634987323,
+          "lmax_tightening_gain_bits": 0.4780472968,
+          "tv_lb_1_minus_2beta": 0.12,
+          "tv_tightening_gain_beta": 0.44
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.56,
+              "gap": 0.0,
+              "lp_min_delta": 0.56,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6415460291,
+          "lp_binary_min_lmax_bits": 0.6415460291,
+          "lp_binary_min_tv": 0.56,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6415460291,
+          "lp_multi_outcome_6_min_tv": 0.56,
+          "min_delta_all_eps": 0.56,
+          "tv_exact": "14/25",
+          "tv_lb": 0.56,
+          "uniform_bayes_gain_lb_pp": 28.0,
+          "witness_binary_lmax_bits": 0.6415460291,
+          "witness_binary_tv": 0.56,
+          "witness_uniform_bayes_gain_pp": 28.0
+        },
+        "utility_floor_1_minus_beta": 0.56
+      },
+      {
+        "beta": 0.45,
+        "beta_exact": "9/20",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.1375035237,
+          "lmax_tightening_gain_bits": 0.4947646917,
+          "tv_lb_1_minus_2beta": 0.1,
+          "tv_tightening_gain_beta": 0.45
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.55,
+              "gap": 0.0,
+              "lp_min_delta": 0.55,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6322682155,
+          "lp_binary_min_lmax_bits": 0.6322682155,
+          "lp_binary_min_tv": 0.55,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6322682155,
+          "lp_multi_outcome_6_min_tv": 0.55,
+          "min_delta_all_eps": 0.55,
+          "tv_exact": "11/20",
+          "tv_lb": 0.55,
+          "uniform_bayes_gain_lb_pp": 27.5,
+          "witness_binary_lmax_bits": 0.6322682155,
+          "witness_binary_tv": 0.55,
+          "witness_uniform_bayes_gain_pp": 27.5
+        },
+        "utility_floor_1_minus_beta": 0.55
+      },
+      {
+        "beta": 0.46,
+        "beta_exact": "23/50",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.1110313124,
+          "lmax_tightening_gain_bits": 0.5118990385,
+          "tv_lb_1_minus_2beta": 0.08,
+          "tv_tightening_gain_beta": 0.46
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.54,
+              "gap": 0.0,
+              "lp_min_delta": 0.54,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6229303509,
+          "lp_binary_min_lmax_bits": 0.6229303509,
+          "lp_binary_min_tv": 0.54,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6229303509,
+          "lp_multi_outcome_6_min_tv": 0.54,
+          "min_delta_all_eps": 0.54,
+          "tv_exact": "27/50",
+          "tv_lb": 0.54,
+          "uniform_bayes_gain_lb_pp": 27.0,
+          "witness_binary_lmax_bits": 0.6229303509,
+          "witness_binary_tv": 0.54,
+          "witness_uniform_bayes_gain_pp": 27.0
+        },
+        "utility_floor_1_minus_beta": 0.54
+      },
+      {
+        "beta": 0.47,
+        "beta_exact": "47/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.0840642648,
+          "lmax_tightening_gain_bits": 0.5294673881,
+          "tv_lb_1_minus_2beta": 0.06,
+          "tv_tightening_gain_beta": 0.47
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.53,
+              "gap": 0.0,
+              "lp_min_delta": 0.53,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6135316529,
+          "lp_binary_min_lmax_bits": 0.6135316529,
+          "lp_binary_min_tv": 0.53,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6135316529,
+          "lp_multi_outcome_6_min_tv": 0.53,
+          "min_delta_all_eps": 0.53,
+          "tv_exact": "53/100",
+          "tv_lb": 0.53,
+          "uniform_bayes_gain_lb_pp": 26.5,
+          "witness_binary_lmax_bits": 0.6135316529,
+          "witness_binary_tv": 0.53,
+          "witness_uniform_bayes_gain_pp": 26.5
+        },
+        "utility_floor_1_minus_beta": 0.53
+      },
+      {
+        "beta": 0.48,
+        "beta_exact": "12/25",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.0565835284,
+          "lmax_tightening_gain_bits": 0.5474877953,
+          "tv_lb_1_minus_2beta": 0.04,
+          "tv_tightening_gain_beta": 0.48
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.52,
+              "gap": 0.0,
+              "lp_min_delta": 0.52,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.6040713237,
+          "lp_binary_min_lmax_bits": 0.6040713237,
+          "lp_binary_min_tv": 0.52,
+          "lp_multi_outcome_6_min_lmax_bits": 0.6040713237,
+          "lp_multi_outcome_6_min_tv": 0.52,
+          "min_delta_all_eps": 0.52,
+          "tv_exact": "13/25",
+          "tv_lb": 0.52,
+          "uniform_bayes_gain_lb_pp": 26.0,
+          "witness_binary_lmax_bits": 0.6040713237,
+          "witness_binary_tv": 0.52,
+          "witness_uniform_bayes_gain_pp": 26.0
+        },
+        "utility_floor_1_minus_beta": 0.52
+      },
+      {
+        "beta": 0.49,
+        "beta_exact": "49/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.0285691522,
+          "lmax_tightening_gain_bits": 0.5659793974,
+          "tv_lb_1_minus_2beta": 0.02,
+          "tv_tightening_gain_beta": 0.49
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.51,
+              "gap": 0.0,
+              "lp_min_delta": 0.51,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.5945485496,
+          "lp_binary_min_lmax_bits": 0.5945485496,
+          "lp_binary_min_tv": 0.51,
+          "lp_multi_outcome_6_min_lmax_bits": 0.5945485496,
+          "lp_multi_outcome_6_min_tv": 0.51,
+          "min_delta_all_eps": 0.51,
+          "tv_exact": "51/100",
+          "tv_lb": 0.51,
+          "uniform_bayes_gain_lb_pp": 25.5,
+          "witness_binary_lmax_bits": 0.5945485496,
+          "witness_binary_tv": 0.51,
+          "witness_uniform_bayes_gain_pp": 25.5
+        },
+        "utility_floor_1_minus_beta": 0.51
+      },
+      {
+        "beta": 0.5,
+        "beta_exact": "1/2",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.0,
+          "lmax_tightening_gain_bits": 0.5849625007,
+          "tv_lb_1_minus_2beta": 0.0,
+          "tv_tightening_gain_beta": 0.5
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.5849625007,
+          "lp_binary_min_lmax_bits": 0.5849625007,
+          "lp_binary_min_tv": 0.5,
+          "lp_multi_outcome_6_min_lmax_bits": 0.5849625007,
+          "lp_multi_outcome_6_min_tv": 0.5,
+          "min_delta_all_eps": 0.5,
+          "tv_exact": "1/2",
+          "tv_lb": 0.5,
+          "uniform_bayes_gain_lb_pp": 25.0,
+          "witness_binary_lmax_bits": 0.5849625007,
+          "witness_binary_tv": 0.5,
+          "witness_uniform_bayes_gain_pp": 25.0
+        },
+        "utility_floor_1_minus_beta": 0.5
+      }
+    ],
+    "eps_grid": [
+      0.0,
+      0.01,
+      0.1,
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0,
+      20.0
+    ],
+    "grid_size_beta": 56,
+    "key_benchmark_points": [
+      {
+        "beta": 0.0,
+        "beta_exact": "0",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 1.0,
+          "lmax_tightening_gain_bits": 0.0,
+          "tv_lb_1_minus_2beta": 1.0,
+          "tv_tightening_gain_beta": 0.0
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 1.0,
+              "gap": 0.0,
+              "lp_min_delta": 1.0,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 1.0,
+          "lp_binary_min_lmax_bits": 1.0,
+          "lp_binary_min_tv": 1.0,
+          "lp_multi_outcome_6_min_lmax_bits": 1.0,
+          "lp_multi_outcome_6_min_tv": 1.0,
+          "min_delta_all_eps": 1.0,
+          "tv_exact": "1",
+          "tv_lb": 1.0,
+          "uniform_bayes_gain_lb_pp": 50.0,
+          "witness_binary_lmax_bits": 1.0,
+          "witness_binary_tv": 1.0,
+          "witness_uniform_bayes_gain_pp": 50.0
+        },
+        "utility_floor_1_minus_beta": 1.0
+      },
+      {
+        "beta": 0.01,
+        "beta_exact": "1/100",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9855004303,
+          "lmax_tightening_gain_bits": 0.0072680005,
+          "tv_lb_1_minus_2beta": 0.98,
+          "tv_tightening_gain_beta": 0.01
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.99,
+              "gap": 0.0,
+              "lp_min_delta": 0.99,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9927684308,
+          "lp_binary_min_lmax_bits": 0.9927684308,
+          "lp_binary_min_tv": 0.99,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9927684308,
+          "lp_multi_outcome_6_min_tv": 0.99,
+          "min_delta_all_eps": 0.99,
+          "tv_exact": "99/100",
+          "tv_lb": 0.99,
+          "uniform_bayes_gain_lb_pp": 49.5,
+          "witness_binary_lmax_bits": 0.9927684308,
+          "witness_binary_tv": 0.99,
+          "witness_uniform_bayes_gain_pp": 49.5
+        },
+        "utility_floor_1_minus_beta": 0.99
+      },
+      {
+        "beta": 0.05,
+        "beta_exact": "1/20",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.9259994186,
+          "lmax_tightening_gain_bits": 0.0374747054,
+          "tv_lb_1_minus_2beta": 0.9,
+          "tv_tightening_gain_beta": 0.05
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.95,
+              "gap": 0.0,
+              "lp_min_delta": 0.95,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.963474124,
+          "lp_binary_min_lmax_bits": 0.963474124,
+          "lp_binary_min_tv": 0.95,
+          "lp_multi_outcome_6_min_lmax_bits": 0.963474124,
+          "lp_multi_outcome_6_min_tv": 0.95,
+          "min_delta_all_eps": 0.95,
+          "tv_exact": "19/20",
+          "tv_lb": 0.95,
+          "uniform_bayes_gain_lb_pp": 47.5,
+          "witness_binary_lmax_bits": 0.963474124,
+          "witness_binary_tv": 0.95,
+          "witness_uniform_bayes_gain_pp": 47.5
+        },
+        "utility_floor_1_minus_beta": 0.95
+      },
+      {
+        "beta": 0.1,
+        "beta_exact": "1/10",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.8479969066,
+          "lmax_tightening_gain_bits": 0.078002512,
+          "tv_lb_1_minus_2beta": 0.8,
+          "tv_tightening_gain_beta": 0.1
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.9,
+              "gap": 0.0,
+              "lp_min_delta": 0.9,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.9259994186,
+          "lp_binary_min_lmax_bits": 0.9259994186,
+          "lp_binary_min_tv": 0.9,
+          "lp_multi_outcome_6_min_lmax_bits": 0.9259994186,
+          "lp_multi_outcome_6_min_tv": 0.9,
+          "min_delta_all_eps": 0.9,
+          "tv_exact": "9/10",
+          "tv_lb": 0.9,
+          "uniform_bayes_gain_lb_pp": 45.0,
+          "witness_binary_lmax_bits": 0.9259994186,
+          "witness_binary_tv": 0.9,
+          "witness_uniform_bayes_gain_pp": 45.0
+        },
+        "utility_floor_1_minus_beta": 0.9
+      },
+      {
+        "beta": 0.2,
+        "beta_exact": "1/5",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.6780719051,
+          "lmax_tightening_gain_bits": 0.1699250014,
+          "tv_lb_1_minus_2beta": 0.6,
+          "tv_tightening_gain_beta": 0.2
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.8,
+              "gap": 0.0,
+              "lp_min_delta": 0.8,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8479969066,
+          "lp_binary_min_lmax_bits": 0.8479969066,
+          "lp_binary_min_tv": 0.8,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8479969066,
+          "lp_multi_outcome_6_min_tv": 0.8,
+          "min_delta_all_eps": 0.8,
+          "tv_exact": "4/5",
+          "tv_lb": 0.8,
+          "uniform_bayes_gain_lb_pp": 40.0,
+          "witness_binary_lmax_bits": 0.8479969066,
+          "witness_binary_tv": 0.8,
+          "witness_uniform_bayes_gain_pp": 40.0
+        },
+        "utility_floor_1_minus_beta": 0.8
+      },
+      {
+        "beta": 0.25,
+        "beta_exact": "1/4",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.5849625007,
+          "lmax_tightening_gain_bits": 0.2223924213,
+          "tv_lb_1_minus_2beta": 0.5,
+          "tv_tightening_gain_beta": 0.25
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.75,
+              "gap": 0.0,
+              "lp_min_delta": 0.75,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.8073549221,
+          "lp_binary_min_lmax_bits": 0.8073549221,
+          "lp_binary_min_tv": 0.75,
+          "lp_multi_outcome_6_min_lmax_bits": 0.8073549221,
+          "lp_multi_outcome_6_min_tv": 0.75,
+          "min_delta_all_eps": 0.75,
+          "tv_exact": "3/4",
+          "tv_lb": 0.75,
+          "uniform_bayes_gain_lb_pp": 37.5,
+          "witness_binary_lmax_bits": 0.8073549221,
+          "witness_binary_tv": 0.75,
+          "witness_uniform_bayes_gain_pp": 37.5
+        },
+        "utility_floor_1_minus_beta": 0.75
+      },
+      {
+        "beta": 0.5,
+        "beta_exact": "1/2",
+        "comparison_thm3a_two_sided": {
+          "lmax_lb_log2_2_minus_2beta_bits": 0.0,
+          "lmax_tightening_gain_bits": 0.5849625007,
+          "tv_lb_1_minus_2beta": 0.0,
+          "tv_tightening_gain_beta": 0.5
+        },
+        "thm3c_hard_solvency": {
+          "dp_lp_by_eps": {
+            "0.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.01": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.1": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "0.5": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "1.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "10.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "2.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "20.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            },
+            "5.0": {
+              "exact_min_delta": 0.5,
+              "gap": 0.0,
+              "lp_min_delta": 0.5,
+              "witness_p1_1_minus_beta_valid": true
+            }
+          },
+          "lmax_lb_bits": 0.5849625007,
+          "lp_binary_min_lmax_bits": 0.5849625007,
+          "lp_binary_min_tv": 0.5,
+          "lp_multi_outcome_6_min_lmax_bits": 0.5849625007,
+          "lp_multi_outcome_6_min_tv": 0.5,
+          "min_delta_all_eps": 0.5,
+          "tv_exact": "1/2",
+          "tv_lb": 0.5,
+          "uniform_bayes_gain_lb_pp": 25.0,
+          "witness_binary_lmax_bits": 0.5849625007,
+          "witness_binary_tv": 0.5,
+          "witness_uniform_bayes_gain_pp": 25.0
+        },
+        "utility_floor_1_minus_beta": 0.5
+      }
+    ],
+    "max_binary_lmax_gap_bits": 2.220446049250313e-16,
+    "max_binary_tv_gap": 1.1102230246251565e-16,
+    "max_dp_delta_gap": 1.1102230246251565e-16,
+    "max_multi_outcome_lmax_gap_bits": 2.220446049250313e-16,
+    "max_multi_outcome_tv_gap": 1.1102230246251565e-16,
+    "theorem_3c_statement": "Under hard solvency (Pr[Admit|W_0] = 0) and utility floor Pr[Admit|W_1] >= 1 - beta (beta in [0, 1]): (i) TV(V_0, V_1) >= 1 - beta; (ii) L_max(W -> V) >= log2(2 - beta) bits; (iii) uniform Bayes gain >= 50*(1 - beta) pp; (iv) (eps, delta)-indistinguishability on V forces delta >= 1 - beta for ALL eps >= 0. All four bounds are simultaneously tight with exact equality for the binary admission bit at p_0=0, p_1=1-beta.",
+    "total_dp_lp_solves": 504
+  }
+}

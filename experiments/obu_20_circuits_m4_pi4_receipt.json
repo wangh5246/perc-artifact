@@ -1,0 +1,1939 @@
+{
+  "all_20_m4_pi4_bytewise_witness_parity_ok": true,
+  "all_20_pi4_pass_64_128mib_rlimit_as": true,
+  "all_20_pi4_prover_vm_peak_under_64mib": true,
+  "all_20_pi4_witness_rss_under_64mib": true,
+  "all_20_snarkjs_verified_ok": true,
+  "circuit_count": 20,
+  "extrapolated_pi4_values": 0,
+  "frozen_12_source_receipt": "<redacted-path>",
+  "frozen_12_source_receipt_sha256": "af0e2d069e4636088964827224b2fdd1439b9fcbb866f945cf104b05a45200fd",
+  "frozen_circuit_count": 12,
+  "generated_at": "2026-12-02T09:13:49.790029+00:00",
+  "m4_arm64": {
+    "circuits": {
+      "pool_shortfall_range_b6": {
+        "domain_size": 2048,
+        "fft_power": 11,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 1024,
+        "prove_ms": {
+          "p50": 10.82,
+          "p95": 17.4
+        },
+        "prove_rss_mib_max": 3.73,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 4969,
+        "r1cs_o2_constraints": 1024,
+        "relation": "pool_shortfall_range_b6",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 4.14,
+          "p95": 9.7
+        },
+        "witness_plus_prove_ms": {
+          "p50": 14.96,
+          "p95": 27.1
+        },
+        "witness_sha256": "e152a2cc009d8923a1a62ca025f8ebb8a8c28276c8acad003889b87b2abcdb8d",
+        "zkey_bytes": 653124,
+        "zkey_mib": 0.62
+      },
+      "rome_pool_dispute_close_lu_unified": {
+        "domain_size": 131072,
+        "fft_power": 17,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 13,
+        "n_vars": 95775,
+        "prove_ms": {
+          "p50": 271.69,
+          "p95": 328.51
+        },
+        "prove_rss_mib_max": 11.09,
+        "prover_mode": "spill_1buf",
+        "r1cs_o1_constraints": 122580,
+        "r1cs_o2_constraints": 99737,
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 31.51,
+          "p95": 82.14
+        },
+        "witness_plus_prove_ms": {
+          "p50": 304.08,
+          "p95": 410.33
+        },
+        "witness_sha256": "566073fc5e9b505fff8dde8ec2893efedb30022748430fcd1292522e33a5f84f",
+        "zkey_bytes": 63771850,
+        "zkey_mib": 60.82
+      },
+      "rome_pool_fast_close_unified": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 13,
+        "n_vars": 19257,
+        "prove_ms": {
+          "p50": 150.15,
+          "p95": 170.55
+        },
+        "prove_rss_mib_max": 6.38,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 48022,
+        "r1cs_o2_constraints": 19366,
+        "relation": "rome_pool_fast_close_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 26.71,
+          "p95": 77.82
+        },
+        "witness_plus_prove_ms": {
+          "p50": 176.86,
+          "p95": 248.37
+        },
+        "witness_sha256": "f63d90a875a8c75528212c29540a71d11c43731ab57a6abace6fae878305313b",
+        "zkey_bytes": 21797244,
+        "zkey_mib": 20.79
+      },
+      "rome_pool_tier1_update_unified": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 13,
+        "n_vars": 26187,
+        "prove_ms": {
+          "p50": 183.67,
+          "p95": 207.34
+        },
+        "prove_rss_mib_max": 6.59,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 67389,
+        "r1cs_o2_constraints": 26355,
+        "relation": "rome_pool_tier1_update_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 35.84,
+          "p95": 105.87
+        },
+        "witness_plus_prove_ms": {
+          "p50": 219.11,
+          "p95": 313.11
+        },
+        "witness_sha256": "a4abb9143465dc9bb00ad715ad687341b25bb1a8c0a42308c60eeec0df416fa3",
+        "zkey_bytes": 29169622,
+        "zkey_mib": 27.82
+      },
+      "rome_pool_tier2_update_unified": {
+        "domain_size": 131072,
+        "fft_power": 17,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 13,
+        "n_vars": 100982,
+        "prove_ms": {
+          "p50": 310.12,
+          "p95": 402.02
+        },
+        "prove_rss_mib_max": 11.25,
+        "prover_mode": "spill_1buf",
+        "r1cs_o1_constraints": 140354,
+        "r1cs_o2_constraints": 104939,
+        "relation": "rome_pool_tier2_update_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 40.21,
+          "p95": 92.32
+        },
+        "witness_plus_prove_ms": {
+          "p50": 350.43,
+          "p95": 494.32
+        },
+        "witness_sha256": "34ecc3da7f744d5e4513b5c338d7921bf13b1b5832fd2b69fd14c2fafb77ac49",
+        "zkey_bytes": 70128266,
+        "zkey_mib": 66.88
+      },
+      "rome_tier1_agile_b2": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 27602,
+        "prove_ms": {
+          "p50": 190.48,
+          "p95": 217.18
+        },
+        "prove_rss_mib_max": 6.64,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 73180,
+        "r1cs_o2_constraints": 27552,
+        "relation": "rome_tier1_agile_b2",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 39.24,
+          "p95": 86.21
+        },
+        "witness_plus_prove_ms": {
+          "p50": 229.73,
+          "p95": 303.39
+        },
+        "witness_sha256": "b00b6834718dc115a083bd808610f866a7633ab210c808025cf78c853cfdaee1",
+        "zkey_bytes": 32306068,
+        "zkey_mib": 30.81
+      },
+      "rome_tier1_fast_close_b1": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 14711,
+        "prove_ms": {
+          "p50": 101.82,
+          "p95": 116.5
+        },
+        "prove_rss_mib_max": 4.95,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 35117,
+        "r1cs_o2_constraints": 14818,
+        "relation": "rome_tier1_fast_close_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 17.23,
+          "p95": 52.38
+        },
+        "witness_plus_prove_ms": {
+          "p50": 119.05,
+          "p95": 168.79
+        },
+        "witness_sha256": "9462696b90b8217405313cd1ac83e62528d30617565f4c35432799e175d128d0",
+        "zkey_bytes": 14706469,
+        "zkey_mib": 14.03
+      },
+      "rome_tier1_update_b3": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 14964,
+        "prove_ms": {
+          "p50": 124.25,
+          "p95": 137.91
+        },
+        "prove_rss_mib_max": 5.0,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 35713,
+        "r1cs_o2_constraints": 15124,
+        "relation": "rome_tier1_update_b3",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 18.75,
+          "p95": 67.2
+        },
+        "witness_plus_prove_ms": {
+          "p50": 148.51,
+          "p95": 194.54
+        },
+        "witness_sha256": "513bcf842a912838f9cd73b242b70caf2ed99404dcfaa1e57bc80b3c3b6fd890",
+        "zkey_bytes": 14921141,
+        "zkey_mib": 14.23
+      },
+      "rome_tier2_frontier_close_b1": {
+        "domain_size": 65536,
+        "fft_power": 16,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 52342,
+        "prove_ms": {
+          "p50": 147.02,
+          "p95": 183.68
+        },
+        "prove_rss_mib_max": 13.84,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 69655,
+        "r1cs_o2_constraints": 54336,
+        "relation": "rome_tier2_frontier_close_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 27.17,
+          "p95": 474.59
+        },
+        "witness_plus_prove_ms": {
+          "p50": 174.2,
+          "p95": 658.18
+        },
+        "witness_sha256": "17e81091df11ba6059f4797d795cfab25a739889bd864d846426d0fcdf3c925c",
+        "zkey_bytes": 35127745,
+        "zkey_mib": 33.5
+      },
+      "rome_tier2_frontier_update_b1": {
+        "domain_size": 65536,
+        "fft_power": 16,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 53969,
+        "prove_ms": {
+          "p50": 179.81,
+          "p95": 207.74
+        },
+        "prove_rss_mib_max": 13.92,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 75061,
+        "r1cs_o2_constraints": 55960,
+        "relation": "rome_tier2_frontier_update_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 32.07,
+          "p95": 1568.17
+        },
+        "witness_plus_prove_ms": {
+          "p50": 211.96,
+          "p95": 1766.91
+        },
+        "witness_sha256": "011e86e9a138757aa0948617c029d7e180a09b05c582d5c6a5021e6920684558",
+        "zkey_bytes": 37610610,
+        "zkey_mib": 35.87
+      },
+      "taiwan_pool_dispute_close_lu_unified": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 14,
+        "n_vars": 15331,
+        "prove_ms": {
+          "p50": 67.46,
+          "p95": 80.08
+        },
+        "prove_rss_mib_max": 4.98,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 25870,
+        "r1cs_o2_constraints": 15765,
+        "relation": "taiwan_pool_dispute_close_lu_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 16.21,
+          "p95": 54.21
+        },
+        "witness_plus_prove_ms": {
+          "p50": 83.99,
+          "p95": 134.23
+        },
+        "witness_sha256": "0c98e19423ce852c4d44fe59b87bbaf2ea937b445f7dfec280646f3fa03e1eab",
+        "zkey_bytes": 11272936,
+        "zkey_mib": 10.75
+      },
+      "taiwan_pool_fast_close_unified": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 14,
+        "n_vars": 15913,
+        "prove_ms": {
+          "p50": 107.79,
+          "p95": 156.46
+        },
+        "prove_rss_mib_max": 5.03,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 36147,
+        "r1cs_o2_constraints": 15966,
+        "relation": "taiwan_pool_fast_close_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 18.29,
+          "p95": 58.54
+        },
+        "witness_plus_prove_ms": {
+          "p50": 125.82,
+          "p95": 214.92
+        },
+        "witness_sha256": "e2634f5af33072a3dfa1795ea67e4da240bded9d1323ccc424975ef7334c9fe1",
+        "zkey_bytes": 16645318,
+        "zkey_mib": 15.87
+      },
+      "taiwan_pool_tier1_update_unified": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 14,
+        "n_vars": 19369,
+        "prove_ms": {
+          "p50": 145.91,
+          "p95": 163.61
+        },
+        "prove_rss_mib_max": 6.41,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 44813,
+        "r1cs_o2_constraints": 19457,
+        "relation": "taiwan_pool_tier1_update_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 22.74,
+          "p95": 60.95
+        },
+        "witness_plus_prove_ms": {
+          "p50": 168.65,
+          "p95": 224.56
+        },
+        "witness_sha256": "d8c71f820b46bbf617f338f828e4220bfe1b60b0de73435aa2ba46ea9a611daa",
+        "zkey_bytes": 20189028,
+        "zkey_mib": 19.25
+      },
+      "taiwan_pool_tier2_update_unified": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_public": 14,
+        "n_vars": 17960,
+        "prove_ms": {
+          "p50": 97.93,
+          "p95": 112.77
+        },
+        "prove_rss_mib_max": 6.31,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 33524,
+        "r1cs_o2_constraints": 18390,
+        "relation": "taiwan_pool_tier2_update_unified",
+        "snarkjs_verified_trials": 5,
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 17.79,
+          "p95": 57.08
+        },
+        "witness_plus_prove_ms": {
+          "p50": 115.24,
+          "p95": 169.86
+        },
+        "witness_sha256": "e2fd74ef8aea57b93e1d8e07e671bd6d3de5859b0126e387d8a5dd2a488d24ad",
+        "zkey_bytes": 14387880,
+        "zkey_mib": 13.72
+      },
+      "taiwan_stateful_mileage_b2": {
+        "domain_size": 4096,
+        "fft_power": 12,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 3207,
+        "prove_ms": {
+          "p50": 30.83,
+          "p95": 41.2
+        },
+        "prove_rss_mib_max": 3.98,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 9736,
+        "r1cs_o2_constraints": 3157,
+        "relation": "taiwan_stateful_mileage_b2",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 9.06,
+          "p95": 36.1
+        },
+        "witness_plus_prove_ms": {
+          "p50": 39.84,
+          "p95": 77.3
+        },
+        "witness_sha256": "fdad8b760a9c4e0f211f50d54fd6c865c00fe3db466c567448dd7b2c0af28274",
+        "zkey_bytes": 4566939,
+        "zkey_mib": 4.36
+      },
+      "taiwan_tier1_agile_b2": {
+        "domain_size": 32768,
+        "fft_power": 15,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 26716,
+        "prove_ms": {
+          "p50": 186.6,
+          "p95": 254.12
+        },
+        "prove_rss_mib_max": 6.61,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 70706,
+        "r1cs_o2_constraints": 26587,
+        "relation": "taiwan_tier1_agile_b2",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 33.25,
+          "p95": 75.98
+        },
+        "witness_plus_prove_ms": {
+          "p50": 220.27,
+          "p95": 329.98
+        },
+        "witness_sha256": "19e660c41db422362d115ddd1cf512b40464382431be8a75a740a6f2e471a602",
+        "zkey_bytes": 32625878,
+        "zkey_mib": 31.11
+      },
+      "taiwan_tier1_fast_close_b1": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 14257,
+        "prove_ms": {
+          "p50": 100.85,
+          "p95": 143.87
+        },
+        "prove_rss_mib_max": 4.92,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 33193,
+        "r1cs_o2_constraints": 14308,
+        "relation": "taiwan_tier1_fast_close_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 14.33,
+          "p95": 41.6
+        },
+        "witness_plus_prove_ms": {
+          "p50": 116.76,
+          "p95": 185.16
+        },
+        "witness_sha256": "2e5d8814de474137ad094447cff460fa40a441ed088f4ca8b155ad95c47b8377",
+        "zkey_bytes": 15300479,
+        "zkey_mib": 14.59
+      },
+      "taiwan_tier1_update_b3": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 14450,
+        "prove_ms": {
+          "p50": 97.85,
+          "p95": 118.38
+        },
+        "prove_rss_mib_max": 4.95,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 33643,
+        "r1cs_o2_constraints": 14530,
+        "relation": "taiwan_tier1_update_b3",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 14.08,
+          "p95": 41.55
+        },
+        "witness_plus_prove_ms": {
+          "p50": 111.7,
+          "p95": 159.93
+        },
+        "witness_sha256": "c35bc2a67faddb1ac749c731db14bc3163cdf29545cdbd94923126dad67ed9eb",
+        "zkey_bytes": 15557067,
+        "zkey_mib": 14.84
+      },
+      "taiwan_tier2_frontier_close_b1": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 11568,
+        "prove_ms": {
+          "p50": 79.79,
+          "p95": 86.1
+        },
+        "prove_rss_mib_max": 4.89,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 21218,
+        "r1cs_o2_constraints": 11793,
+        "relation": "taiwan_tier2_frontier_close_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 13.5,
+          "p95": 403.66
+        },
+        "witness_plus_prove_ms": {
+          "p50": 97.23,
+          "p95": 484.76
+        },
+        "witness_sha256": "21e23496518bd0473e69cb56a77b2854facb425a325800ea4d57a488fb9fd0f5",
+        "zkey_bytes": 9427875,
+        "zkey_mib": 8.99
+      },
+      "taiwan_tier2_frontier_update_b1": {
+        "domain_size": 16384,
+        "fft_power": 14,
+        "matches_wasm_ref_bytewise": true,
+        "n_vars": 12034,
+        "prove_ms": {
+          "p50": 84.29,
+          "p95": 89.92
+        },
+        "prove_rss_mib_max": 4.89,
+        "prover_mode": "inram",
+        "r1cs_o1_constraints": 22643,
+        "r1cs_o2_constraints": 12256,
+        "relation": "taiwan_tier2_frontier_update_b1",
+        "snarkjs_verify_ok": true,
+        "trials": 5,
+        "witness_backend": "native_cpp_arm64",
+        "witness_ms": {
+          "p50": 14.55,
+          "p95": 396.33
+        },
+        "witness_plus_prove_ms": {
+          "p50": 100.59,
+          "p95": 481.89
+        },
+        "witness_sha256": "15e7723d27a652d07932260c97236ce3bc972a15baf8a813915017a0e85754d5",
+        "zkey_bytes": 10091136,
+        "zkey_mib": 9.62
+      }
+    },
+    "plonk_tier1": {
+      "plonk_prove_ms": 70886.3,
+      "plonk_prove_rss_mib": 2924.23,
+      "plonk_verify_ms": 225.13,
+      "protocol": "plonk",
+      "relation": "rome_tier1_update_b3",
+      "snarkjs_plonk_verify_ok": true,
+      "witness_backend": "native_cpp_arm64",
+      "witness_ms": 18.48,
+      "witness_sha256": "da9c31b3a1c94e85f17c260fcaf307f44517c944d8ee1b3d9ee4b64b5ef89ea7",
+      "zkey_bytes": 873191960,
+      "zkey_mib": 832.74
+    }
+  },
+  "new_v6_pool_circuit_count": 8,
+  "pi4_arm64": {
+    "circuits": {
+      "pool_shortfall_range_b6": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 2048,
+        "n_vars": 1024,
+        "native": {
+          "prove_ms": {
+            "p50": 163.0,
+            "p95": 167.58
+          },
+          "prove_rss_mib_max": 5.04,
+          "prove_vm_peak_mib_max": 134.45,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 14.57,
+            "p95": 43.39
+          },
+          "witness_plus_prove_ms": {
+            "p50": 182.33,
+            "p95": 206.87
+          },
+          "witness_rss_mib_max": 3.98
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "pool_shortfall_range_b6",
+        "rlimit_128mib": {
+          "prove_ms": 168.274,
+          "prove_rss_mib": 5.05,
+          "prove_vm_peak_mib": 72.05,
+          "witness_ms": 15.489,
+          "witness_plus_prove_ms": 183.76,
+          "witness_rss_mib": 3.97
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 167.25,
+            "p95": 167.52
+          },
+          "prove_rss_mib_max": 5.11,
+          "prove_vm_peak_mib_max": 8.06,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 15.49,
+            "p95": 23.45
+          },
+          "witness_plus_prove_ms": {
+            "p50": 182.84,
+            "p95": 190.5
+          },
+          "witness_rss_mib_max": 3.98
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 43.33,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "e152a2cc009d8923a1a62ca025f8ebb8a8c28276c8acad003889b87b2abcdb8d",
+        "zkey_bytes": 653124,
+        "zkey_mib": 0.62
+      },
+      "rome_pool_dispute_close_lu_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 131072,
+        "n_vars": 95775,
+        "native": {
+          "prove_ms": {
+            "p50": 6092.51,
+            "p95": 6107.21
+          },
+          "prove_rss_mib_max": 11.23,
+          "prove_vm_peak_mib_max": 138.15,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 305.59,
+            "p95": 309.02
+          },
+          "witness_plus_prove_ms": {
+            "p50": 6395.39,
+            "p95": 6412.53
+          },
+          "witness_rss_mib_max": 38.81
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "spill_1buf",
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rlimit_128mib": {
+          "prove_ms": 6154.779,
+          "prove_rss_mib": 11.23,
+          "prove_vm_peak_mib": 77.15,
+          "witness_ms": 304.446,
+          "witness_plus_prove_ms": 6459.23,
+          "witness_rss_mib": 38.81
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 6182.53,
+            "p95": 6344.76
+          },
+          "prove_rss_mib_max": 11.23,
+          "prove_vm_peak_mib_max": 14.2,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 305.23,
+            "p95": 306.0
+          },
+          "witness_plus_prove_ms": {
+            "p50": 6487.56,
+            "p95": 6650.74
+          },
+          "witness_rss_mib_max": 38.81
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 45.76,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "566073fc5e9b505fff8dde8ec2893efedb30022748430fcd1292522e33a5f84f",
+        "zkey_bytes": 63771850,
+        "zkey_mib": 60.82
+      },
+      "rome_pool_fast_close_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 32768,
+        "n_vars": 19257,
+        "native": {
+          "prove_ms": {
+            "p50": 2897.9,
+            "p95": 2904.94
+          },
+          "prove_rss_mib_max": 7.51,
+          "prove_vm_peak_mib_max": 137.86,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 299.99,
+            "p95": 304.9
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3195.09,
+            "p95": 3204.65
+          },
+          "witness_rss_mib_max": 34.98
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_pool_fast_close_unified",
+        "rlimit_128mib": {
+          "prove_ms": 2936.363,
+          "prove_rss_mib": 7.5,
+          "prove_vm_peak_mib": 74.05,
+          "witness_ms": 299.629,
+          "witness_plus_prove_ms": 3235.99,
+          "witness_rss_mib": 35.0
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 2907.73,
+            "p95": 2913.39
+          },
+          "prove_rss_mib_max": 7.51,
+          "prove_vm_peak_mib_max": 10.56,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 300.76,
+            "p95": 303.12
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3207.26,
+            "p95": 3215.19
+          },
+          "witness_rss_mib_max": 35.0
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 46.74,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "f63d90a875a8c75528212c29540a71d11c43731ab57a6abace6fae878305313b",
+        "zkey_bytes": 21797244,
+        "zkey_mib": 20.79
+      },
+      "rome_pool_tier1_update_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 32768,
+        "n_vars": 26187,
+        "native": {
+          "prove_ms": {
+            "p50": 3428.42,
+            "p95": 3433.83
+          },
+          "prove_rss_mib_max": 7.76,
+          "prove_vm_peak_mib_max": 138.07,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 416.68,
+            "p95": 1159.63
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3851.11,
+            "p95": 4588.65
+          },
+          "witness_rss_mib_max": 37.29
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_pool_tier1_update_unified",
+        "rlimit_128mib": {
+          "prove_ms": 3429.779,
+          "prove_rss_mib": 7.76,
+          "prove_vm_peak_mib": 74.27,
+          "witness_ms": 418.352,
+          "witness_plus_prove_ms": 3848.13,
+          "witness_rss_mib": 37.29
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 3442.3,
+            "p95": 3611.72
+          },
+          "prove_rss_mib_max": 7.76,
+          "prove_vm_peak_mib_max": 10.77,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 417.52,
+            "p95": 469.92
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3859.05,
+            "p95": 4042.94
+          },
+          "witness_rss_mib_max": 37.29
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 45.76,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "a4abb9143465dc9bb00ad715ad687341b25bb1a8c0a42308c60eeec0df416fa3",
+        "zkey_bytes": 29169622,
+        "zkey_mib": 27.82
+      },
+      "rome_pool_tier2_update_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 131072,
+        "n_vars": 100982,
+        "native": {
+          "prove_ms": {
+            "p50": 6683.63,
+            "p95": 6985.98
+          },
+          "prove_rss_mib_max": 11.39,
+          "prove_vm_peak_mib_max": 138.15,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 420.84,
+            "p95": 425.62
+          },
+          "witness_plus_prove_ms": {
+            "p50": 7104.47,
+            "p95": 7406.46
+          },
+          "witness_rss_mib_max": 41.8
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "spill_1buf",
+        "relation": "rome_pool_tier2_update_unified",
+        "rlimit_128mib": {
+          "prove_ms": 6735.542,
+          "prove_rss_mib": 11.39,
+          "prove_vm_peak_mib": 77.31,
+          "witness_ms": 419.724,
+          "witness_plus_prove_ms": 7155.27,
+          "witness_rss_mib": 41.75
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 6709.13,
+            "p95": 6831.47
+          },
+          "prove_rss_mib_max": 11.39,
+          "prove_vm_peak_mib_max": 14.36,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 422.83,
+            "p95": 429.01
+          },
+          "witness_plus_prove_ms": {
+            "p50": 7135.16,
+            "p95": 7251.75
+          },
+          "witness_rss_mib_max": 41.75
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "34ecc3da7f744d5e4513b5c338d7921bf13b1b5832fd2b69fd14c2fafb77ac49",
+        "zkey_bytes": 70128266,
+        "zkey_mib": 66.88
+      },
+      "rome_tier1_agile_b2": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 32768,
+        "n_vars": 27602,
+        "native": {
+          "prove_ms": {
+            "p50": 3832.92,
+            "p95": 3834.32
+          },
+          "prove_rss_mib_max": 7.76,
+          "prove_vm_peak_mib_max": 138.12,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 473.16,
+            "p95": 476.13
+          },
+          "witness_plus_prove_ms": {
+            "p50": 4306.08,
+            "p95": 4306.83
+          },
+          "witness_rss_mib_max": 36.0
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_tier1_agile_b2",
+        "rlimit_128mib": {
+          "prove_ms": 3876.813,
+          "prove_rss_mib": 7.76,
+          "prove_vm_peak_mib": 74.31,
+          "witness_ms": 473.332,
+          "witness_plus_prove_ms": 4350.15,
+          "witness_rss_mib": 35.99
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 3846.68,
+            "p95": 3865.3
+          },
+          "prove_rss_mib_max": 7.76,
+          "prove_vm_peak_mib_max": 10.81,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 472.75,
+            "p95": 493.71
+          },
+          "witness_plus_prove_ms": {
+            "p50": 4319.77,
+            "p95": 4358.91
+          },
+          "witness_rss_mib_max": 36.0
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 48.69,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "b00b6834718dc115a083bd808610f866a7633ab210c808025cf78c853cfdaee1",
+        "zkey_bytes": 32306068,
+        "zkey_mib": 30.81
+      },
+      "rome_tier1_fast_close_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 14711,
+        "native": {
+          "prove_ms": {
+            "p50": 2035.67,
+            "p95": 2040.2
+          },
+          "prove_rss_mib_max": 6.87,
+          "prove_vm_peak_mib_max": 136.22,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 178.65,
+            "p95": 180.9
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2214.32,
+            "p95": 2217.79
+          },
+          "witness_rss_mib_max": 23.75
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_tier1_fast_close_b1",
+        "rlimit_128mib": {
+          "prove_ms": 2037.932,
+          "prove_rss_mib": 6.87,
+          "prove_vm_peak_mib": 73.91,
+          "witness_ms": 178.879,
+          "witness_plus_prove_ms": 2216.81,
+          "witness_rss_mib": 23.75
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 2038.39,
+            "p95": 2049.28
+          },
+          "prove_rss_mib_max": 6.88,
+          "prove_vm_peak_mib_max": 9.92,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 179.46,
+            "p95": 180.09
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2217.74,
+            "p95": 2228.77
+          },
+          "witness_rss_mib_max": 23.75
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "9462696b90b8217405313cd1ac83e62528d30617565f4c35432799e175d128d0",
+        "zkey_bytes": 14706469,
+        "zkey_mib": 14.03
+      },
+      "rome_tier1_update_b3": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 14964,
+        "native": {
+          "prove_ms": {
+            "p50": 2050.75,
+            "p95": 2056.76
+          },
+          "prove_rss_mib_max": 6.88,
+          "prove_vm_peak_mib_max": 136.23,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 183.04,
+            "p95": 556.51
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2240.47,
+            "p95": 2404.75
+          },
+          "witness_rss_mib_max": 24.3
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_tier1_update_b3",
+        "rlimit_128mib": {
+          "prove_ms": 2069.468,
+          "prove_rss_mib": 6.88,
+          "prove_vm_peak_mib": 73.92,
+          "witness_ms": 182.801,
+          "witness_plus_prove_ms": 2252.27,
+          "witness_rss_mib": 24.3
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 2059.84,
+            "p95": 2089.97
+          },
+          "prove_rss_mib_max": 6.94,
+          "prove_vm_peak_mib_max": 9.93,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 183.83,
+            "p95": 186.76
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2247.14,
+            "p95": 2273.12
+          },
+          "witness_rss_mib_max": 24.3
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "513bcf842a912838f9cd73b242b70caf2ed99404dcfaa1e57bc80b3c3b6fd890",
+        "zkey_bytes": 14921141,
+        "zkey_mib": 14.23
+      },
+      "rome_tier2_frontier_close_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 65536,
+        "n_vars": 52342,
+        "native": {
+          "prove_ms": {
+            "p50": 3071.18,
+            "p95": 3085.69
+          },
+          "prove_rss_mib_max": 11.51,
+          "prove_vm_peak_mib_max": 141.87,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 195.72,
+            "p95": 197.61
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3261.27,
+            "p95": 3282.74
+          },
+          "witness_rss_mib_max": 38.68
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_tier2_frontier_close_b1",
+        "rlimit_128mib": {
+          "prove_ms": 3088.873,
+          "prove_rss_mib": 11.51,
+          "prove_vm_peak_mib": 77.88,
+          "witness_ms": 191.918,
+          "witness_plus_prove_ms": 3280.79,
+          "witness_rss_mib": 38.68
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 3097.08,
+            "p95": 3227.15
+          },
+          "prove_rss_mib_max": 11.51,
+          "prove_vm_peak_mib_max": 14.57,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 190.05,
+            "p95": 192.04
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3286.54,
+            "p95": 3418.94
+          },
+          "witness_rss_mib_max": 38.68
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.23,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "17e81091df11ba6059f4797d795cfab25a739889bd864d846426d0fcdf3c925c",
+        "zkey_bytes": 35127745,
+        "zkey_mib": 33.5
+      },
+      "rome_tier2_frontier_update_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 65536,
+        "n_vars": 53969,
+        "native": {
+          "prove_ms": {
+            "p50": 3266.47,
+            "p95": 3346.54
+          },
+          "prove_rss_mib_max": 11.64,
+          "prove_vm_peak_mib_max": 141.92,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 234.97,
+            "p95": 239.81
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3501.44,
+            "p95": 3578.73
+          },
+          "witness_rss_mib_max": 39.18
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "rome_tier2_frontier_update_b1",
+        "rlimit_128mib": {
+          "prove_ms": 3253.169,
+          "prove_rss_mib": 11.62,
+          "prove_vm_peak_mib": 77.93,
+          "witness_ms": 235.179,
+          "witness_plus_prove_ms": 3488.35,
+          "witness_rss_mib": 39.17
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 3261.1,
+            "p95": 3277.59
+          },
+          "prove_rss_mib_max": 11.64,
+          "prove_vm_peak_mib_max": 14.62,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 234.99,
+            "p95": 236.02
+          },
+          "witness_plus_prove_ms": {
+            "p50": 3497.22,
+            "p95": 3512.28
+          },
+          "witness_rss_mib_max": 39.18
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "011e86e9a138757aa0948617c029d7e180a09b05c582d5c6a5021e6920684558",
+        "zkey_bytes": 37610610,
+        "zkey_mib": 35.87
+      },
+      "taiwan_pool_dispute_close_lu_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 16384,
+        "n_vars": 15331,
+        "native": {
+          "prove_ms": {
+            "p50": 1286.54,
+            "p95": 1294.19
+          },
+          "prove_rss_mib_max": 6.89,
+          "prove_vm_peak_mib_max": 136.24,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 93.74,
+            "p95": 98.34
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1380.27,
+            "p95": 1386.5
+          },
+          "witness_rss_mib_max": 24.88
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_pool_dispute_close_lu_unified",
+        "rlimit_128mib": {
+          "prove_ms": 1429.259,
+          "prove_rss_mib": 6.89,
+          "prove_vm_peak_mib": 73.93,
+          "witness_ms": 94.216,
+          "witness_plus_prove_ms": 1523.47,
+          "witness_rss_mib": 24.87
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1290.66,
+            "p95": 1291.43
+          },
+          "prove_rss_mib_max": 6.89,
+          "prove_vm_peak_mib_max": 9.94,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 94.63,
+            "p95": 95.51
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1385.42,
+            "p95": 1386.25
+          },
+          "witness_rss_mib_max": 24.88
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 45.76,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "0c98e19423ce852c4d44fe59b87bbaf2ea937b445f7dfec280646f3fa03e1eab",
+        "zkey_bytes": 11272936,
+        "zkey_mib": 10.75
+      },
+      "taiwan_pool_fast_close_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 16384,
+        "n_vars": 15913,
+        "native": {
+          "prove_ms": {
+            "p50": 2055.03,
+            "p95": 2057.75
+          },
+          "prove_rss_mib_max": 6.91,
+          "prove_vm_peak_mib_max": 136.26,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 169.22,
+            "p95": 523.6
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2227.0,
+            "p95": 2553.2
+          },
+          "witness_rss_mib_max": 26.04
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_pool_fast_close_unified",
+        "rlimit_128mib": {
+          "prove_ms": 2069.3,
+          "prove_rss_mib": 6.9,
+          "prove_vm_peak_mib": 73.95,
+          "witness_ms": 168.868,
+          "witness_plus_prove_ms": 2238.17,
+          "witness_rss_mib": 25.98
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 2060.8,
+            "p95": 2069.03
+          },
+          "prove_rss_mib_max": 6.93,
+          "prove_vm_peak_mib_max": 9.96,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 170.73,
+            "p95": 171.12
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2231.54,
+            "p95": 2240.07
+          },
+          "witness_rss_mib_max": 25.98
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.23,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "e2634f5af33072a3dfa1795ea67e4da240bded9d1323ccc424975ef7334c9fe1",
+        "zkey_bytes": 16645318,
+        "zkey_mib": 15.87
+      },
+      "taiwan_pool_tier1_update_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 32768,
+        "n_vars": 19369,
+        "native": {
+          "prove_ms": {
+            "p50": 2570.83,
+            "p95": 2574.28
+          },
+          "prove_rss_mib_max": 7.5,
+          "prove_vm_peak_mib_max": 137.87,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 195.69,
+            "p95": 750.67
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2765.38,
+            "p95": 3324.84
+          },
+          "witness_rss_mib_max": 27.22
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_pool_tier1_update_unified",
+        "rlimit_128mib": {
+          "prove_ms": 2576.606,
+          "prove_rss_mib": 7.51,
+          "prove_vm_peak_mib": 74.06,
+          "witness_ms": 195.771,
+          "witness_plus_prove_ms": 2772.38,
+          "witness_rss_mib": 27.11
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 2581.89,
+            "p95": 2598.44
+          },
+          "prove_rss_mib_max": 7.51,
+          "prove_vm_peak_mib_max": 10.56,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 196.84,
+            "p95": 198.9
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2778.65,
+            "p95": 2795.3
+          },
+          "witness_rss_mib_max": 27.11
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 45.76,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "d8c71f820b46bbf617f338f828e4220bfe1b60b0de73435aa2ba46ea9a611daa",
+        "zkey_bytes": 20189028,
+        "zkey_mib": 19.25
+      },
+      "taiwan_pool_tier2_update_unified": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "canonical_pi4_64mib_proof_path": "<redacted-path>",
+        "canonical_pi4_64mib_public_path": "<redacted-path>",
+        "domain_size": 32768,
+        "n_vars": 17960,
+        "native": {
+          "prove_ms": {
+            "p50": 1822.56,
+            "p95": 1823.43
+          },
+          "prove_rss_mib_max": 7.51,
+          "prove_vm_peak_mib_max": 137.82,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 121.49,
+            "p95": 126.26
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1944.05,
+            "p95": 1944.5
+          },
+          "witness_rss_mib_max": 25.93
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_pool_tier2_update_unified",
+        "rlimit_128mib": {
+          "prove_ms": 1838.638,
+          "prove_rss_mib": 7.51,
+          "prove_vm_peak_mib": 74.02,
+          "witness_ms": 121.545,
+          "witness_plus_prove_ms": 1960.18,
+          "witness_rss_mib": 25.93
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1836.45,
+            "p95": 1841.14
+          },
+          "prove_rss_mib_max": 7.51,
+          "prove_vm_peak_mib_max": 10.52,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 121.67,
+            "p95": 124.05
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1957.49,
+            "p95": 1963.37
+          },
+          "witness_rss_mib_max": 25.93
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verified_live_pi4_proofs_count": 9,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.23,
+        "throttled_after": "throttled=0x0",
+        "vkey_path": "<redacted-path>",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "e2fd74ef8aea57b93e1d8e07e671bd6d3de5859b0126e387d8a5dd2a488d24ad",
+        "zkey_bytes": 14387880,
+        "zkey_mib": 13.72
+      },
+      "taiwan_stateful_mileage_b2": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 4096,
+        "n_vars": 3207,
+        "native": {
+          "prove_ms": {
+            "p50": 597.54,
+            "p95": 601.03
+          },
+          "prove_rss_mib_max": 5.14,
+          "prove_vm_peak_mib_max": 134.68,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 82.97,
+            "p95": 85.89
+          },
+          "witness_plus_prove_ms": {
+            "p50": 680.52,
+            "p95": 683.74
+          },
+          "witness_rss_mib_max": 17.0
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_stateful_mileage_b2",
+        "rlimit_128mib": {
+          "prove_ms": 599.564,
+          "prove_rss_mib": 5.14,
+          "prove_vm_peak_mib": 72.15,
+          "witness_ms": 84.277,
+          "witness_plus_prove_ms": 683.84,
+          "witness_rss_mib": 16.94
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 598.65,
+            "p95": 600.59
+          },
+          "prove_rss_mib_max": 5.14,
+          "prove_vm_peak_mib_max": 8.16,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 84.9,
+            "p95": 86.28
+          },
+          "witness_plus_prove_ms": {
+            "p50": 684.64,
+            "p95": 685.53
+          },
+          "witness_rss_mib_max": 17.0
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "fdad8b760a9c4e0f211f50d54fd6c865c00fe3db466c567448dd7b2c0af28274",
+        "zkey_bytes": 4566939,
+        "zkey_mib": 4.36
+      },
+      "taiwan_tier1_agile_b2": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 32768,
+        "n_vars": 26716,
+        "native": {
+          "prove_ms": {
+            "p50": 3764.86,
+            "p95": 3819.34
+          },
+          "prove_rss_mib_max": 7.76,
+          "prove_vm_peak_mib_max": 138.09,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 471.69,
+            "p95": 476.97
+          },
+          "witness_plus_prove_ms": {
+            "p50": 4233.37,
+            "p95": 4290.71
+          },
+          "witness_rss_mib_max": 32.06
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_tier1_agile_b2",
+        "rlimit_128mib": {
+          "prove_ms": 3773.378,
+          "prove_rss_mib": 7.76,
+          "prove_vm_peak_mib": 74.28,
+          "witness_ms": 470.082,
+          "witness_plus_prove_ms": 4243.46,
+          "witness_rss_mib": 32.17
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 3786.05,
+            "p95": 3892.35
+          },
+          "prove_rss_mib_max": 7.82,
+          "prove_vm_peak_mib_max": 10.79,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 469.65,
+            "p95": 472.04
+          },
+          "witness_plus_prove_ms": {
+            "p50": 4254.58,
+            "p95": 4364.39
+          },
+          "witness_rss_mib_max": 32.19
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 48.69,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "19e660c41db422362d115ddd1cf512b40464382431be8a75a740a6f2e471a602",
+        "zkey_bytes": 32625878,
+        "zkey_mib": 31.11
+      },
+      "taiwan_tier1_fast_close_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 14257,
+        "native": {
+          "prove_ms": {
+            "p50": 1977.08,
+            "p95": 1978.34
+          },
+          "prove_rss_mib_max": 6.88,
+          "prove_vm_peak_mib_max": 136.21,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 140.55,
+            "p95": 142.32
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2117.62,
+            "p95": 2117.64
+          },
+          "witness_rss_mib_max": 19.68
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_tier1_fast_close_b1",
+        "rlimit_128mib": {
+          "prove_ms": 1981.255,
+          "prove_rss_mib": 6.85,
+          "prove_vm_peak_mib": 73.9,
+          "witness_ms": 139.299,
+          "witness_plus_prove_ms": 2120.55,
+          "witness_rss_mib": 19.67
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1984.23,
+            "p95": 1986.52
+          },
+          "prove_rss_mib_max": 6.86,
+          "prove_vm_peak_mib_max": 9.91,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 139.42,
+            "p95": 141.6
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2123.51,
+            "p95": 2128.12
+          },
+          "witness_rss_mib_max": 19.68
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 48.2,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "2e5d8814de474137ad094447cff460fa40a441ed088f4ca8b155ad95c47b8377",
+        "zkey_bytes": 15300479,
+        "zkey_mib": 14.59
+      },
+      "taiwan_tier1_update_b3": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 14450,
+        "native": {
+          "prove_ms": {
+            "p50": 1992.56,
+            "p95": 1993.87
+          },
+          "prove_rss_mib_max": 6.86,
+          "prove_vm_peak_mib_max": 136.21,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 142.15,
+            "p95": 406.19
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2136.17,
+            "p95": 2187.31
+          },
+          "witness_rss_mib_max": 19.87
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_tier1_update_b3",
+        "rlimit_128mib": {
+          "prove_ms": 1998.925,
+          "prove_rss_mib": 6.86,
+          "prove_vm_peak_mib": 73.91,
+          "witness_ms": 143.084,
+          "witness_plus_prove_ms": 2142.01,
+          "witness_rss_mib": 19.87
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1997.93,
+            "p95": 2000.34
+          },
+          "prove_rss_mib_max": 6.91,
+          "prove_vm_peak_mib_max": 9.91,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 143.95,
+            "p95": 247.54
+          },
+          "witness_plus_prove_ms": {
+            "p50": 2142.49,
+            "p95": 2245.72
+          },
+          "witness_rss_mib_max": 19.87
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 48.2,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "c35bc2a67faddb1ac749c731db14bc3163cdf29545cdbd94923126dad67ed9eb",
+        "zkey_bytes": 15557067,
+        "zkey_mib": 14.84
+      },
+      "taiwan_tier2_frontier_close_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 11568,
+        "native": {
+          "prove_ms": {
+            "p50": 1240.92,
+            "p95": 1243.28
+          },
+          "prove_rss_mib_max": 6.78,
+          "prove_vm_peak_mib_max": 136.13,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 83.32,
+            "p95": 87.34
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1324.14,
+            "p95": 1326.6
+          },
+          "witness_rss_mib_max": 19.94
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_tier2_frontier_close_b1",
+        "rlimit_128mib": {
+          "prove_ms": 1247.32,
+          "prove_rss_mib": 6.78,
+          "prove_vm_peak_mib": 73.82,
+          "witness_ms": 84.318,
+          "witness_plus_prove_ms": 1331.64,
+          "witness_rss_mib": 19.94
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1246.58,
+            "p95": 1273.35
+          },
+          "prove_rss_mib_max": 6.78,
+          "prove_vm_peak_mib_max": 9.82,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 84.57,
+            "p95": 85.9
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1331.68,
+            "p95": 1358.8
+          },
+          "witness_rss_mib_max": 19.94
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 48.69,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "21e23496518bd0473e69cb56a77b2854facb425a325800ea4d57a488fb9fd0f5",
+        "zkey_bytes": 9427875,
+        "zkey_mib": 8.99
+      },
+      "taiwan_tier2_frontier_update_b1": {
+        "bytewise_parity_with_m4_and_wasm": true,
+        "domain_size": 16384,
+        "n_vars": 12034,
+        "native": {
+          "prove_ms": {
+            "p50": 1302.77,
+            "p95": 1308.32
+          },
+          "prove_rss_mib_max": 6.79,
+          "prove_vm_peak_mib_max": 136.14,
+          "trials": 3,
+          "witness_ms": {
+            "p50": 95.3,
+            "p95": 98.06
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1397.64,
+            "p95": 1403.58
+          },
+          "witness_rss_mib_max": 20.06
+        },
+        "platform": "raspberry_pi_4_aarch64_live",
+        "prover_mode": "inram",
+        "relation": "taiwan_tier2_frontier_update_b1",
+        "rlimit_128mib": {
+          "prove_ms": 1308.52,
+          "prove_rss_mib": 6.79,
+          "prove_vm_peak_mib": 73.84,
+          "witness_ms": 96.838,
+          "witness_plus_prove_ms": 1405.36,
+          "witness_rss_mib": 20.05
+        },
+        "rlimit_128mib_ok": true,
+        "rlimit_64mib": {
+          "prove_ms": {
+            "p50": 1303.79,
+            "p95": 1349.12
+          },
+          "prove_rss_mib_max": 6.79,
+          "prove_vm_peak_mib_max": 9.84,
+          "trials": 5,
+          "witness_ms": {
+            "p50": 96.09,
+            "p95": 96.24
+          },
+          "witness_plus_prove_ms": {
+            "p50": 1399.89,
+            "p95": 1445.2
+          },
+          "witness_rss_mib_max": 20.06
+        },
+        "rlimit_64mib_ok": true,
+        "snarkjs_verify_ok_128mib": true,
+        "snarkjs_verify_ok_64mib": true,
+        "snarkjs_verify_ok_native": true,
+        "temp_c_after": 47.71,
+        "throttled_after": "throttled=0x0",
+        "witness_backend": "native_cpp_aarch64",
+        "witness_sha256": "15e7723d27a652d07932260c97236ce3bc972a15baf8a813915017a0e85754d5",
+        "zkey_bytes": 10091136,
+        "zkey_mib": 9.62
+      }
+    },
+    "new_8_thermal_summary": {
+      "any_throttling": false,
+      "max_temp_c": 47.71,
+      "throttled_flags_observed": [
+        "throttled=0x0"
+      ]
+    },
+    "thermal_summary": {
+      "any_throttling": false,
+      "max_temp_c": 49.66,
+      "throttled_flags_observed": [
+        "throttled=0x0"
+      ]
+    }
+  },
+  "schema": "perc.unified.all_20_circuits_m4_pi4.v1",
+  "witness_mode": "100_percent_native_cpp_zero_wasm"
+}

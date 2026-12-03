@@ -1,0 +1,2052 @@
+{
+  "ALL_CHECKS_PASS": true,
+  "deterministic_seed": 20261202,
+  "generated_at": "2026-12-02T08:25:17.539717+00:00",
+  "reproduction_commands": {
+    "full_replay_orchestrator": "python3 <redacted-path>",
+    "rust_ledger_replay_saved_proofs": "<redacted-path> replay-tx <redacted-path> <redacted-path>",
+    "rust_unit_tests": "cd <redacted-path> && ./run_cargo.sh test --offline",
+    "tla_bfs_verifier": "cd <redacted-path> && python3 verify_v6_tla_bfs.py"
+  },
+  "rust_ark_bn254_ledger_execution": {
+    "final_account": {
+      "account": "rome_fleet_unified",
+      "active_count": 2,
+      "b_base": 141281,
+      "closed_count": 3,
+      "dispute_escrow_count": 0,
+      "dispute_locked_total": 0,
+      "funded": 443697,
+      "pool_cx": "0",
+      "pool_cy": "1",
+      "pool_version": 17,
+      "s_spent": 0,
+      "spend_seq": 2
+    },
+    "global_cross_relation_1fe_batch": {
+      "distinct_relations": 5,
+      "elapsed_ms": 5.298958000000001,
+      "final_exponentiations": 1,
+      "total_real_groth16_proofs": 16,
+      "verified": true
+    },
+    "initial_account": {
+      "account": "rome_fleet_unified",
+      "active_count": 0,
+      "b_base": 443697,
+      "closed_count": 0,
+      "dispute_escrow_count": 0,
+      "dispute_locked_total": 0,
+      "funded": 443697,
+      "pool_cx": "0",
+      "pool_cy": "1",
+      "pool_version": 0,
+      "s_spent": 0,
+      "spend_seq": 0
+    },
+    "schema": "perc.unified.rust_replay_trace.v1",
+    "status": "PASS",
+    "steps": [
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 1,
+          "b_base": 296497,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "0",
+          "pool_cy": "1",
+          "pool_version": 1,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "98262051e85bf15b86e676aa575a5cdc301672254452bbf780b96218cbef4138",
+        "deposit": 147200,
+        "event_ts": 100,
+        "op": "EnrollBase",
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "0a_enroll_veh1"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 149297,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "0",
+          "pool_cy": "1",
+          "pool_version": 2,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "9383c885ddc6d803817ec0e38d4bd57a63f9d31b6efd21f8e468ba28318877aa",
+        "deposit": 147200,
+        "event_ts": 101,
+        "op": "EnrollBase",
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "0b_enroll_veh2"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "0",
+          "pool_cy": "1",
+          "pool_version": 3,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "858def6d0280c1796536da3bc1b5f482579eab58e9fe8182a1ada3ca72cd1f5e",
+        "deposit": 147200,
+        "event_ts": 102,
+        "op": "EnrollBase",
+        "sid": "27143244230929157320260759700952276599",
+        "status": "ADMITTED",
+        "step_id": "0c_enroll_veh3"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "15035701059016620564869807751073538478786734294123869381077380688439060017628",
+          "pool_cy": "9555579665519967530724909711422161894036957922931998118536783993328353770631",
+          "pool_version": 4,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "24ae76ff3806614251ffa62fad214cd846018b6c9afff07566269b5f21923424",
+        "event_ts": 110,
+        "op": "PoolUpdate",
+        "proof_sha256": "207449722cc01dd58d14d018abe8a46121f06e8ae1826ca6eb21061766bb5c93",
+        "public_c_delta_x": "15035701059016620564869807751073538478786734294123869381077380688439060017628",
+        "public_c_delta_y": "9555579665519967530724909711422161894036957922931998118536783993328353770631",
+        "public_next_state": "18092641634652876916806524617564465453959652813606301350995670395485589865585",
+        "public_sha256": "d23772ff43560793920751f56fcbcb31c655d1e1325bc9df9936c3e4ddbfbe48",
+        "receipt": {
+          "event_ts": 110,
+          "new_revision": 1,
+          "pool_cx_after": "15035701059016620564869807751073538478786734294123869381077380688439060017628",
+          "pool_cy_after": "9555579665519967530724909711422161894036957922931998118536783993328353770631",
+          "pool_version": 4,
+          "relation": "rome_pool_tier1_update_unified",
+          "sid": "91343334178205787972253439396779634826",
+          "wal_lock_hold_us": 144.75
+        },
+        "relation": "rome_pool_tier1_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.967792,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "1a_v1_tier1_update"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "16156289555148999832835032494976552388661360150229866484854024186649007025573",
+          "pool_cy": "19152132633520863683852163284101814359467088111813709713361442771793791422182",
+          "pool_version": 5,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "df7c9440116a2c78aae163fc40f34aa759235a84daf913114a206e486188ee26",
+        "event_ts": 120,
+        "op": "PoolUpdate",
+        "proof_sha256": "37fd1771b316369f4a4b18fbc82999305dbec2f5f41c5345b4688ae4c1521f8b",
+        "public_c_delta_x": "100674370897704378257668575380726078866901420203655744293183006307843471618",
+        "public_c_delta_y": "13748382751345265228298715183032451406454513853464769802666653383695838627445",
+        "public_next_state": "2363957999068640385455650463985179966453515204935364368129574712139313108016",
+        "public_sha256": "50a246c8dc153b6b009b40d65254409c2f4f95fec58b0f68e523463a2e7aa6aa",
+        "receipt": {
+          "event_ts": 120,
+          "new_revision": 2,
+          "pool_cx_after": "16156289555148999832835032494976552388661360150229866484854024186649007025573",
+          "pool_cy_after": "19152132633520863683852163284101814359467088111813709713361442771793791422182",
+          "pool_version": 5,
+          "relation": "rome_pool_tier2_update_unified",
+          "sid": "91343334178205787972253439396779634826",
+          "wal_lock_hold_us": 103.667
+        },
+        "relation": "rome_pool_tier2_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.868875,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "1b_v1_tier2_waived_outage"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "5650082747207109380419537545489328350206520441843295839284967694186801830837",
+          "pool_cy": "7801592927091555806591255876179431659200918044536765938675494688492003609246",
+          "pool_version": 6,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "ea9bbf1c49842a9fb3f9232cac2ab2788dbf3c0415d8441826229f1ff88b6dd1",
+        "event_ts": 130,
+        "op": "PoolUpdate",
+        "proof_sha256": "7a6ef474e2732d5cd5796b3511eacaea882727f00b711e9bed34a6a9c30c590e",
+        "public_c_delta_x": "11011668002852283319086234796073609329387475283824773304409441176650865859952",
+        "public_c_delta_y": "7776209153263766499769818138006299322198301511289357881863561612839666611182",
+        "public_next_state": "21333768805178447645285041735289072404286921178159169836175441351804819631207",
+        "public_sha256": "129268a05959e3cf9a6769f3559ad3f20960ec5c7822796c107b76f4f65f7f24",
+        "receipt": {
+          "event_ts": 130,
+          "new_revision": 3,
+          "pool_cx_after": "5650082747207109380419537545489328350206520441843295839284967694186801830837",
+          "pool_cy_after": "7801592927091555806591255876179431659200918044536765938675494688492003609246",
+          "pool_version": 6,
+          "relation": "rome_pool_tier2_update_unified",
+          "sid": "91343334178205787972253439396779634826",
+          "wal_lock_hold_us": 130.708
+        },
+        "relation": "rome_pool_tier2_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.8945420000000001,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "1c_v1_tier2_cover_delta0"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "3535868323836681940508489981732679762233196080790619752901344086957998780217",
+          "pool_cy": "9660510714134692891860680571787409727116292488255875563909097303546595225887",
+          "pool_version": 7,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "d405cc09ec606e7415dd04b837b7486659349bf9493ff54c45e001bd06c5e285",
+        "event_ts": 140,
+        "op": "PoolUpdate",
+        "proof_sha256": "4ef94febfac095b21d43bad4c9ca2bb6a633f092860ea2eae2fbc372109d0748",
+        "public_c_delta_x": "12681498419313519287386624451690587323511607545169980833353206745170989163510",
+        "public_c_delta_y": "12503974182214149138912032594679537992600530090923997180499307704149861821944",
+        "public_next_state": "184345673913670910759986886571811999065614236019953048221963492363288883409",
+        "public_sha256": "2ff6a3e014d95ee1a15abf77c685b96282d674c7986bfd3fbb6a8183a8e6a516",
+        "receipt": {
+          "event_ts": 140,
+          "new_revision": 4,
+          "pool_cx_after": "3535868323836681940508489981732679762233196080790619752901344086957998780217",
+          "pool_cy_after": "9660510714134692891860680571787409727116292488255875563909097303546595225887",
+          "pool_version": 7,
+          "relation": "rome_pool_tier2_update_unified",
+          "sid": "91343334178205787972253439396779634826",
+          "wal_lock_hold_us": 144.958
+        },
+        "relation": "rome_pool_tier2_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.895833,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "1d_v1_tier2_opened_k6"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "5490796820009773772196911329407625353272248517528572731175148127989238111093",
+          "pool_cy": "7649736580915035572864266165077202497522860630660516269826597196568522948960",
+          "pool_version": 8,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "65c0b5542f8d6ad5af18ff832cdcac3d8ae01360e8382cfe18e167353a9374e4",
+        "event_ts": 150,
+        "op": "PoolUpdate",
+        "proof_sha256": "e84701b5ff64795ee77ab2c22cb0a92c78c4c03e12616653930d80b18bb47a35",
+        "public_c_delta_x": "19991439358182391607375776424214460280758099194398845870337831508881347101165",
+        "public_c_delta_y": "7172318870491168462119602142154243767651919309632671489249341201252458630027",
+        "public_next_state": "15283276751273032601283290101242425888227552078227763300489952404040096221803",
+        "public_sha256": "67231f64fecdf63d6bbe38a246884db87ac639f1903896ec7a69d6e3130f5912",
+        "receipt": {
+          "event_ts": 150,
+          "new_revision": 1,
+          "pool_cx_after": "5490796820009773772196911329407625353272248517528572731175148127989238111093",
+          "pool_cy_after": "7649736580915035572864266165077202497522860630660516269826597196568522948960",
+          "pool_version": 8,
+          "relation": "rome_pool_tier1_update_unified",
+          "sid": "18409693526217017273940033810436611417",
+          "wal_lock_hold_us": 123.292
+        },
+        "relation": "rome_pool_tier1_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.881333,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "2a_v2_tier1_update"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "11226388529311222967312407663647863963674704655243037921190572352730445852774",
+          "pool_cy": "17861479262295618659218429467198104111708880588379487027617015702628887904124",
+          "pool_version": 9,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "00ad90565448b1fbb867b73dca870ea516c81e749e8c6144f698f3eaaacb4bfb",
+        "event_ts": 160,
+        "op": "PoolUpdate",
+        "proof_sha256": "8ccf2af21c397cad90f41badb6d7b81c3133d84da026937b52b6608dc319350c",
+        "public_c_delta_x": "431338809198352347666282573866390332260932054421331865181731207394005841016",
+        "public_c_delta_y": "17864649692149477678583001059254657767423577626624504154493847317078134060106",
+        "public_next_state": "6569827394616383849468703914803698791493988864543585201774756601653207705363",
+        "public_sha256": "4e1eccf196471abb790f9f238888d43b5435b6bc104272f851c38f8808cbbc77",
+        "receipt": {
+          "event_ts": 160,
+          "new_revision": 2,
+          "pool_cx_after": "11226388529311222967312407663647863963674704655243037921190572352730445852774",
+          "pool_cy_after": "17861479262295618659218429467198104111708880588379487027617015702628887904124",
+          "pool_version": 9,
+          "relation": "rome_pool_tier2_update_unified",
+          "sid": "18409693526217017273940033810436611417",
+          "wal_lock_hold_us": 131.875
+        },
+        "relation": "rome_pool_tier2_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.832667,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "2b_v2_tier2_uncorr_outage"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "6181143174507296537897578410950322332296656234190201804181115921285463070228",
+          "pool_cy": "14687388442275202959733550126828900351394959207828292453116857334327876259781",
+          "pool_version": 10,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "2b07738335bd32138f3bf57409e50c8c033d4c6a302b1cc5c805ecd1ab131190",
+        "event_ts": 170,
+        "op": "PoolUpdate",
+        "proof_sha256": "1aa410d8054c5d82b9fb91747d9eade2e5da6891874a321877bda706212e67c5",
+        "public_c_delta_x": "14363146206838781325042616379686937784791936995363061382713133753896577930745",
+        "public_c_delta_y": "11355386130060530371113869428365048191239435021425476721781027840634144994034",
+        "public_next_state": "389962402620892844563641630861913840303818511322971620180431676581674807216",
+        "public_sha256": "8f7b1ef89f7c81b7a977fd5b807843541dfefb21e0621bf924769710f80b9fc6",
+        "receipt": {
+          "event_ts": 170,
+          "new_revision": 3,
+          "pool_cx_after": "6181143174507296537897578410950322332296656234190201804181115921285463070228",
+          "pool_cy_after": "14687388442275202959733550126828900351394959207828292453116857334327876259781",
+          "pool_version": 10,
+          "relation": "rome_pool_tier2_update_unified",
+          "sid": "18409693526217017273940033810436611417",
+          "wal_lock_hold_us": 101.0
+        },
+        "relation": "rome_pool_tier2_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.844583,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "2c_v2_tier2_opened_k6"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "6886364739500839186664625215222663200755138467001179471277000168798134965991",
+          "pool_cy": "12846667048512484490017568609543367223220801208149875098268411608303668411530",
+          "pool_version": 11,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "adb4c92c14d54bf4032a1d091c08675e0ee2ec40dfeaf25b0af6707a9fb2bca9",
+        "event_ts": 180,
+        "op": "PoolUpdate",
+        "proof_sha256": "81a891c0e3bb6d6190494cb3d57e172501de58f0514a43f7981abb74103d1d86",
+        "public_c_delta_x": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+        "public_c_delta_y": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+        "public_next_state": "21624143395139598407643936503917417067281765886797936525150212880904538982209",
+        "public_sha256": "5d8949314e391f3c5e61e412f27751c0f4dd56185d478a6814c9156e069df462",
+        "receipt": {
+          "event_ts": 180,
+          "new_revision": 1,
+          "pool_cx_after": "6886364739500839186664625215222663200755138467001179471277000168798134965991",
+          "pool_cy_after": "12846667048512484490017568609543367223220801208149875098268411608303668411530",
+          "pool_version": 11,
+          "relation": "rome_pool_tier1_update_unified",
+          "sid": "27143244230929157320260759700952276599",
+          "wal_lock_hold_us": 152.25
+        },
+        "relation": "rome_pool_tier1_update_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.852333,
+        "sid": "27143244230929157320260759700952276599",
+        "status": "ADMITTED",
+        "step_id": "3a_v3_tier1_update"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": 2097,
+          "closed_count": 0,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "6886364739500839186664625215222663200755138467001179471277000168798134965991",
+          "pool_cy": "12846667048512484490017568609543367223220801208149875098268411608303668411530",
+          "pool_version": 11,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_byte_identical_before_after": true,
+        "db_canonical_sha256": "adb4c92c14d54bf4032a1d091c08675e0ee2ec40dfeaf25b0af6707a9fb2bca9",
+        "error": "residual_leak_rejected: Provisional Dispute Close forbids non-zero refund_wire (got 12345)",
+        "op": "ProvisionalDisputeClose",
+        "proof_sha256": "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+        "public_sha256": "548d09f8e61a1ed5304239bd17900c8717f0a6078d2400f9f74f9d7c4dfa6a5a",
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.7995,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "REJECTED_ATOMIC",
+        "step_id": "4a_neg_v2_leaking_refund_wire_rejected",
+        "submitted_dispute_gap": 17600,
+        "submitted_lower_bound": 1700,
+        "submitted_refund_wire": 12345,
+        "t_cash": 299
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 129997,
+          "closed_count": 0,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+          "pool_cy": "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+          "pool_version": 12,
+          "s_spent": 0,
+          "spend_seq": 0
+        },
+        "db_canonical_sha256": "6a456c702d928d4aeb1bb1c83d03032b5747bb31c397d2f3324c5bcc7ddee8ff",
+        "emitted_public_tuple": [
+          "18409693526217017273940033810436611417",
+          1700,
+          17600,
+          "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+          12
+        ],
+        "grace_deadline_ts": 1000,
+        "op": "ProvisionalDisputeClose",
+        "proof_sha256": "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+        "public_dispute_gap": 17600,
+        "public_lower_bound": 1700,
+        "public_refund_wire": 0,
+        "public_sha256": "548d09f8e61a1ed5304239bd17900c8717f0a6078d2400f9f74f9d7c4dfa6a5a",
+        "public_upper_bound": 19300,
+        "receipt": {
+          "b_base_after": 129997,
+          "dispute_gap": 17600,
+          "dispute_locked_after": 17600,
+          "dispute_locked_total_after": 17600,
+          "grace_deadline_ts": 1000,
+          "immediate_credit": 127900,
+          "lower_bound": 1700,
+          "pool_cx_after": "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+          "pool_cy_after": "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+          "pool_version": 12,
+          "s_spent_after": 0,
+          "sid": "18409693526217017273940033810436611417",
+          "t_cash": 300,
+          "tx_hash": "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+          "upper_bound": 19300,
+          "wal_lock_hold_us": 140.542
+        },
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.8227920000000001,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "4b_v2_provisional_dispute_close",
+        "t_cash": 300,
+        "zero_residual_leak_enforced": true
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": -17203,
+          "closed_count": 0,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+          "pool_cy": "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+          "pool_version": 13,
+          "s_spent": 17203,
+          "spend_seq": 1
+        },
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "event_ts": 305,
+        "expected_pool_version": 12,
+        "expected_spend_seq": 0,
+        "op": "ShortfallArrival",
+        "proof_sha256": "1317c4abab9a060c0d8f4e3a257242176adaf821aaa1af4bfbcba55bc93a4781",
+        "proven_sigma": 17203,
+        "public_sha256": "48bf31dd34d9e744817cc9e26551c6a714f52c1c95297da1497eea56e9986cab",
+        "receipt": {
+          "b_base_after": -17203,
+          "deposit": 147200,
+          "event_ts": 305,
+          "pool_version": 13,
+          "s_spent_after": 17203,
+          "sid": "603686701041199522573492955426988360001",
+          "sigma_proven": 17203,
+          "spend_seq": 1,
+          "wal_lock_hold_us": 109.5
+        },
+        "relation": "pool_shortfall_range_b6",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.8102079999999999,
+        "sid": "603686701041199522573492955426988360001",
+        "status": "ADMITTED",
+        "step_id": "5a_arrival_a_immediate_spend_at_tcash"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": -17203,
+          "closed_count": 0,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+          "pool_cy": "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+          "pool_version": 13,
+          "s_spent": 17203,
+          "spend_seq": 1
+        },
+        "db_byte_identical_before_after": true,
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "error": "stale_pool_version: expected (ver=12, spend_seq=0), live (ver=13, spend_seq=1)",
+        "event_ts": 306,
+        "expected_pool_version": 12,
+        "expected_spend_seq": 0,
+        "op": "ShortfallArrival",
+        "proof_sha256": "62eef78d973af3aacb82411c080427befc474cdef6dd21c3edf69948b347e7fb",
+        "proven_sigma": 17203,
+        "public_sha256": "48bf31dd34d9e744817cc9e26551c6a714f52c1c95297da1497eea56e9986cab",
+        "relation": "pool_shortfall_range_b6",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.852709,
+        "sid": "603686701041199522573492955426988360002",
+        "status": "REJECTED_ATOMIC",
+        "step_id": "5b_neg_arrival_b_stale_rejected"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": -17203,
+          "closed_count": 0,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+          "pool_cy": "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+          "pool_version": 13,
+          "s_spent": 17203,
+          "spend_seq": 1
+        },
+        "db_byte_identical_before_after": true,
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "error": "residual_leak_rejected: Zero-Residual-Leak Fast-Close forbids non-zero refund_wire (got 7777)",
+        "op": "ZeroResidualFastClose",
+        "proof_sha256": "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+        "public_q_charge": 1660,
+        "public_sha256": "7e1e406f9fa9aa32b61d5c9edf116533659f4d749c9b4aaf0ce15ff435790aa4",
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.843125,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "REJECTED_ATOMIC",
+        "step_id": "6a_neg_v1_leaking_refund_wire_rejected",
+        "submitted_dispute_gap": 0,
+        "submitted_refund_wire": 7777,
+        "t_cash": 349
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 128337,
+          "closed_count": 1,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+          "pool_cy": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+          "pool_version": 14,
+          "s_spent": 0,
+          "spend_seq": 1
+        },
+        "db_canonical_sha256": "c0d8e2dfb1dc4b3ad9728c9309a51a88d931aec196dffb5e6e8df637379e63a0",
+        "emitted_public_tuple": [
+          "91343334178205787972253439396779634826",
+          1660,
+          0,
+          "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+          14
+        ],
+        "op": "ZeroResidualFastClose",
+        "proof_sha256": "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+        "public_dispute_gap": 0,
+        "public_q_charge": 1660,
+        "public_refund_wire": 0,
+        "public_sha256": "7e1e406f9fa9aa32b61d5c9edf116533659f4d749c9b4aaf0ce15ff435790aa4",
+        "receipt": {
+          "b_base_after": 128337,
+          "dispute_gap": 0,
+          "dispute_locked_total_after": 17600,
+          "immediate_credit": 145540,
+          "pool_cx_after": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+          "pool_cy_after": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+          "pool_version": 14,
+          "q_charge": 1660,
+          "s_spent_after": 0,
+          "sid": "91343334178205787972253439396779634826",
+          "t_cash": 350,
+          "tx_hash": "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+          "wal_lock_hold_us": 154.041
+        },
+        "relation": "rome_pool_dispute_close_lu_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.81725,
+        "sid": "91343334178205787972253439396779634826",
+        "status": "ADMITTED",
+        "step_id": "6b_v1_exact_immediate_close",
+        "t_cash": 350,
+        "zero_residual_leak_enforced": true
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 128337,
+          "closed_count": 1,
+          "dispute_escrow_count": 1,
+          "dispute_locked_total": 17600,
+          "funded": 443697,
+          "pool_cx": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+          "pool_cy": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+          "pool_version": 14,
+          "s_spent": 0,
+          "spend_seq": 1
+        },
+        "db_byte_identical_before_after": true,
+        "db_canonical_sha256": "c0d8e2dfb1dc4b3ad9728c9309a51a88d931aec196dffb5e6e8df637379e63a0",
+        "error": "out_of_range_resolution: q_true 1699 not in [L*=1700, U*=19300]",
+        "now_ts": 399,
+        "op": "ResolveDisputeEscrow",
+        "q_true": 1699,
+        "sid": "18409693526217017273940033810436611417",
+        "status": "REJECTED_ATOMIC",
+        "step_id": "7a_neg_v2_out_of_range_resolution_rejected"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 145101,
+          "closed_count": 2,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+          "pool_cy": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+          "pool_version": 15,
+          "s_spent": 0,
+          "spend_seq": 1
+        },
+        "db_canonical_sha256": "fedd0636dc5cb683428e54777c707515fdc6a84ef424e1def5a7b53a145e520f",
+        "op": "ResolveDisputeEscrow",
+        "opening_hash": "091f6b80b407a616dacbdcb781aae496a381d85be80ef216c1ccb2cef4b4e15e",
+        "q_true": 2536,
+        "receipt": {
+          "b_base_after": 145101,
+          "dispute_locked_total_after": 0,
+          "lower_bound": 1700,
+          "mode": "RESOLVED",
+          "pool_version": 15,
+          "q_final": 2536,
+          "s_spent_after": 0,
+          "sid": "18409693526217017273940033810436611417",
+          "t_resolve": 400,
+          "unlocked_credit": 16764,
+          "upper_bound": 19300,
+          "wal_lock_hold_us": 182.042
+        },
+        "sid": "18409693526217017273940033810436611417",
+        "status": "ADMITTED",
+        "step_id": "7b_v2_resolve_dispute_escrow",
+        "t_resolve": 400
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 3,
+          "b_base": -2099,
+          "closed_count": 2,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+          "pool_cy": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+          "pool_version": 16,
+          "s_spent": 2099,
+          "spend_seq": 2
+        },
+        "db_canonical_sha256": "a2d649d544f0f1c99da3b0a423557dd004806ad96a3af50a3bfa7b7aaf6e22df",
+        "event_ts": 405,
+        "expected_pool_version": 15,
+        "expected_spend_seq": 1,
+        "op": "ShortfallArrival",
+        "proof_sha256": "11fc00a0c38bb2c36780e3a9891e3068938dde4a8a7c781a7fd628764c122003",
+        "proven_sigma": 2099,
+        "public_sha256": "257b77ef8a0440db0627dde5052c9851276de244ba8d0a332b9dd11a9cc9733a",
+        "receipt": {
+          "b_base_after": -2099,
+          "deposit": 147200,
+          "event_ts": 405,
+          "pool_version": 16,
+          "s_spent_after": 2099,
+          "sid": "603686701041199522573492955426988360002",
+          "sigma_proven": 2099,
+          "spend_seq": 2,
+          "wal_lock_hold_us": 122.667
+        },
+        "relation": "pool_shortfall_range_b6",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.802208,
+        "sid": "603686701041199522573492955426988360002",
+        "status": "ADMITTED",
+        "step_id": "8_arrival_b_post_resolve_commit"
+      },
+      {
+        "account_after": {
+          "account": "rome_fleet_unified",
+          "active_count": 2,
+          "b_base": 141281,
+          "closed_count": 3,
+          "dispute_escrow_count": 0,
+          "dispute_locked_total": 0,
+          "funded": 443697,
+          "pool_cx": "0",
+          "pool_cy": "1",
+          "pool_version": 17,
+          "s_spent": 0,
+          "spend_seq": 2
+        },
+        "db_canonical_sha256": "2add7f5d7ebe6e3d8ba0ba032167aeaaf51f4a3c1e3801b217431ab1fe615689",
+        "emitted_public_tuple": [
+          "27143244230929157320260759700952276599",
+          3820,
+          0,
+          "d445c424a35f3ee2b26a9a62e5acdf93e4f33a4e65a7645d8bc7305e82acd91f",
+          17
+        ],
+        "op": "ZeroResidualFastClose",
+        "proof_sha256": "d445c424a35f3ee2b26a9a62e5acdf93e4f33a4e65a7645d8bc7305e82acd91f",
+        "public_dispute_gap": 0,
+        "public_q_charge": 3820,
+        "public_refund_wire": 0,
+        "public_sha256": "62a13c1ff68c12d4e77f8f664ace25e7762562566aee3ccaacb8b13127210261",
+        "receipt": {
+          "b_base_after": 141281,
+          "dispute_gap": 0,
+          "dispute_locked_total_after": 0,
+          "immediate_credit": 143380,
+          "pool_cx_after": "0",
+          "pool_cy_after": "1",
+          "pool_version": 17,
+          "q_charge": 3820,
+          "s_spent_after": 0,
+          "sid": "27143244230929157320260759700952276599",
+          "t_cash": 450,
+          "tx_hash": "d445c424a35f3ee2b26a9a62e5acdf93e4f33a4e65a7645d8bc7305e82acd91f",
+          "wal_lock_hold_us": 120.084
+        },
+        "relation": "rome_pool_fast_close_unified",
+        "rust_ark_bn254_verified": true,
+        "rust_verify_ms": 0.811708,
+        "sid": "27143244230929157320260759700952276599",
+        "status": "ADMITTED",
+        "step_id": "9_v3_clean_fast_close",
+        "t_cash": 450,
+        "zero_residual_leak_enforced": true
+      }
+    ]
+  },
+  "same_vehicle_fault_to_clearing_summary": {
+    "B_0": 443697,
+    "account": "rome_fleet_unified",
+    "deposit_D": 147200,
+    "operator_uncovered_risk": 0,
+    "overdraft_events": 0,
+    "session_V1_fault_to_exact_immediate_clearing": {
+      "Q_1_public": 1660,
+      "R_1_hidden": 20000,
+      "closed_while_s_spent_gt_0": true,
+      "hidden_residual_D_minus_Q1_minus_R1": 125540,
+      "immediate_credit_at_t_cash": 145540,
+      "path": "Enroll(Poseidon11) -> rome_pool_tier1_update_unified(M_infra=0) -> rome_pool_tier2_update_unified(waived outage M_infra=16 + deltaR=0 cover + opened) -> single-proof rome_pool_dispute_close_lu_unified(L_*=U^*=Q_1, gap=0, refund=0)",
+      "sid": "91343334178205787972253439396779634826",
+      "t_cash": 350
+    },
+    "session_V2_fault_to_provisional_dispute_escrow_and_resolution": {
+      "L_star_public": 1700,
+      "Q_2_resolved": 2536,
+      "R_2_hidden": 20000,
+      "U_star_public": 19300,
+      "arrival_A_admitted_immediately_at_t_cash": {
+        "blocked_before_t_cash": true,
+        "sigma": 17203,
+        "t": 305
+      },
+      "arrival_B_admitted_at_t_resolve": {
+        "blocked_before_t_resolve": true,
+        "sigma": 2099,
+        "t": 405
+      },
+      "dispute_gap_locked": 17600,
+      "immediate_spendable_credit_at_t_cash_D_minus_Ustar": 127900,
+      "opening_hash_sha256": "091f6b80b407a616dacbdcb781aae496a381d85be80ef216c1ccb2cef4b4e15e",
+      "path": "Enroll(Poseidon11) -> rome_pool_tier1_update_unified(M_infra=0) -> rome_pool_tier2_update_unified(uncorroborated outage k=5) -> single-proof rome_pool_dispute_close_lu_unified(L_*<U^*, gap>0, refund=0) -> Ed25519 ResolveDisputeEscrow(Q_2 in [L_*, U^*])",
+      "resolution_unlock_at_t_resolve_Ustar_minus_Q2": 16764,
+      "sid": "18409693526217017273940033810436611417",
+      "t_cash": 300,
+      "t_resolve": 400
+    },
+    "session_V3_clean_anchor_and_fast_close": {
+      "Q_3_public": 3820,
+      "R_3_hidden": 11578,
+      "closed_while_s_spent_gt_0": true,
+      "final_C_pool_identity": [
+        "0",
+        "1"
+      ],
+      "sid": "27143244230929157320260759700952276599",
+      "t_cash": 450
+    }
+  },
+  "schema": "perc.unified.witness_custody_and_lifecycle_trace.v1",
+  "snarkjs_verified_proofs": {
+    "1a_v1_tier1_update": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "207449722cc01dd58d14d018abe8a46121f06e8ae1826ca6eb21061766bb5c93",
+      "prove_ms": 308.02,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "d23772ff43560793920751f56fcbcb31c655d1e1325bc9df9936c3e4ddbfbe48",
+      "public_signals": [
+        "1",
+        "91343334178205787972253439396779634826",
+        "0",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "2489301555588509850934444813048819477347592580758934204901481761518769193676",
+        "147200",
+        "0",
+        "21624157105093403219531197025026592357532381522159887580849648715068753675627",
+        "18092641634652876916806524617564465453959652813606301350995670395485589865585",
+        "15035701059016620564869807751073538478786734294123869381077380688439060017628",
+        "9555579665519967530724909711422161894036957922931998118536783993328353770631",
+        "0"
+      ],
+      "relation": "rome_pool_tier1_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 216.89,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "e1213ababa3b76f27e894bab7c4b9666c44f5bb59176fe10b92eb5194dad15d1",
+      "witness_ms": 376.82
+    },
+    "1b_v1_tier2_waived_outage": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "37fd1771b316369f4a4b18fbc82999305dbec2f5f41c5345b4688ae4c1521f8b",
+      "prove_ms": 592.73,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "50a246c8dc153b6b009b40d65254409c2f4f95fec58b0f68e523463a2e7aa6aa",
+      "public_signals": [
+        "1",
+        "91343334178205787972253439396779634826",
+        "1",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "2489301555588509850934444813048819477347592580758934204901481761518769193676",
+        "147200",
+        "16",
+        "18092641634652876916806524617564465453959652813606301350995670395485589865585",
+        "2363957999068640385455650463985179966453515204935364368129574712139313108016",
+        "100674370897704378257668575380726078866901420203655744293183006307843471618",
+        "13748382751345265228298715183032451406454513853464769802666653383695838627445",
+        "0"
+      ],
+      "relation": "rome_pool_tier2_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 229.72,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3",
+      "witness_ms": 606.72
+    },
+    "1c_v1_tier2_cover_delta0": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "7a6ef474e2732d5cd5796b3511eacaea882727f00b711e9bed34a6a9c30c590e",
+      "prove_ms": 182.02,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "129268a05959e3cf9a6769f3559ad3f20960ec5c7822796c107b76f4f65f7f24",
+      "public_signals": [
+        "1",
+        "91343334178205787972253439396779634826",
+        "2",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "2489301555588509850934444813048819477347592580758934204901481761518769193676",
+        "147200",
+        "16",
+        "2363957999068640385455650463985179966453515204935364368129574712139313108016",
+        "21333768805178447645285041735289072404286921178159169836175441351804819631207",
+        "11011668002852283319086234796073609329387475283824773304409441176650865859952",
+        "7776209153263766499769818138006299322198301511289357881863561612839666611182",
+        "0"
+      ],
+      "relation": "rome_pool_tier2_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 221.03,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3",
+      "witness_ms": 592.44
+    },
+    "1d_v1_tier2_opened_k6": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "4ef94febfac095b21d43bad4c9ca2bb6a633f092860ea2eae2fbc372109d0748",
+      "prove_ms": 182.46,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "2ff6a3e014d95ee1a15abf77c685b96282d674c7986bfd3fbb6a8183a8e6a516",
+      "public_signals": [
+        "1",
+        "91343334178205787972253439396779634826",
+        "3",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "2489301555588509850934444813048819477347592580758934204901481761518769193676",
+        "147200",
+        "16",
+        "21333768805178447645285041735289072404286921178159169836175441351804819631207",
+        "184345673913670910759986886571811999065614236019953048221963492363288883409",
+        "12681498419313519287386624451690587323511607545169980833353206745170989163510",
+        "12503974182214149138912032594679537992600530090923997180499307704149861821944",
+        "0"
+      ],
+      "relation": "rome_pool_tier2_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 217.83,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3",
+      "witness_ms": 587.31
+    },
+    "1e_v1_exact_close_gap0": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+      "prove_ms": 470.22,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "7e1e406f9fa9aa32b61d5c9edf116533659f4d749c9b4aaf0ce15ff435790aa4",
+      "public_signals": [
+        "2",
+        "91343334178205787972253439396779634826",
+        "4",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "2489301555588509850934444813048819477347592580758934204901481761518769193676",
+        "147200",
+        "16",
+        "184345673913670910759986886571811999065614236019953048221963492363288883409",
+        "12634274762868009479850023999744463579334177629694644633425801959267712855681",
+        "0",
+        "1660",
+        "0"
+      ],
+      "relation": "rome_pool_dispute_close_lu_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 221.48,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "5c747b15cc65bfcb0903c1f965ada7f23c1d75b5fb1a4372fdf1beaeed7ec9be",
+      "witness_ms": 519.54
+    },
+    "2a_v2_tier1_update": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "e84701b5ff64795ee77ab2c22cb0a92c78c4c03e12616653930d80b18bb47a35",
+      "prove_ms": 112.89,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "67231f64fecdf63d6bbe38a246884db87ac639f1903896ec7a69d6e3130f5912",
+      "public_signals": [
+        "1",
+        "18409693526217017273940033810436611417",
+        "0",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "186",
+        "19980454409668648761976835992569669456030169875744576433524302125009735096212",
+        "147200",
+        "0",
+        "7145306200756481092352314481984651689376739983142970502987361008946684940492",
+        "15283276751273032601283290101242425888227552078227763300489952404040096221803",
+        "19991439358182391607375776424214460280758099194398845870337831508881347101165",
+        "7172318870491168462119602142154243767651919309632671489249341201252458630027",
+        "0"
+      ],
+      "relation": "rome_pool_tier1_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 212.54,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "e1213ababa3b76f27e894bab7c4b9666c44f5bb59176fe10b92eb5194dad15d1",
+      "witness_ms": 347.0
+    },
+    "2b_v2_tier2_uncorr_outage": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "8ccf2af21c397cad90f41badb6d7b81c3133d84da026937b52b6608dc319350c",
+      "prove_ms": 186.47,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "4e1eccf196471abb790f9f238888d43b5435b6bc104272f851c38f8808cbbc77",
+      "public_signals": [
+        "1",
+        "18409693526217017273940033810436611417",
+        "1",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "186",
+        "19980454409668648761976835992569669456030169875744576433524302125009735096212",
+        "147200",
+        "0",
+        "15283276751273032601283290101242425888227552078227763300489952404040096221803",
+        "6569827394616383849468703914803698791493988864543585201774756601653207705363",
+        "431338809198352347666282573866390332260932054421331865181731207394005841016",
+        "17864649692149477678583001059254657767423577626624504154493847317078134060106",
+        "0"
+      ],
+      "relation": "rome_pool_tier2_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 221.69,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3",
+      "witness_ms": 593.74
+    },
+    "2c_v2_tier2_opened_k6": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "1aa410d8054c5d82b9fb91747d9eade2e5da6891874a321877bda706212e67c5",
+      "prove_ms": 181.12,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "8f7b1ef89f7c81b7a977fd5b807843541dfefb21e0621bf924769710f80b9fc6",
+      "public_signals": [
+        "1",
+        "18409693526217017273940033810436611417",
+        "2",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "186",
+        "19980454409668648761976835992569669456030169875744576433524302125009735096212",
+        "147200",
+        "0",
+        "6569827394616383849468703914803698791493988864543585201774756601653207705363",
+        "389962402620892844563641630861913840303818511322971620180431676581674807216",
+        "14363146206838781325042616379686937784791936995363061382713133753896577930745",
+        "11355386130060530371113869428365048191239435021425476721781027840634144994034",
+        "0"
+      ],
+      "relation": "rome_pool_tier2_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 227.9,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6aa616f7520e023d256a76492524161b8c599e111a30336ee8e8e25523ed9bf3",
+      "witness_ms": 588.15
+    },
+    "2d_v2_provisional_dispute_close": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+      "prove_ms": 176.0,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "548d09f8e61a1ed5304239bd17900c8717f0a6078d2400f9f74f9d7c4dfa6a5a",
+      "public_signals": [
+        "2",
+        "18409693526217017273940033810436611417",
+        "3",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "186",
+        "19980454409668648761976835992569669456030169875744576433524302125009735096212",
+        "147200",
+        "0",
+        "389962402620892844563641630861913840303818511322971620180431676581674807216",
+        "9907368957878456925700212563132885507217937796192927595228654577279443575348",
+        "0",
+        "1700",
+        "17600"
+      ],
+      "relation": "rome_pool_dispute_close_lu_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 214.94,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "5c747b15cc65bfcb0903c1f965ada7f23c1d75b5fb1a4372fdf1beaeed7ec9be",
+      "witness_ms": 501.86
+    },
+    "3a_v3_tier1_update": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "81a891c0e3bb6d6190494cb3d57e172501de58f0514a43f7981abb74103d1d86",
+      "prove_ms": 107.37,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "5d8949314e391f3c5e61e412f27751c0f4dd56185d478a6814c9156e069df462",
+      "public_signals": [
+        "1",
+        "27143244230929157320260759700952276599",
+        "0",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "14693914989042184521953696001384445772044056936742584302941814660967130013021",
+        "147200",
+        "0",
+        "12820176974962703127998397037654519125484405561839701371235998010336536306794",
+        "21624143395139598407643936503917417067281765886797936525150212880904538982209",
+        "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+        "610626158952693216771843306378990381580183678899183820826271753408660652453",
+        "0"
+      ],
+      "relation": "rome_pool_tier1_update_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 214.93,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "e1213ababa3b76f27e894bab7c4b9666c44f5bb59176fe10b92eb5194dad15d1",
+      "witness_ms": 349.29
+    },
+    "3b_v3_clean_fast_close": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "d445c424a35f3ee2b26a9a62e5acdf93e4f33a4e65a7645d8bc7305e82acd91f",
+      "prove_ms": 251.51,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "62a13c1ff68c12d4e77f8f664ace25e7762562566aee3ccaacb8b13127210261",
+      "public_signals": [
+        "2",
+        "27143244230929157320260759700952276599",
+        "1",
+        "9805325067779245443095066234754208243999672700079385402385361003127236372706",
+        "187",
+        "14693914989042184521953696001384445772044056936742584302941814660967130013021",
+        "147200",
+        "0",
+        "21624143395139598407643936503917417067281765886797936525150212880904538982209",
+        "18758783371929032506882732478998977538767055588631634060723540034988845719831",
+        "0",
+        "3820",
+        "0"
+      ],
+      "relation": "rome_pool_fast_close_unified",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 219.3,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "79b0310be2ad00046c2c9d5860482ad2ba081bd62bccf3d40d32248a8d038b9f",
+      "witness_ms": 345.97
+    },
+    "5a_arrival_a_shortfall": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "1317c4abab9a060c0d8f4e3a257242176adaf821aaa1af4bfbcba55bc93a4781",
+      "prove_ms": 28.95,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "48bf31dd34d9e744817cc9e26551c6a714f52c1c95297da1497eea56e9986cab",
+      "public_signals": [
+        "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+        "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+        "17203"
+      ],
+      "relation": "pool_shortfall_range_b6",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 215.75,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6332063c9ab6803a6de4109df93513f4ff4d70fb9d36f708c5a1489ab585b043",
+      "witness_ms": 114.07
+    },
+    "5b_arrival_b_stale_shortfall": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "62eef78d973af3aacb82411c080427befc474cdef6dd21c3edf69948b347e7fb",
+      "prove_ms": 17.77,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "48bf31dd34d9e744817cc9e26551c6a714f52c1c95297da1497eea56e9986cab",
+      "public_signals": [
+        "16123865552066522071719263122125343991023587333321689146000936681068075691130",
+        "11077250516171452455542418512376611005852261104746392247486950418090123780700",
+        "17203"
+      ],
+      "relation": "pool_shortfall_range_b6",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 221.68,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6332063c9ab6803a6de4109df93513f4ff4d70fb9d36f708c5a1489ab585b043",
+      "witness_ms": 62.25
+    },
+    "8_arrival_b_post_resolve_shortfall": {
+      "proof_path": "<redacted-path>",
+      "proof_sha256": "11fc00a0c38bb2c36780e3a9891e3068938dde4a8a7c781a7fd628764c122003",
+      "prove_ms": 17.86,
+      "prover": "rapidsnark",
+      "public_path": "<redacted-path>",
+      "public_sha256": "257b77ef8a0440db0627dde5052c9851276de244ba8d0a332b9dd11a9cc9733a",
+      "public_signals": [
+        "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+        "610626158952693216771843306378990381580183678899183820826271753408660652453",
+        "2099"
+      ],
+      "relation": "pool_shortfall_range_b6",
+      "snarkjs_verified": true,
+      "snarkjs_verify_ms": 211.6,
+      "vkey_path": "<redacted-path>",
+      "vkey_sha256": "6332063c9ab6803a6de4109df93513f4ff4d70fb9d36f708c5a1489ab585b043",
+      "witness_ms": 62.74
+    }
+  },
+  "step_by_step_lifecycle_trace": [
+    {
+      "hidden_quantities": {
+        "R_pool_private": 0,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 296497,
+        "active_count": 1,
+        "b_base": 296497,
+        "closed_count": 0,
+        "db_canonical_sha256": "98262051e85bf15b86e676aa575a5cdc301672254452bbf780b96218cbef4138",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 1,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "EnrollBase",
+      "public_wires_summary": {},
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "0a_enroll_veh1",
+      "timestamps": {
+        "event_ts": 100
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 0,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 149297,
+        "active_count": 2,
+        "b_base": 149297,
+        "closed_count": 0,
+        "db_canonical_sha256": "9383c885ddc6d803817ec0e38d4bd57a63f9d31b6efd21f8e468ba28318877aa",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 2,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "EnrollBase",
+      "public_wires_summary": {},
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "0b_enroll_veh2",
+      "timestamps": {
+        "event_ts": 101
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 0,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 2097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "858def6d0280c1796536da3bc1b5f482579eab58e9fe8182a1ada3ca72cd1f5e",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 3,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "EnrollBase",
+      "public_wires_summary": {},
+      "sid": "27143244230929157320260759700952276599",
+      "status": "ADMITTED",
+      "step_id": "0c_enroll_veh3",
+      "timestamps": {
+        "event_ts": 102
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 10000,
+        "note": "hidden deltaR=10000 (R_active[91343334178205787972253439396779634826]=10000)",
+        "per_session_R_private": {
+          "Veh1": 10000,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 12097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "24ae76ff3806614251ffa62fad214cd846018b6c9afff07566269b5f21923424",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 4,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "15035701059016620564869807751073538478786734294123869381077380688439060017628",
+        "public_c_delta_y": "9555579665519967530724909711422161894036957922931998118536783993328353770631",
+        "public_next_state": "18092641634652876916806524617564465453959652813606301350995670395485589865585",
+        "relation": "rome_pool_tier1_update_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "1a_v1_tier1_update",
+      "timestamps": {
+        "event_ts": 110
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 20000,
+        "note": "hidden deltaR=10000 (R_active[91343334178205787972253439396779634826]=20000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 22097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "df7c9440116a2c78aae163fc40f34aa759235a84daf913114a206e486188ee26",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 5,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "100674370897704378257668575380726078866901420203655744293183006307843471618",
+        "public_c_delta_y": "13748382751345265228298715183032451406454513853464769802666653383695838627445",
+        "public_next_state": "2363957999068640385455650463985179966453515204935364368129574712139313108016",
+        "relation": "rome_pool_tier2_update_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "1b_v1_tier2_waived_outage",
+      "timestamps": {
+        "event_ts": 120
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 20000,
+        "note": "hidden deltaR=0 (R_active[91343334178205787972253439396779634826]=20000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 22097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "ea9bbf1c49842a9fb3f9232cac2ab2788dbf3c0415d8441826229f1ff88b6dd1",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 6,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "11011668002852283319086234796073609329387475283824773304409441176650865859952",
+        "public_c_delta_y": "7776209153263766499769818138006299322198301511289357881863561612839666611182",
+        "public_next_state": "21333768805178447645285041735289072404286921178159169836175441351804819631207",
+        "relation": "rome_pool_tier2_update_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "1c_v1_tier2_cover_delta0",
+      "timestamps": {
+        "event_ts": 130
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 20000,
+        "note": "hidden deltaR=0 (R_active[91343334178205787972253439396779634826]=20000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 22097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "d405cc09ec606e7415dd04b837b7486659349bf9493ff54c45e001bd06c5e285",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 7,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "12681498419313519287386624451690587323511607545169980833353206745170989163510",
+        "public_c_delta_y": "12503974182214149138912032594679537992600530090923997180499307704149861821944",
+        "public_next_state": "184345673913670910759986886571811999065614236019953048221963492363288883409",
+        "relation": "rome_pool_tier2_update_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "1d_v1_tier2_opened_k6",
+      "timestamps": {
+        "event_ts": 140
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 30000,
+        "note": "hidden deltaR=10000 (R_active[18409693526217017273940033810436611417]=10000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 10000,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 32097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "65c0b5542f8d6ad5af18ff832cdcac3d8ae01360e8382cfe18e167353a9374e4",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 8,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "19991439358182391607375776424214460280758099194398845870337831508881347101165",
+        "public_c_delta_y": "7172318870491168462119602142154243767651919309632671489249341201252458630027",
+        "public_next_state": "15283276751273032601283290101242425888227552078227763300489952404040096221803",
+        "relation": "rome_pool_tier1_update_unified"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "2a_v2_tier1_update",
+      "timestamps": {
+        "event_ts": 150
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 35000,
+        "note": "hidden deltaR=5000 (R_active[18409693526217017273940033810436611417]=15000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 15000,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 37097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "00ad90565448b1fbb867b73dca870ea516c81e749e8c6144f698f3eaaacb4bfb",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 9,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "431338809198352347666282573866390332260932054421331865181731207394005841016",
+        "public_c_delta_y": "17864649692149477678583001059254657767423577626624504154493847317078134060106",
+        "public_next_state": "6569827394616383849468703914803698791493988864543585201774756601653207705363",
+        "relation": "rome_pool_tier2_update_unified"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "2b_v2_tier2_uncorr_outage",
+      "timestamps": {
+        "event_ts": 160
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 40000,
+        "note": "hidden deltaR=5000 (R_active[18409693526217017273940033810436611417]=20000)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 20000,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 42097,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "2b07738335bd32138f3bf57409e50c8c033d4c6a302b1cc5c805ecd1ab131190",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 10,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "14363146206838781325042616379686937784791936995363061382713133753896577930745",
+        "public_c_delta_y": "11355386130060530371113869428365048191239435021425476721781027840634144994034",
+        "public_next_state": "389962402620892844563641630861913840303818511322971620180431676581674807216",
+        "relation": "rome_pool_tier2_update_unified"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "2c_v2_tier2_opened_k6",
+      "timestamps": {
+        "event_ts": 170
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 51578,
+        "note": "hidden deltaR=11578 (R_active[27143244230929157320260759700952276599]=11578)",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 20000,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 53675,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "adb4c92c14d54bf4032a1d091c08675e0ee2ec40dfeaf25b0af6707a9fb2bca9",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 11,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "PoolUpdate",
+      "public_wires_summary": {
+        "public_c_delta_x": "7512747798067582674422211726135776743925882800056663410729719715893236208509",
+        "public_c_delta_y": "610626158952693216771843306378990381580183678899183820826271753408660652453",
+        "public_next_state": "21624143395139598407643936503917417067281765886797936525150212880904538982209",
+        "relation": "rome_pool_tier1_update_unified"
+      },
+      "sid": "27143244230929157320260759700952276599",
+      "status": "ADMITTED",
+      "step_id": "3a_v3_tier1_update",
+      "timestamps": {
+        "event_ts": 180
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 51578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 20000,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 53675,
+        "active_count": 3,
+        "b_base": 2097,
+        "closed_count": 0,
+        "db_canonical_sha256": "adb4c92c14d54bf4032a1d091c08675e0ee2ec40dfeaf25b0af6707a9fb2bca9",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 11,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "ProvisionalDisputeClose",
+      "public_wires_summary": {
+        "error": "residual_leak_rejected: Provisional Dispute Close forbids non-zero refund_wire (got 12345)",
+        "relation": "rome_pool_dispute_close_lu_unified"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "REJECTED_ATOMIC",
+      "step_id": "4a_neg_v2_leaking_refund_wire_rejected",
+      "timestamps": {
+        "t_cash": 299
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 31578,
+        "note": "retired hidden R=20000 from C_pool",
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 161575,
+        "active_count": 2,
+        "b_base": 129997,
+        "closed_count": 0,
+        "db_canonical_sha256": "6a456c702d928d4aeb1bb1c83d03032b5747bb31c397d2f3324c5bcc7ddee8ff",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 12,
+        "s_spent": 0,
+        "spend_seq": 0
+      },
+      "op": "ProvisionalDisputeClose",
+      "public_wires_summary": {
+        "emitted_public_tuple": [
+          "18409693526217017273940033810436611417",
+          1700,
+          17600,
+          "5331060177764e1d11d9a0334a3d38ed5fe95ce84712b8995889d879ca240f7a",
+          12
+        ],
+        "public_dispute_gap": 17600,
+        "public_lower_bound": 1700,
+        "public_refund_wire": 0,
+        "public_upper_bound": 19300,
+        "relation": "rome_pool_dispute_close_lu_unified"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "4b_v2_provisional_dispute_close",
+      "timestamps": {
+        "t_cash": 300
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 31578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 14375,
+        "active_count": 3,
+        "b_base": -17203,
+        "closed_count": 0,
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 13,
+        "s_spent": 17203,
+        "spend_seq": 1
+      },
+      "op": "ShortfallArrival",
+      "public_wires_summary": {
+        "proven_sigma": 17203,
+        "relation": "pool_shortfall_range_b6"
+      },
+      "sid": "603686701041199522573492955426988360001",
+      "status": "ADMITTED",
+      "step_id": "5a_arrival_a_immediate_spend_at_tcash",
+      "timestamps": {
+        "event_ts": 305
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 31578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 14375,
+        "active_count": 3,
+        "b_base": -17203,
+        "closed_count": 0,
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 13,
+        "s_spent": 17203,
+        "spend_seq": 1
+      },
+      "op": "ShortfallArrival",
+      "public_wires_summary": {
+        "error": "stale_pool_version: expected (ver=12, spend_seq=0), live (ver=13, spend_seq=1)",
+        "proven_sigma": 17203,
+        "relation": "pool_shortfall_range_b6"
+      },
+      "sid": "603686701041199522573492955426988360002",
+      "status": "REJECTED_ATOMIC",
+      "step_id": "5b_neg_arrival_b_stale_rejected",
+      "timestamps": {
+        "event_ts": 306
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 31578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 20000,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 14375,
+        "active_count": 3,
+        "b_base": -17203,
+        "closed_count": 0,
+        "db_canonical_sha256": "e115877702ec1d2bd9d6a35a089397defb06957bfd1f350c3877f5a787708cb7",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 13,
+        "s_spent": 17203,
+        "spend_seq": 1
+      },
+      "op": "ZeroResidualFastClose",
+      "public_wires_summary": {
+        "error": "residual_leak_rejected: Zero-Residual-Leak Fast-Close forbids non-zero refund_wire (got 7777)",
+        "public_q_charge": 1660,
+        "relation": "rome_pool_dispute_close_lu_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "REJECTED_ATOMIC",
+      "step_id": "6a_neg_v1_leaking_refund_wire_rejected",
+      "timestamps": {
+        "t_cash": 349
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 11578,
+        "note": "retired hidden R=20000 from C_pool",
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 139915,
+        "active_count": 2,
+        "b_base": 128337,
+        "closed_count": 1,
+        "db_canonical_sha256": "c0d8e2dfb1dc4b3ad9728c9309a51a88d931aec196dffb5e6e8df637379e63a0",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 14,
+        "s_spent": 0,
+        "spend_seq": 1
+      },
+      "op": "ZeroResidualFastClose",
+      "public_wires_summary": {
+        "emitted_public_tuple": [
+          "91343334178205787972253439396779634826",
+          1660,
+          0,
+          "cb10bd473b2940a23f19ca48acde799a9b2cd1b5b4df990893a66c34eac1a32b",
+          14
+        ],
+        "public_dispute_gap": 0,
+        "public_q_charge": 1660,
+        "public_refund_wire": 0,
+        "relation": "rome_pool_dispute_close_lu_unified"
+      },
+      "sid": "91343334178205787972253439396779634826",
+      "status": "ADMITTED",
+      "step_id": "6b_v1_exact_immediate_close",
+      "timestamps": {
+        "t_cash": 350
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 11578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 139915,
+        "active_count": 2,
+        "b_base": 128337,
+        "closed_count": 1,
+        "db_canonical_sha256": "c0d8e2dfb1dc4b3ad9728c9309a51a88d931aec196dffb5e6e8df637379e63a0",
+        "dispute_escrow_count": 1,
+        "dispute_locked_total": 17600,
+        "pool_version": 14,
+        "s_spent": 0,
+        "spend_seq": 1
+      },
+      "op": "ResolveDisputeEscrow",
+      "public_wires_summary": {
+        "error": "out_of_range_resolution: q_true 1699 not in [L*=1700, U*=19300]"
+      },
+      "sid": "18409693526217017273940033810436611417",
+      "status": "REJECTED_ATOMIC",
+      "step_id": "7a_neg_v2_out_of_range_resolution_rejected",
+      "timestamps": {}
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 11578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 156679,
+        "active_count": 2,
+        "b_base": 145101,
+        "closed_count": 2,
+        "db_canonical_sha256": "fedd0636dc5cb683428e54777c707515fdc6a84ef424e1def5a7b53a145e520f",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 15,
+        "s_spent": 0,
+        "spend_seq": 1
+      },
+      "op": "ResolveDisputeEscrow",
+      "public_wires_summary": {},
+      "sid": "18409693526217017273940033810436611417",
+      "status": "ADMITTED",
+      "step_id": "7b_v2_resolve_dispute_escrow",
+      "timestamps": {
+        "t_resolve": 400
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 11578,
+        "note": null,
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 11578
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 9479,
+        "active_count": 3,
+        "b_base": -2099,
+        "closed_count": 2,
+        "db_canonical_sha256": "a2d649d544f0f1c99da3b0a423557dd004806ad96a3af50a3bfa7b7aaf6e22df",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 16,
+        "s_spent": 2099,
+        "spend_seq": 2
+      },
+      "op": "ShortfallArrival",
+      "public_wires_summary": {
+        "proven_sigma": 2099,
+        "relation": "pool_shortfall_range_b6"
+      },
+      "sid": "603686701041199522573492955426988360002",
+      "status": "ADMITTED",
+      "step_id": "8_arrival_b_post_resolve_commit",
+      "timestamps": {
+        "event_ts": 405
+      }
+    },
+    {
+      "hidden_quantities": {
+        "R_pool_private": 0,
+        "note": "retired hidden R=11578 from C_pool",
+        "per_session_R_private": {
+          "Veh1": 0,
+          "Veh2": 0,
+          "Veh3": 0
+        }
+      },
+      "ledger_state_after": {
+        "B_free_exact": 141281,
+        "active_count": 2,
+        "b_base": 141281,
+        "closed_count": 3,
+        "db_canonical_sha256": "2add7f5d7ebe6e3d8ba0ba032167aeaaf51f4a3c1e3801b217431ab1fe615689",
+        "dispute_escrow_count": 0,
+        "dispute_locked_total": 0,
+        "pool_version": 17,
+        "s_spent": 0,
+        "spend_seq": 2
+      },
+      "op": "ZeroResidualFastClose",
+      "public_wires_summary": {
+        "emitted_public_tuple": [
+          "27143244230929157320260759700952276599",
+          3820,
+          0,
+          "d445c424a35f3ee2b26a9a62e5acdf93e4f33a4e65a7645d8bc7305e82acd91f",
+          17
+        ],
+        "public_dispute_gap": 0,
+        "public_q_charge": 3820,
+        "public_refund_wire": 0,
+        "relation": "rome_pool_fast_close_unified"
+      },
+      "sid": "27143244230929157320260759700952276599",
+      "status": "ADMITTED",
+      "step_id": "9_v3_clean_fast_close",
+      "timestamps": {
+        "t_cash": 450
+      }
+    }
+  ],
+  "witness_custody_matrix": {
+    "Charger_toll_operator_ledger": {
+      "observes_public_only": [
+        "B_0, deposits D_i, B_base(t), S_spent(t), dispute_locked_total(t), pool_version, spend_seq",
+        "BabyJubJub commitments C_delta, C_{R,i}, C_pool, shortfall threshold sigma",
+        "Single-proof Exact Close: ONLY (sid, Q_i, 0, tx_hash, pool_ver') with refund_wire === 0",
+        "Single-proof Provisional Dispute Close: ONLY (sid, L_*, dispute_gap, tx_hash, pool_ver') with refund_wire === 0",
+        "Dispute Resolution: signed missing-slot opening Q_true in [L_*, U^*] (or grace-deadline expiry at U^*)"
+      ]
+    },
+    "OBU_hardware_enclave": {
+      "holds_private": [
+        "Raw GPS path, cell sequence, per-slot distances, EdDSA-Poseidon key sk_OBU, leaf/record/state salts",
+        "Dual frontier (fMin[396], fMax[396], live[396]), cumulative hidden refund R_i, cumulative blinder r_i, per-epoch (deltaR, delta_r)",
+        "Missing-slot signed opening witness for optional post-close DISPUTE_ESCROW resolution"
+      ],
+      "never_leaks_to_charger": [
+        "Raw trajectory / distances, per-epoch deltaR, cumulative R_i, close residual (D_i - U^* - R_i), cover-frame indicator"
+      ]
+    },
+    "Payer_fleet_pool_custodian": {
+      "holds_private": [
+        "Encrypted per-epoch (deltaR_{i,e}, delta_r_{i,e}) from enrolled fleet vehicles",
+        "Active aggregate (R_pool, r_pool) for `pool_shortfall_range_b6` proofs and abnormal active timeout openings"
+      ],
+      "note": "Single-payer fleet model; may be threshold/MPC-distributed if scalar releases must also be hidden from a single Payer."
+    }
+  }
+}

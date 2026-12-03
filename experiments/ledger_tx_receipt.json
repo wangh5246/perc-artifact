@@ -1,0 +1,118 @@
+{
+  "ALL_CHECKS_PASS": true,
+  "artifact_sha256": {
+    "formal/PoolDisputeLifecycle.cfg": "622c6a8aba57d1bb9c1ec274c9e019cc68a372fd5f49487299c61534ab1f4c72",
+    "formal/PoolDisputeLifecycle.tla": "4d494fa619aed5ef01ffc86905640376f36816ab500452f6d1ec45049d9cee5a",
+    "formal/tla_v6_ledger_mapping.json": "61cc3709842e813f972fc4b2d50aa4b9023de71c00d819bbd111969e167e0853",
+    "formal/tlc_v6_safe_output.txt": "94867b686962a8eb2ca9dddd66bf941cf8f7029234bdab228bbf9c74deeda758",
+    "formal/verify_v6_tla_bfs.py": "4f7285e8560f09ce1c94e80f03a0423b0db12b96fd1199661d2c91998dc87e9a",
+    "replay_artifacts/rust_v6_replay_trace.json": "e1b940fbfcff55faea15d07d459c3fdcff57cde47ef2f145f89c2a843a917a18",
+    "replay_artifacts/tx_plan_unified.json": "c10db97c2b4f4add38090f27c14eb0e5be5d9b6600cfca02bd48b0030b667b5f",
+    "run_v6_tx_replay.py": "bcfe4ae23bc64ac87772a3b7b7fdbd539584cc82ed9e5c2981e36b452995e27a",
+    "rust_v6_ledger/Cargo.toml": "417c26ea9aeeef08dd89492cf79801a87d9eb6d5219f6b2903b6f70f315223d1",
+    "rust_v6_ledger/src/babyjub.rs": "0a96e1600714f42063d0b408f2d6fee79b4410f2bcc2f417946414b173c68f33",
+    "rust_v6_ledger/src/groth16.rs": "2f24fdf08dbefbc54fad5398c576b9533049faa2ec597905fe19a225294cce91",
+    "rust_v6_ledger/src/lib.rs": "67eb69ff9501d814e59f13748de574f4aa280c59a17b77e70d809f9d2e637a2c",
+    "rust_v6_ledger/src/main.rs": "794fd7b48293d2031babf56a1e7c32b057edd566dac08a856d35ce96007380d4",
+    "rust_v6_ledger/src/unified_ledger.rs": "b1735721ec37ef3788a20fac0e64bb977341141e5ba61bdd0be6d858e14e1b16",
+    "witness_custody_and_lifecycle_trace.json": "18ca7cb5be4680068aefb9cfadba2cf4c83521de990dc3070b5a022945808446"
+  },
+  "deliverable_1_rust_v6_ledger": {
+    "binary_path": "<redacted-path>",
+    "crate_path": "<redacted-path>",
+    "rust_unit_tests_passed": [
+      "unified_ledger::tests::test_fast_close_and_provisional_dispute_escrow_solvency_with_positive_s_spent",
+      "unified_ledger::tests::test_dispute_escrow_expiry_zero_uncovered_risk_and_zero_deficit",
+      "unified_ledger::tests::test_atomic_byte_identical_rejections_all_negative_guards",
+      "unified_ledger::tests::test_single_query_tear_free_concurrent_snapshots"
+    ],
+    "single_query_tear_free_snapshot": true,
+    "sqlite_pragmas": [
+      "journal_mode=WAL",
+      "synchronous=FULL",
+      "foreign_keys=ON"
+    ],
+    "status": "PASS",
+    "supported_close_and_escrow_ops": [
+      "admit_zero_residual_fast_close",
+      "admit_provisional_dispute_close",
+      "resolve_dispute_escrow (Ed25519 signed resolution + grace expiry)"
+    ]
+  },
+  "deliverable_2_tla_tlc_and_python_bfs": {
+    "all_reachability_witnesses_hit": true,
+    "mapping_path": "<redacted-path>",
+    "mapping_sha256": "61cc3709842e813f972fc4b2d50aa4b9023de71c00d819bbd111969e167e0853",
+    "mutants": {
+      "DoubleResolveEscrow": "SingleCreditPerRev",
+      "LeakingCloseResidual": "ZeroResidualLeak",
+      "NoDecommitClose": "CloseAndEscrowConservation",
+      "NoPoolVersionGuard": "NoStaleShortfallSpend",
+      "NoRevCASGuard": "SingleCreditPerRev",
+      "OvercreditDisputeClose": "CloseAndEscrowConservation"
+    },
+    "mutants_caught": 6,
+    "mutants_total": 6,
+    "python_bfs_exact_parity": true,
+    "spec_path": "<redacted-path>",
+    "status": "PASS",
+    "tlc_depth": 22,
+    "tlc_distinct_states": 947921,
+    "tlc_generated_states": 2958424,
+    "tlc_violations": 0
+  },
+  "deliverable_3_same_vehicle_real_proof_replay": {
+    "all_rust_ark_bn254_single_verified": true,
+    "all_snarkjs_verified": true,
+    "distinct_relations_verified": 5,
+    "global_cross_relation_1fe_batch_verified": {
+      "distinct_relations": 5,
+      "elapsed_ms": 5.298958000000001,
+      "final_exponentiations": 1,
+      "total_real_groth16_proofs": 16,
+      "verified": true
+    },
+    "negative_guards_rejected_byte_identically": [
+      "4a_neg_v2_leaking_refund_wire_rejected (residual_leak_rejected)",
+      "5b_neg_arrival_b_stale_rejected (stale_pool_version)",
+      "6a_neg_v1_leaking_refund_wire_rejected (residual_leak_rejected)",
+      "7a_neg_v2_out_of_range_resolution_rejected (out_of_range_resolution)"
+    ],
+    "operator_uncovered_risk": 0,
+    "overdraft_events": 0,
+    "relations": [
+      "rome_pool_tier1_update_unified",
+      "rome_pool_tier2_update_unified",
+      "rome_pool_fast_close_unified",
+      "rome_pool_dispute_close_lu_unified",
+      "pool_shortfall_range_b6"
+    ],
+    "status": "PASS",
+    "total_batch_verified_groth16_proof_evals": 16,
+    "total_unique_real_groth16_proofs": 14,
+    "trace_path": "<redacted-path>",
+    "trace_sha256": "18ca7cb5be4680068aefb9cfadba2cf4c83521de990dc3070b5a022945808446",
+    "veh1_same_vehicle_fault_to_exact_clear": {
+      "Q_1": 1660,
+      "R_1_hidden": 20000,
+      "dispute_gap": 0,
+      "refund_wire": 0,
+      "t_cash": 350
+    },
+    "veh2_same_vehicle_fault_to_provisional_dispute_escrow_and_resolve": {
+      "L_star": 1700,
+      "Q_2": 2536,
+      "R_2_hidden": 20000,
+      "U_star": 19300,
+      "arrival_A_admitted_immediately_at_t_cash": true,
+      "arrival_B_admitted_after_t_resolve": true,
+      "dispute_gap": 17600,
+      "immediate_credit_D_minus_Ustar": 127900,
+      "resolve_unlock_Ustar_minus_Q2": 16764,
+      "t_cash": 300,
+      "t_resolve": 400
+    }
+  },
+  "generated_at": "2026-12-02T08:25:17.582986+00:00",
+  "schema": "perc.unified.ledger_tx_master_receipt.v1"
+}

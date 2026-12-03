@@ -1,0 +1,365 @@
+{
+  "proof_count": 45,
+  "proofs": [
+    {
+      "label": "rome_tier1_update_b3/case_0",
+      "proof": "proof_samples/rome_tier1_update_b3/case_0/proof.json",
+      "public": "proof_samples/rome_tier1_update_b3/case_0/public.json",
+      "relation": "rome_tier1_update_b3",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_update_b3/verification_key.json"
+    },
+    {
+      "label": "rome_tier1_update_b3/case_1",
+      "proof": "proof_samples/rome_tier1_update_b3/case_1/proof.json",
+      "public": "proof_samples/rome_tier1_update_b3/case_1/public.json",
+      "relation": "rome_tier1_update_b3",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_update_b3/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_update_b3/case_0",
+      "proof": "proof_samples/taiwan_tier1_update_b3/case_0/proof.json",
+      "public": "proof_samples/taiwan_tier1_update_b3/case_0/public.json",
+      "relation": "taiwan_tier1_update_b3",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_update_b3/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_update_b3/case_1",
+      "proof": "proof_samples/taiwan_tier1_update_b3/case_1/proof.json",
+      "public": "proof_samples/taiwan_tier1_update_b3/case_1/public.json",
+      "relation": "taiwan_tier1_update_b3",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_update_b3/verification_key.json"
+    },
+    {
+      "label": "rome_tier1_fast_close_b1/case_0",
+      "proof": "proof_samples/rome_tier1_fast_close_b1/case_0/proof.json",
+      "public": "proof_samples/rome_tier1_fast_close_b1/case_0/public.json",
+      "relation": "rome_tier1_fast_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_fast_close_b1/verification_key.json"
+    },
+    {
+      "label": "rome_tier1_fast_close_b1/case_1",
+      "proof": "proof_samples/rome_tier1_fast_close_b1/case_1/proof.json",
+      "public": "proof_samples/rome_tier1_fast_close_b1/case_1/public.json",
+      "relation": "rome_tier1_fast_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_fast_close_b1/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_fast_close_b1/case_0",
+      "proof": "proof_samples/taiwan_tier1_fast_close_b1/case_0/proof.json",
+      "public": "proof_samples/taiwan_tier1_fast_close_b1/case_0/public.json",
+      "relation": "taiwan_tier1_fast_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_fast_close_b1/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_fast_close_b1/case_1",
+      "proof": "proof_samples/taiwan_tier1_fast_close_b1/case_1/proof.json",
+      "public": "proof_samples/taiwan_tier1_fast_close_b1/case_1/public.json",
+      "relation": "taiwan_tier1_fast_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_fast_close_b1/verification_key.json"
+    },
+    {
+      "label": "rome_tier2_frontier_update_b1/step_0",
+      "proof": "proof_samples/rome_tier2_frontier_update_b1/step_0/proof.json",
+      "public": "proof_samples/rome_tier2_frontier_update_b1/step_0/public.json",
+      "relation": "rome_tier2_frontier_update_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier2_frontier_update_b1/verification_key.json"
+    },
+    {
+      "label": "rome_tier2_frontier_update_b1/step_2",
+      "proof": "proof_samples/rome_tier2_frontier_update_b1/step_2/proof.json",
+      "public": "proof_samples/rome_tier2_frontier_update_b1/step_2/public.json",
+      "relation": "rome_tier2_frontier_update_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier2_frontier_update_b1/verification_key.json"
+    },
+    {
+      "label": "rome_tier2_frontier_close_b1/step_7",
+      "proof": "proof_samples/rome_tier2_frontier_close_b1/step_7/proof.json",
+      "public": "proof_samples/rome_tier2_frontier_close_b1/step_7/public.json",
+      "relation": "rome_tier2_frontier_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier2_frontier_close_b1/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier2_frontier_update_b1/step_0",
+      "proof": "proof_samples/taiwan_tier2_frontier_update_b1/step_0/proof.json",
+      "public": "proof_samples/taiwan_tier2_frontier_update_b1/step_0/public.json",
+      "relation": "taiwan_tier2_frontier_update_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier2_frontier_update_b1/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier2_frontier_update_b1/step_2",
+      "proof": "proof_samples/taiwan_tier2_frontier_update_b1/step_2/proof.json",
+      "public": "proof_samples/taiwan_tier2_frontier_update_b1/step_2/public.json",
+      "relation": "taiwan_tier2_frontier_update_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier2_frontier_update_b1/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier2_frontier_close_b1/step_7",
+      "proof": "proof_samples/taiwan_tier2_frontier_close_b1/step_7/proof.json",
+      "public": "proof_samples/taiwan_tier2_frontier_close_b1/step_7/public.json",
+      "relation": "taiwan_tier2_frontier_close_b1",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier2_frontier_close_b1/verification_key.json"
+    },
+    {
+      "label": "rome_tier1_agile_b2/morning_peak",
+      "proof": "proof_samples/rome_tier1_agile_b2/morning_peak/proof.json",
+      "public": "proof_samples/rome_tier1_agile_b2/morning_peak/public.json",
+      "relation": "rome_tier1_agile_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_agile_b2/verification_key.json"
+    },
+    {
+      "label": "rome_tier1_agile_b2/night",
+      "proof": "proof_samples/rome_tier1_agile_b2/night/proof.json",
+      "public": "proof_samples/rome_tier1_agile_b2/night/public.json",
+      "relation": "rome_tier1_agile_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_tier1_agile_b2/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_agile_b2/morning_peak",
+      "proof": "proof_samples/taiwan_tier1_agile_b2/morning_peak/proof.json",
+      "public": "proof_samples/taiwan_tier1_agile_b2/morning_peak/public.json",
+      "relation": "taiwan_tier1_agile_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_agile_b2/verification_key.json"
+    },
+    {
+      "label": "taiwan_tier1_agile_b2/night",
+      "proof": "proof_samples/taiwan_tier1_agile_b2/night/proof.json",
+      "public": "proof_samples/taiwan_tier1_agile_b2/night/public.json",
+      "relation": "taiwan_tier1_agile_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_tier1_agile_b2/verification_key.json"
+    },
+    {
+      "label": "taiwan_stateful_mileage_b2/case_small",
+      "proof": "proof_samples/taiwan_stateful_mileage_b2/case_small/proof.json",
+      "public": "proof_samples/taiwan_stateful_mileage_b2/case_small/public.json",
+      "relation": "taiwan_stateful_mileage_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_stateful_mileage_b2/verification_key.json"
+    },
+    {
+      "label": "taiwan_stateful_mileage_b2/case_trailer",
+      "proof": "proof_samples/taiwan_stateful_mileage_b2/case_trailer/proof.json",
+      "public": "proof_samples/taiwan_stateful_mileage_b2/case_trailer/public.json",
+      "relation": "taiwan_stateful_mileage_b2",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_stateful_mileage_b2/verification_key.json"
+    },
+    {
+      "label": "pool_shortfall_range_b6/shortfall_exact_threshold",
+      "proof": "proof_samples/pool_shortfall_range_b6/shortfall_exact_threshold/proof.json",
+      "public": "proof_samples/pool_shortfall_range_b6/shortfall_exact_threshold/public.json",
+      "relation": "pool_shortfall_range_b6",
+      "scheme": "groth16",
+      "vk": "verification_keys/pool_shortfall_range_b6/verification_key.json"
+    },
+    {
+      "label": "pool_shortfall_range_b6/shortfall_half_threshold",
+      "proof": "proof_samples/pool_shortfall_range_b6/shortfall_half_threshold/proof.json",
+      "public": "proof_samples/pool_shortfall_range_b6/shortfall_half_threshold/public.json",
+      "relation": "pool_shortfall_range_b6",
+      "scheme": "groth16",
+      "vk": "verification_keys/pool_shortfall_range_b6/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/rome_pool_tier1_update_unified",
+      "proof": "proof_samples/live_pi4_pool/rome_pool_tier1_update_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/rome_pool_tier1_update_unified/public.json",
+      "relation": "rome_pool_tier1_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier1_update_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/taiwan_pool_tier1_update_unified",
+      "proof": "proof_samples/live_pi4_pool/taiwan_pool_tier1_update_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/taiwan_pool_tier1_update_unified/public.json",
+      "relation": "taiwan_pool_tier1_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_pool_tier1_update_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/rome_pool_tier2_update_unified",
+      "proof": "proof_samples/live_pi4_pool/rome_pool_tier2_update_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/rome_pool_tier2_update_unified/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/taiwan_pool_tier2_update_unified",
+      "proof": "proof_samples/live_pi4_pool/taiwan_pool_tier2_update_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/taiwan_pool_tier2_update_unified/public.json",
+      "relation": "taiwan_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/rome_pool_fast_close_unified",
+      "proof": "proof_samples/live_pi4_pool/rome_pool_fast_close_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/rome_pool_fast_close_unified/public.json",
+      "relation": "rome_pool_fast_close_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_fast_close_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/taiwan_pool_fast_close_unified",
+      "proof": "proof_samples/live_pi4_pool/taiwan_pool_fast_close_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/taiwan_pool_fast_close_unified/public.json",
+      "relation": "taiwan_pool_fast_close_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_pool_fast_close_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/rome_pool_dispute_close_lu_unified",
+      "proof": "proof_samples/live_pi4_pool/rome_pool_dispute_close_lu_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/rome_pool_dispute_close_lu_unified/public.json",
+      "relation": "rome_pool_dispute_close_lu_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_dispute_close_lu_unified/verification_key.json"
+    },
+    {
+      "label": "live_pi4_64mib/taiwan_pool_dispute_close_lu_unified",
+      "proof": "proof_samples/live_pi4_pool/taiwan_pool_dispute_close_lu_unified/proof.json",
+      "public": "proof_samples/live_pi4_pool/taiwan_pool_dispute_close_lu_unified/public.json",
+      "relation": "taiwan_pool_dispute_close_lu_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/taiwan_pool_dispute_close_lu_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh1_1_tier1_update",
+      "proof": "proof_samples/same_vehicle_replay/veh1_1_tier1_update/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh1_1_tier1_update/public.json",
+      "relation": "rome_pool_tier1_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier1_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh1_2_tier2_waived_outage",
+      "proof": "proof_samples/same_vehicle_replay/veh1_2_tier2_waived_outage/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh1_2_tier2_waived_outage/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh1_3_tier2_cover_delta0",
+      "proof": "proof_samples/same_vehicle_replay/veh1_3_tier2_cover_delta0/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh1_3_tier2_cover_delta0/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh1_4_tier2_opened_k6",
+      "proof": "proof_samples/same_vehicle_replay/veh1_4_tier2_opened_k6/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh1_4_tier2_opened_k6/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh1_5_exact_close_gap0",
+      "proof": "proof_samples/same_vehicle_replay/veh1_5_exact_close_gap0/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh1_5_exact_close_gap0/public.json",
+      "relation": "rome_pool_dispute_close_lu_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_dispute_close_lu_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh2_1_tier1_update",
+      "proof": "proof_samples/same_vehicle_replay/veh2_1_tier1_update/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh2_1_tier1_update/public.json",
+      "relation": "rome_pool_tier1_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier1_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh2_2_tier2_uncorr_outage",
+      "proof": "proof_samples/same_vehicle_replay/veh2_2_tier2_uncorr_outage/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh2_2_tier2_uncorr_outage/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh2_3_tier2_opened_k6",
+      "proof": "proof_samples/same_vehicle_replay/veh2_3_tier2_opened_k6/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh2_3_tier2_opened_k6/public.json",
+      "relation": "rome_pool_tier2_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier2_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh2_4_provisional_dispute_close",
+      "proof": "proof_samples/same_vehicle_replay/veh2_4_provisional_dispute_close/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh2_4_provisional_dispute_close/public.json",
+      "relation": "rome_pool_dispute_close_lu_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_dispute_close_lu_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh3_1_tier1_update",
+      "proof": "proof_samples/same_vehicle_replay/veh3_1_tier1_update/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh3_1_tier1_update/public.json",
+      "relation": "rome_pool_tier1_update_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_tier1_update_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/veh3_2_fast_close",
+      "proof": "proof_samples/same_vehicle_replay/veh3_2_fast_close/proof.json",
+      "public": "proof_samples/same_vehicle_replay/veh3_2_fast_close/public.json",
+      "relation": "rome_pool_fast_close_unified",
+      "scheme": "groth16",
+      "vk": "verification_keys/rome_pool_fast_close_unified/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/arr_a_shortfall_at_tcash",
+      "proof": "proof_samples/same_vehicle_replay/arr_a_shortfall_at_tcash/proof.json",
+      "public": "proof_samples/same_vehicle_replay/arr_a_shortfall_at_tcash/public.json",
+      "relation": "pool_shortfall_range_b6",
+      "scheme": "groth16",
+      "vk": "verification_keys/pool_shortfall_range_b6/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/arr_b_stale_shortfall",
+      "proof": "proof_samples/same_vehicle_replay/arr_b_stale_shortfall/proof.json",
+      "public": "proof_samples/same_vehicle_replay/arr_b_stale_shortfall/public.json",
+      "relation": "pool_shortfall_range_b6",
+      "scheme": "groth16",
+      "vk": "verification_keys/pool_shortfall_range_b6/verification_key.json"
+    },
+    {
+      "label": "same_vehicle_replay/arr_b_fresh_post_resolve",
+      "proof": "proof_samples/same_vehicle_replay/arr_b_fresh_post_resolve/proof.json",
+      "public": "proof_samples/same_vehicle_replay/arr_b_fresh_post_resolve/public.json",
+      "relation": "pool_shortfall_range_b6",
+      "scheme": "groth16",
+      "vk": "verification_keys/pool_shortfall_range_b6/verification_key.json"
+    },
+    {
+      "label": "plonk_tier1",
+      "proof": "proof_samples/plonk_tier1/proof.json",
+      "public": "proof_samples/plonk_tier1/public.json",
+      "relation": "plonk_tier1",
+      "scheme": "plonk",
+      "vk": "verification_keys/plonk_tier1/verification_key.json"
+    }
+  ]
+}

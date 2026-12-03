@@ -1,0 +1,4822 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "part1_critical_band_identity_exact_1e13": true,
+    "part2_all_4_cohorts_stratified": true,
+    "part3_pool_beats_or_matches_hold_wait_at_identical_B_eff": true,
+    "part3_public_reserve_equals_raw_at_matched_B_eff": true,
+    "part3_zero_overdrafts_everywhere": true
+  },
+  "elapsed_s": 31.341,
+  "generated_at": "2026-12-02T15:12:15+0800",
+  "part1_critical_band_identity": {
+    "all_exact_within_1e_13": true,
+    "by_cohort": {
+      "rome_radius2_8slot": {
+        "bin_step_units": 50,
+        "corr_vs_indep_abs_diff_max": 0.189015,
+        "corr_vs_indep_abs_diff_mean": 0.028099,
+        "corr_vs_indep_abs_diff_p95": 0.119018,
+        "identity_exact_within_1e_13": true,
+        "max_identity_error_correlated_Z_given_h": 0.0,
+        "max_identity_error_route_independent": 3.125829071054022e-16,
+        "representative_pairs": [
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.23104729,
+            "corr_minus_indep_diff": -0.05835248,
+            "delta_r_bins": 299,
+            "hold_class": [
+              187,
+              36800,
+              0
+            ],
+            "hour_h0": 3,
+            "hour_h1": 1,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.1102230246251565e-16,
+            "indep_band_mass": 0.28939978,
+            "indep_lmax_bits": 0.36669964,
+            "r0_bins": 220,
+            "r1_bins": 519,
+            "sigma_bins": 1849
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.03906804,
+            "corr_minus_indep_diff": -0.11867355,
+            "delta_r_bins": 299,
+            "hold_class": [
+              187,
+              36800,
+              0
+            ],
+            "hour_h0": 3,
+            "hour_h1": 1,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.7755575615628914e-17,
+            "indep_band_mass": 0.15774159,
+            "indep_lmax_bits": 0.21131328,
+            "r0_bins": 220,
+            "r1_bins": 519,
+            "sigma_bins": 6289
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.28393494,
+            "corr_minus_indep_diff": 0.00535449,
+            "delta_r_bins": 289,
+            "hold_class": [
+              207,
+              36800,
+              0
+            ],
+            "hour_h0": 4,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.27858045,
+            "indep_lmax_bits": 0.35454294,
+            "r0_bins": 164,
+            "r1_bins": 453,
+            "sigma_bins": 1788
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.1769581,
+            "corr_minus_indep_diff": 0.02442712,
+            "delta_r_bins": 289,
+            "hold_class": [
+              207,
+              36800,
+              0
+            ],
+            "hour_h0": 4,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.15253098,
+            "indep_lmax_bits": 0.20480553,
+            "r0_bins": 164,
+            "r1_bins": 453,
+            "sigma_bins": 6228
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.22348621,
+            "corr_minus_indep_diff": -0.04447136,
+            "delta_r_bins": 279,
+            "hold_class": [
+              206,
+              36800,
+              0
+            ],
+            "hour_h0": 3,
+            "hour_h1": 4,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 0.0,
+            "indep_band_mass": 0.26795757,
+            "indep_lmax_bits": 0.34250647,
+            "r0_bins": 166,
+            "r1_bins": 445,
+            "sigma_bins": 1785
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.02904773,
+            "corr_minus_indep_diff": -0.11826621,
+            "delta_r_bins": 279,
+            "hold_class": [
+              206,
+              36800,
+              0
+            ],
+            "hour_h0": 3,
+            "hour_h1": 4,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.14731394,
+            "indep_lmax_bits": 0.19826021,
+            "r0_bins": 166,
+            "r1_bins": 445,
+            "sigma_bins": 6225
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.28762299,
+            "corr_minus_indep_diff": 0.03018494,
+            "delta_r_bins": 268,
+            "hold_class": [
+              186,
+              36800,
+              0
+            ],
+            "hour_h0": 2,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.25743805,
+            "indep_lmax_bits": 0.33048732,
+            "r0_bins": 242,
+            "r1_bins": 510,
+            "sigma_bins": 1856
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.21651311,
+            "corr_minus_indep_diff": 0.07494644,
+            "delta_r_bins": 268,
+            "hold_class": [
+              186,
+              36800,
+              0
+            ],
+            "hour_h0": 2,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.14156667,
+            "indep_lmax_bits": 0.19101512,
+            "r0_bins": 242,
+            "r1_bins": 510,
+            "sigma_bins": 6296
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.21096311,
+            "corr_minus_indep_diff": 0.00016296,
+            "delta_r_bins": 213,
+            "hold_class": [
+              166,
+              36800,
+              0
+            ],
+            "hour_h0": 4,
+            "hour_h1": 4,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.21080016,
+            "indep_lmax_bits": 0.27596077,
+            "r0_bins": 223,
+            "r1_bins": 436,
+            "sigma_bins": 1809
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.11101193,
+            "corr_minus_indep_diff": -0.00172243,
+            "delta_r_bins": 213,
+            "hold_class": [
+              166,
+              36800,
+              0
+            ],
+            "hour_h0": 4,
+            "hour_h1": 4,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 9.71445146547012e-17,
+            "indep_band_mass": 0.11273436,
+            "indep_lmax_bits": 0.15410922,
+            "r0_bins": 223,
+            "r1_bins": 436,
+            "sigma_bins": 6249
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.02788659,
+            "corr_minus_indep_diff": -0.02201213,
+            "delta_r_bins": 37,
+            "hold_class": [
+              188,
+              36800,
+              0
+            ],
+            "hour_h0": 6,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 6.938893903907228e-18,
+            "indep_band_mass": 0.04989872,
+            "indep_lmax_bits": 0.07025016,
+            "r0_bins": 217,
+            "r1_bins": 254,
+            "sigma_bins": 1715
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": -0.0062229,
+            "corr_minus_indep_diff": -0.02587064,
+            "delta_r_bins": 37,
+            "hold_class": [
+              188,
+              36800,
+              0
+            ],
+            "hour_h0": 6,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.898059818321144e-17,
+            "indep_band_mass": 0.01964774,
+            "indep_lmax_bits": 0.02807083,
+            "r0_bins": 217,
+            "r1_bins": 254,
+            "sigma_bins": 6155
+          }
+        ],
+        "verifications_run": 200
+      },
+      "taiwan_holdout": {
+        "bin_step_units": 2,
+        "corr_vs_indep_abs_diff_max": 0.0,
+        "corr_vs_indep_abs_diff_mean": 0.0,
+        "corr_vs_indep_abs_diff_p95": 0.0,
+        "identity_exact_within_1e_13": true,
+        "max_identity_error_correlated_Z_given_h": 0.0,
+        "max_identity_error_route_independent": 2.220446049250313e-16,
+        "representative_pairs": [
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.80621602,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 284,
+            "hold_class": [
+              10,
+              759,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 0.0,
+            "indep_band_mass": 0.80621602,
+            "indep_lmax_bits": 0.85297045,
+            "r0_bins": 0,
+            "r1_bins": 284,
+            "sigma_bins": 253
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.35337358,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 284,
+            "hold_class": [
+              10,
+              759,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.35337358,
+            "indep_lmax_bits": 0.43656013,
+            "r0_bins": 0,
+            "r1_bins": 284,
+            "sigma_bins": 586
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.19691164,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 92,
+            "hold_class": [
+              14,
+              529,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 8.326672684688674e-17,
+            "indep_band_mass": 0.19691164,
+            "indep_lmax_bits": 0.25931665,
+            "r0_bins": 0,
+            "r1_bins": 92,
+            "sigma_bins": 157
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.10370406,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 92,
+            "hold_class": [
+              14,
+              529,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.3877787807814457e-17,
+            "indep_band_mass": 0.10370406,
+            "indep_lmax_bits": 0.14235339,
+            "r0_bins": 0,
+            "r1_bins": 92,
+            "sigma_bins": 490
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.19857761,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 108,
+            "hold_class": [
+              40,
+              626,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.7755575615628914e-17,
+            "indep_band_mass": 0.19857761,
+            "indep_lmax_bits": 0.26132333,
+            "r0_bins": 0,
+            "r1_bins": 108,
+            "sigma_bins": 165
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.14143262,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 108,
+            "hold_class": [
+              40,
+              626,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.14143262,
+            "indep_lmax_bits": 0.19084569,
+            "r0_bins": 0,
+            "r1_bins": 108,
+            "sigma_bins": 498
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.18901085,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 89,
+            "hold_class": [
+              41,
+              606,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.7755575615628914e-17,
+            "indep_band_mass": 0.18901085,
+            "indep_lmax_bits": 0.24976188,
+            "r0_bins": 0,
+            "r1_bins": 89,
+            "sigma_bins": 155
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.10009941,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 89,
+            "hold_class": [
+              41,
+              606,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.3877787807814457e-17,
+            "indep_band_mass": 0.10009941,
+            "indep_lmax_bits": 0.13763389,
+            "r0_bins": 0,
+            "r1_bins": 89,
+            "sigma_bins": 488
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.19859889,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 113,
+            "hold_class": [
+              16,
+              634,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.19859889,
+            "indep_lmax_bits": 0.26134895,
+            "r0_bins": 0,
+            "r1_bins": 113,
+            "sigma_bins": 167
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.1452294,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 113,
+            "hold_class": [
+              16,
+              634,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 0.0,
+            "indep_band_mass": 0.1452294,
+            "indep_lmax_bits": 0.19563661,
+            "r0_bins": 0,
+            "r1_bins": 113,
+            "sigma_bins": 500
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.18418212,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 78,
+            "hold_class": [
+              37,
+              706,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.7755575615628914e-17,
+            "indep_band_mass": 0.18418212,
+            "indep_lmax_bits": 0.24389097,
+            "r0_bins": 0,
+            "r1_bins": 78,
+            "sigma_bins": 150
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.08772615,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 78,
+            "hold_class": [
+              37,
+              706,
+              0
+            ],
+            "hour_h0": 0,
+            "hour_h1": 0,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 8.326672684688674e-17,
+            "indep_band_mass": 0.08772615,
+            "indep_lmax_bits": 0.12131538,
+            "r0_bins": 0,
+            "r1_bins": 78,
+            "sigma_bins": 483
+          }
+        ],
+        "verifications_run": 360
+      },
+      "taiwan_morning": {
+        "bin_step_units": 5,
+        "corr_vs_indep_abs_diff_max": 0.0,
+        "corr_vs_indep_abs_diff_mean": 0.0,
+        "corr_vs_indep_abs_diff_p95": 0.0,
+        "identity_exact_within_1e_13": true,
+        "max_identity_error_correlated_Z_given_h": 0.0,
+        "max_identity_error_route_independent": 4.0245584642661925e-16,
+        "representative_pairs": [
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.31989477,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 64,
+            "hold_class": [
+              10,
+              759,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 5.551115123125783e-17,
+            "indep_band_mass": 0.31989477,
+            "indep_lmax_bits": 0.40042291,
+            "r0_bins": 0,
+            "r1_bins": 64,
+            "sigma_bins": 75
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.25128564,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 64,
+            "hold_class": [
+              10,
+              759,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 0.0,
+            "indep_band_mass": 0.25128564,
+            "indep_lmax_bits": 0.32341116,
+            "r0_bins": 0,
+            "r1_bins": 64,
+            "sigma_bins": 205
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.42728638,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 78,
+            "hold_class": [
+              7,
+              725,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.1102230246251565e-16,
+            "indep_band_mass": 0.42728638,
+            "indep_lmax_bits": 0.51327483,
+            "r0_bins": 0,
+            "r1_bins": 78,
+            "sigma_bins": 82
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.3123096,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 78,
+            "hold_class": [
+              7,
+              725,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 0.0,
+            "indep_band_mass": 0.3123096,
+            "indep_lmax_bits": 0.39210813,
+            "r0_bins": 0,
+            "r1_bins": 78,
+            "sigma_bins": 212
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.15118724,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 37,
+            "hold_class": [
+              15,
+              529,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 8.326672684688674e-17,
+            "indep_band_mass": 0.15118724,
+            "indep_lmax_bits": 0.2031225,
+            "r0_bins": 0,
+            "r1_bins": 37,
+            "sigma_bins": 61
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.14061037,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 37,
+            "hold_class": [
+              15,
+              529,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.1102230246251565e-16,
+            "indep_band_mass": 0.14061037,
+            "indep_lmax_bits": 0.18980605,
+            "r0_bins": 0,
+            "r1_bins": 37,
+            "sigma_bins": 191
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.03850536,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 3,
+            "hold_class": [
+              14,
+              540,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 4.163336342344337e-17,
+            "indep_band_mass": 0.03850536,
+            "indep_lmax_bits": 0.05450866,
+            "r0_bins": 0,
+            "r1_bins": 3,
+            "sigma_bins": 44
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.01225687,
+            "corr_minus_indep_diff": -0.0,
+            "delta_r_bins": 3,
+            "hold_class": [
+              14,
+              540,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.949029909160572e-17,
+            "indep_band_mass": 0.01225687,
+            "indep_lmax_bits": 0.01757544,
+            "r0_bins": 0,
+            "r1_bins": 3,
+            "sigma_bins": 174
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.062624,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 6,
+            "hold_class": [
+              13,
+              599,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 4.163336342344337e-17,
+            "indep_band_mass": 0.062624,
+            "indep_lmax_bits": 0.08763121,
+            "r0_bins": 0,
+            "r1_bins": 6,
+            "sigma_bins": 46
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.02360357,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 6,
+            "hold_class": [
+              13,
+              599,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.214306433183765e-16,
+            "indep_band_mass": 0.02360357,
+            "indep_lmax_bits": 0.03365709,
+            "r0_bins": 0,
+            "r1_bins": 6,
+            "sigma_bins": 176
+          },
+          {
+            "S_background": 5,
+            "corr_admission_diff": 0.1450796,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 31,
+            "hold_class": [
+              38,
+              706,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 1.1102230246251565e-16,
+            "indep_band_mass": 0.1450796,
+            "indep_lmax_bits": 0.1954479,
+            "r0_bins": 0,
+            "r1_bins": 31,
+            "sigma_bins": 58
+          },
+          {
+            "S_background": 20,
+            "corr_admission_diff": 0.11893686,
+            "corr_minus_indep_diff": 0.0,
+            "delta_r_bins": 31,
+            "hold_class": [
+              38,
+              706,
+              0
+            ],
+            "hour_h0": 23,
+            "hour_h1": 23,
+            "identity_err_corr": 0.0,
+            "identity_err_indep": 2.7755575615628914e-17,
+            "indep_band_mass": 0.11893686,
+            "indep_lmax_bits": 0.16212862,
+            "r0_bins": 0,
+            "r1_bins": 31,
+            "sigma_bins": 188
+          }
+        ],
+        "verifications_run": 500
+      }
+    },
+    "global_max_err_correlated": 0.0,
+    "global_max_err_route_independent": 4.0245584642661925e-16,
+    "total_identity_verifications": 1060
+  },
+  "part2_arrival_slack_and_observer_stratification": {
+    "rome_radius2_8slot_no_refill": {
+      "b0": 861788,
+      "b_hold": 957542,
+      "budget_pct": 90,
+      "by_observer_known_fraction": {
+        "known_0pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.385756,
+          "critical_band_mass_p50": 0.000205,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.391421,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 0.0,
+          "query_pairs_evaluated": 69
+        },
+        "known_100pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.405797,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.405797,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 1.0,
+          "query_pairs_evaluated": 69
+        },
+        "known_25pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.385756,
+          "critical_band_mass_p50": 0.000205,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.391421,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 0.25,
+          "query_pairs_evaluated": 69
+        },
+        "known_50pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.386558,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.392245,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 0.5,
+          "query_pairs_evaluated": 69
+        },
+        "known_75pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.405797,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.405797,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 0.75,
+          "query_pairs_evaluated": 69
+        },
+        "known_90pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.405797,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.405797,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 0.9,
+          "query_pairs_evaluated": 69
+        }
+      },
+      "by_shortfall_sigma_strata": {
+        "positive_shortfall_Q1": {
+          "a_pool_p50": 0.0,
+          "count": 32,
+          "hold_wait_s": 0.0,
+          "pool_wait_s": 0.0,
+          "share_pct": 9.697,
+          "sigma_max": 1526,
+          "sigma_p50": 1526.0,
+          "used_pool_count": 0,
+          "wait_saved_s": 0.0
+        },
+        "positive_shortfall_Q2": {
+          "count": 0,
+          "hold_wait_s": 0.0,
+          "pool_wait_s": 0.0,
+          "share_pct": 0.0,
+          "used_pool_count": 0,
+          "wait_saved_s": 0.0
+        },
+        "positive_shortfall_Q3": {
+          "a_pool_p50": 21906.0,
+          "count": 9,
+          "hold_wait_s": 632.97,
+          "pool_wait_s": 50.0,
+          "share_pct": 2.727,
+          "sigma_max": 17834,
+          "sigma_p50": 11720.0,
+          "used_pool_count": 9,
+          "wait_saved_s": 582.97
+        },
+        "positive_shortfall_Q4": {
+          "a_pool_p50": 4758.0,
+          "count": 14,
+          "hold_wait_s": 4805.1,
+          "pool_wait_s": 2578.02,
+          "share_pct": 4.242,
+          "sigma_max": 35526,
+          "sigma_p50": 29840.0,
+          "used_pool_count": 5,
+          "wait_saved_s": 2227.09
+        },
+        "zero_shortfall_B_base_sufficient": {
+          "a_pool_p50": 16636.0,
+          "count": 275,
+          "hold_wait_s": 216.63,
+          "pool_wait_s": 0.0,
+          "share_pct": 83.333,
+          "sigma_max": 0,
+          "sigma_p50": 0.0,
+          "used_pool_count": 0,
+          "wait_saved_s": 216.63
+        }
+      },
+      "by_slack_Z_zone_across_active_query_pairs": {
+        "ample_slack_count": 10,
+        "ample_slack_pct": 14.4928,
+        "critical_band_count": 28,
+        "critical_band_pct": 40.5797,
+        "deep_deficit_count": 31,
+        "deep_deficit_pct": 44.9275,
+        "empirical_flip_count": 28,
+        "empirical_flip_rate_pct": 40.5797,
+        "singleton_or_constant_class_count": 16,
+        "total_nontrivial_active_query_pairs": 69
+      },
+      "total_pool_queries": 104,
+      "total_wait_hold_s": 5654.705,
+      "total_wait_pool_s": 2628.017,
+      "total_wait_saved_s": 3026.69,
+      "wait_saving_decomposition_by_critical_exposure": {
+        "non_queried_arrivals_count": 309,
+        "queried_arrivals_with_critical_trip_count": 12,
+        "queried_arrivals_zero_critical_trips_count": 9,
+        "wait_saved_by_critical_queried_arrivals_s": 1762.16,
+        "wait_saved_by_downstream_non_queried_arrivals_s": 216.63,
+        "wait_saved_by_zero_critical_queried_arrivals_s": 1047.9
+      }
+    },
+    "rome_radius2_8slot_replenished_30m": {
+      "b0": 307490,
+      "b_hold": 341656,
+      "budget_pct": 90,
+      "by_observer_known_fraction": {
+        "known_0pct": {
+          "critical_band_mass_max": 0.059573,
+          "critical_band_mass_mean": 0.007769,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.036986,
+          "l_max_bits_max": 0.083484,
+          "l_max_bits_mean": 0.010984,
+          "l_max_bits_p95": 0.052396,
+          "observer_known_fraction": 0.0,
+          "query_pairs_evaluated": 21
+        },
+        "known_100pct": {
+          "critical_band_mass_max": 0.0,
+          "critical_band_mass_mean": 0.0,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.0,
+          "l_max_bits_max": 0.0,
+          "l_max_bits_mean": 0.0,
+          "l_max_bits_p95": 0.0,
+          "observer_known_fraction": 1.0,
+          "query_pairs_evaluated": 21
+        },
+        "known_25pct": {
+          "critical_band_mass_max": 0.032421,
+          "critical_band_mass_mean": 0.005912,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.024582,
+          "l_max_bits_max": 0.046031,
+          "l_max_bits_mean": 0.008422,
+          "l_max_bits_p95": 0.035036,
+          "observer_known_fraction": 0.25,
+          "query_pairs_evaluated": 21
+        },
+        "known_50pct": {
+          "critical_band_mass_max": 0.0011,
+          "critical_band_mass_mean": 0.000176,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.001093,
+          "l_max_bits_max": 0.001586,
+          "l_max_bits_mean": 0.000253,
+          "l_max_bits_p95": 0.001577,
+          "observer_known_fraction": 0.5,
+          "query_pairs_evaluated": 21
+        },
+        "known_75pct": {
+          "critical_band_mass_max": 0.0,
+          "critical_band_mass_mean": 0.0,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.0,
+          "l_max_bits_max": 0.0,
+          "l_max_bits_mean": 0.0,
+          "l_max_bits_p95": 0.0,
+          "observer_known_fraction": 0.75,
+          "query_pairs_evaluated": 21
+        },
+        "known_90pct": {
+          "critical_band_mass_max": 0.0,
+          "critical_band_mass_mean": 0.0,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.0,
+          "l_max_bits_max": 0.0,
+          "l_max_bits_mean": 0.0,
+          "l_max_bits_p95": 0.0,
+          "observer_known_fraction": 0.9,
+          "query_pairs_evaluated": 21
+        }
+      },
+      "by_shortfall_sigma_strata": {
+        "positive_shortfall_Q1": {
+          "a_pool_p50": 52287.0,
+          "count": 2,
+          "hold_wait_s": 39.95,
+          "pool_wait_s": 0.0,
+          "share_pct": 0.606,
+          "sigma_max": 10136,
+          "sigma_p50": 8560.0,
+          "used_pool_count": 2,
+          "wait_saved_s": 39.95
+        },
+        "positive_shortfall_Q2": {
+          "a_pool_p50": 64472.0,
+          "count": 1,
+          "hold_wait_s": 27.48,
+          "pool_wait_s": 0.0,
+          "share_pct": 0.303,
+          "sigma_max": 10950,
+          "sigma_p50": 10950.0,
+          "used_pool_count": 1,
+          "wait_saved_s": 27.48
+        },
+        "positive_shortfall_Q3": {
+          "a_pool_p50": 74254.0,
+          "count": 1,
+          "hold_wait_s": 22.48,
+          "pool_wait_s": 0.0,
+          "share_pct": 0.303,
+          "sigma_max": 15248,
+          "sigma_p50": 15248.0,
+          "used_pool_count": 1,
+          "wait_saved_s": 22.48
+        },
+        "positive_shortfall_Q4": {
+          "a_pool_p50": 60444.0,
+          "count": 1,
+          "hold_wait_s": 43.43,
+          "pool_wait_s": 0.0,
+          "share_pct": 0.303,
+          "sigma_max": 34166,
+          "sigma_p50": 34166.0,
+          "used_pool_count": 1,
+          "wait_saved_s": 43.43
+        },
+        "zero_shortfall_B_base_sufficient": {
+          "a_pool_p50": 13122.0,
+          "count": 325,
+          "hold_wait_s": 22.39,
+          "pool_wait_s": 0.0,
+          "share_pct": 98.485,
+          "sigma_max": 0,
+          "sigma_p50": 0.0,
+          "used_pool_count": 0,
+          "wait_saved_s": 22.39
+        }
+      },
+      "by_slack_Z_zone_across_active_query_pairs": {
+        "ample_slack_count": 21,
+        "ample_slack_pct": 100.0,
+        "critical_band_count": 0,
+        "critical_band_pct": 0.0,
+        "deep_deficit_count": 0,
+        "deep_deficit_pct": 0.0,
+        "empirical_flip_count": 0,
+        "empirical_flip_rate_pct": 0.0,
+        "singleton_or_constant_class_count": 4,
+        "total_nontrivial_active_query_pairs": 21
+      },
+      "total_pool_queries": 5,
+      "total_wait_hold_s": 155.724,
+      "total_wait_pool_s": 0.0,
+      "total_wait_saved_s": 155.72,
+      "wait_saving_decomposition_by_critical_exposure": {
+        "non_queried_arrivals_count": 325,
+        "queried_arrivals_with_critical_trip_count": 0,
+        "queried_arrivals_zero_critical_trips_count": 5,
+        "wait_saved_by_critical_queried_arrivals_s": 0.0,
+        "wait_saved_by_downstream_non_queried_arrivals_s": 22.39,
+        "wait_saved_by_zero_critical_queried_arrivals_s": 133.34
+      }
+    },
+    "taiwan_holdout_replenished_30m": {
+      "b0": 887998,
+      "b_hold": 986665,
+      "budget_pct": 90,
+      "by_observer_known_fraction": {
+        "known_0pct": {
+          "critical_band_mass_max": 0.056135,
+          "critical_band_mass_mean": 0.017281,
+          "critical_band_mass_p50": 0.014234,
+          "critical_band_mass_p95": 0.042079,
+          "l_max_bits_max": 0.078794,
+          "l_max_bits_mean": 0.024559,
+          "l_max_bits_p95": 0.059464,
+          "observer_known_fraction": 0.0,
+          "query_pairs_evaluated": 4000
+        },
+        "known_100pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.22375,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.22375,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 1.0,
+          "query_pairs_evaluated": 4000
+        },
+        "known_25pct": {
+          "critical_band_mass_max": 0.058763,
+          "critical_band_mass_mean": 0.020822,
+          "critical_band_mass_p50": 0.017125,
+          "critical_band_mass_p95": 0.050479,
+          "l_max_bits_max": 0.08238,
+          "l_max_bits_mean": 0.029496,
+          "l_max_bits_p95": 0.071047,
+          "observer_known_fraction": 0.25,
+          "query_pairs_evaluated": 4000
+        },
+        "known_50pct": {
+          "critical_band_mass_max": 0.076688,
+          "critical_band_mass_mean": 0.026462,
+          "critical_band_mass_p50": 0.021685,
+          "critical_band_mass_p95": 0.063854,
+          "l_max_bits_max": 0.1066,
+          "l_max_bits_mean": 0.037292,
+          "l_max_bits_p95": 0.0893,
+          "observer_known_fraction": 0.5,
+          "query_pairs_evaluated": 4000
+        },
+        "known_75pct": {
+          "critical_band_mass_max": 0.121547,
+          "critical_band_mass_mean": 0.038366,
+          "critical_band_mass_p50": 0.031119,
+          "critical_band_mass_p95": 0.095344,
+          "l_max_bits_max": 0.16549,
+          "l_max_bits_mean": 0.053447,
+          "l_max_bits_p95": 0.131384,
+          "observer_known_fraction": 0.75,
+          "query_pairs_evaluated": 4000
+        },
+        "known_90pct": {
+          "critical_band_mass_max": 0.203694,
+          "critical_band_mass_mean": 0.060487,
+          "critical_band_mass_p50": 0.049368,
+          "critical_band_mass_p95": 0.154482,
+          "l_max_bits_max": 0.267469,
+          "l_max_bits_mean": 0.082547,
+          "l_max_bits_p95": 0.207246,
+          "observer_known_fraction": 0.9,
+          "query_pairs_evaluated": 4000
+        }
+      },
+      "by_shortfall_sigma_strata": {
+        "positive_shortfall_Q1": {
+          "a_pool_p50": 58073.5,
+          "count": 80,
+          "hold_wait_s": 2587.2,
+          "pool_wait_s": 0.0,
+          "share_pct": 4.0,
+          "sigma_max": 25872,
+          "sigma_p50": 10251.5,
+          "used_pool_count": 80,
+          "wait_saved_s": 2587.2
+        },
+        "positive_shortfall_Q2": {
+          "a_pool_p50": 56595.0,
+          "count": 79,
+          "hold_wait_s": 8203.91,
+          "pool_wait_s": 0.0,
+          "share_pct": 3.95,
+          "sigma_max": 48043,
+          "sigma_p50": 35726.0,
+          "used_pool_count": 79,
+          "wait_saved_s": 8203.91
+        },
+        "positive_shortfall_Q3": {
+          "a_pool_p50": 52122.0,
+          "count": 79,
+          "hold_wait_s": 5407.9,
+          "pool_wait_s": 2185.51,
+          "share_pct": 3.95,
+          "sigma_max": 52507,
+          "sigma_p50": 51887.0,
+          "used_pool_count": 40,
+          "wait_saved_s": 3222.39
+        },
+        "positive_shortfall_Q4": {
+          "a_pool_p50": 53143.0,
+          "count": 79,
+          "hold_wait_s": 6984.0,
+          "pool_wait_s": 2565.44,
+          "share_pct": 3.95,
+          "sigma_max": 56328,
+          "sigma_p50": 53214.0,
+          "used_pool_count": 49,
+          "wait_saved_s": 4418.56
+        },
+        "zero_shortfall_B_base_sufficient": {
+          "a_pool_p50": 14998.0,
+          "count": 1683,
+          "hold_wait_s": 1.58,
+          "pool_wait_s": 0.0,
+          "share_pct": 84.15,
+          "sigma_max": 0,
+          "sigma_p50": 0.0,
+          "used_pool_count": 2,
+          "wait_saved_s": 1.58
+        }
+      },
+      "by_slack_Z_zone_across_active_query_pairs": {
+        "ample_slack_count": 102627,
+        "ample_slack_pct": 51.3038,
+        "critical_band_count": 44772,
+        "critical_band_pct": 22.3817,
+        "deep_deficit_count": 52639,
+        "deep_deficit_pct": 26.3145,
+        "empirical_flip_count": 44772,
+        "empirical_flip_rate_pct": 22.3817,
+        "singleton_or_constant_class_count": 314694,
+        "total_nontrivial_active_query_pairs": 200038
+      },
+      "total_pool_queries": 456,
+      "total_wait_hold_s": 23184.59,
+      "total_wait_pool_s": 4750.95,
+      "total_wait_saved_s": 18433.64,
+      "wait_saving_decomposition_by_critical_exposure": {
+        "non_queried_arrivals_count": 1749,
+        "queried_arrivals_with_critical_trip_count": 70,
+        "queried_arrivals_zero_critical_trips_count": 181,
+        "wait_saved_by_critical_queried_arrivals_s": 4768.05,
+        "wait_saved_by_downstream_non_queried_arrivals_s": 0.0,
+        "wait_saved_by_zero_critical_queried_arrivals_s": 13665.59
+      }
+    },
+    "taiwan_morning_replenished_30m": {
+      "b0": 1110025,
+      "b_hold": 1233361,
+      "budget_pct": 90,
+      "by_observer_known_fraction": {
+        "known_0pct": {
+          "critical_band_mass_max": 0.003805,
+          "critical_band_mass_mean": 0.000168,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.0012,
+          "l_max_bits_max": 0.005479,
+          "l_max_bits_mean": 0.000242,
+          "l_max_bits_p95": 0.00173,
+          "observer_known_fraction": 0.0,
+          "query_pairs_evaluated": 4000
+        },
+        "known_100pct": {
+          "critical_band_mass_max": 1.0,
+          "critical_band_mass_mean": 0.18275,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 1.0,
+          "l_max_bits_max": 1.0,
+          "l_max_bits_mean": 0.18275,
+          "l_max_bits_p95": 1.0,
+          "observer_known_fraction": 1.0,
+          "query_pairs_evaluated": 4000
+        },
+        "known_25pct": {
+          "critical_band_mass_max": 0.008279,
+          "critical_band_mass_mean": 0.000428,
+          "critical_band_mass_p50": 0.0,
+          "critical_band_mass_p95": 0.003005,
+          "l_max_bits_max": 0.011895,
+          "l_max_bits_mean": 0.000617,
+          "l_max_bits_p95": 0.004328,
+          "observer_known_fraction": 0.25,
+          "query_pairs_evaluated": 4000
+        },
+        "known_50pct": {
+          "critical_band_mass_max": 0.018921,
+          "critical_band_mass_mean": 0.001251,
+          "critical_band_mass_p50": 7e-06,
+          "critical_band_mass_p95": 0.007959,
+          "l_max_bits_max": 0.027043,
+          "l_max_bits_mean": 0.001799,
+          "l_max_bits_p95": 0.011437,
+          "observer_known_fraction": 0.5,
+          "query_pairs_evaluated": 4000
+        },
+        "known_75pct": {
+          "critical_band_mass_max": 0.047976,
+          "critical_band_mass_mean": 0.004954,
+          "critical_band_mass_p50": 0.000487,
+          "critical_band_mass_p95": 0.02491,
+          "l_max_bits_max": 0.067606,
+          "l_max_bits_mean": 0.007077,
+          "l_max_bits_p95": 0.035497,
+          "observer_known_fraction": 0.75,
+          "query_pairs_evaluated": 4000
+        },
+        "known_90pct": {
+          "critical_band_mass_max": 0.098745,
+          "critical_band_mass_mean": 0.018558,
+          "critical_band_mass_p50": 0.006833,
+          "critical_band_mass_p95": 0.071144,
+          "l_max_bits_max": 0.135857,
+          "l_max_bits_mean": 0.02616,
+          "l_max_bits_p95": 0.099153,
+          "observer_known_fraction": 0.9,
+          "query_pairs_evaluated": 4000
+        }
+      },
+      "by_shortfall_sigma_strata": {
+        "positive_shortfall_Q1": {
+          "a_pool_p50": 28595.5,
+          "count": 50,
+          "hold_wait_s": 3880.5,
+          "pool_wait_s": 36.29,
+          "share_pct": 2.5,
+          "sigma_max": 30298,
+          "sigma_p50": 15565.0,
+          "used_pool_count": 50,
+          "wait_saved_s": 3844.21
+        },
+        "positive_shortfall_Q2": {
+          "a_pool_p50": 31973.0,
+          "count": 50,
+          "hold_wait_s": 6819.5,
+          "pool_wait_s": 1841.22,
+          "share_pct": 2.5,
+          "sigma_max": 33512,
+          "sigma_p50": 32236.5,
+          "used_pool_count": 50,
+          "wait_saved_s": 4978.28
+        },
+        "positive_shortfall_Q3": {
+          "a_pool_p50": 35007.5,
+          "count": 50,
+          "hold_wait_s": 9118.5,
+          "pool_wait_s": 4072.44,
+          "share_pct": 2.5,
+          "sigma_max": 35839,
+          "sigma_p50": 34876.0,
+          "used_pool_count": 50,
+          "wait_saved_s": 5046.06
+        },
+        "positive_shortfall_Q4": {
+          "a_pool_p50": 37798.0,
+          "count": 50,
+          "hold_wait_s": 11060.5,
+          "pool_wait_s": 5501.57,
+          "share_pct": 2.5,
+          "sigma_max": 40243,
+          "sigma_p50": 37548.0,
+          "used_pool_count": 50,
+          "wait_saved_s": 5558.93
+        },
+        "zero_shortfall_B_base_sufficient": {
+          "a_pool_p50": 2909.0,
+          "count": 1800,
+          "hold_wait_s": 36.58,
+          "pool_wait_s": 0.0,
+          "share_pct": 90.0,
+          "sigma_max": 0,
+          "sigma_p50": 0.0,
+          "used_pool_count": 2,
+          "wait_saved_s": 36.58
+        }
+      },
+      "by_slack_Z_zone_across_active_query_pairs": {
+        "ample_slack_count": 76466,
+        "ample_slack_pct": 40.1873,
+        "critical_band_count": 31942,
+        "critical_band_pct": 16.7874,
+        "deep_deficit_count": 81866,
+        "deep_deficit_pct": 43.0253,
+        "empirical_flip_count": 31942,
+        "empirical_flip_rate_pct": 16.7874,
+        "singleton_or_constant_class_count": 580799,
+        "total_nontrivial_active_query_pairs": 190274
+      },
+      "total_pool_queries": 423,
+      "total_wait_hold_s": 30915.58,
+      "total_wait_pool_s": 11451.52,
+      "total_wait_saved_s": 19464.06,
+      "wait_saving_decomposition_by_critical_exposure": {
+        "non_queried_arrivals_count": 1798,
+        "queried_arrivals_with_critical_trip_count": 142,
+        "queried_arrivals_zero_critical_trips_count": 60,
+        "wait_saved_by_critical_queried_arrivals_s": 14717.14,
+        "wait_saved_by_downstream_non_queried_arrivals_s": 0.0,
+        "wait_saved_by_zero_critical_queried_arrivals_s": 4746.92
+      }
+    }
+  },
+  "part3_equal_total_capital_cost_comparison": {
+    "rome_radius2_8slot_no_refill": {
+      "all_public_reserve_identities_exact": true,
+      "b_hold_zero_wait": 957542,
+      "by_matched_B_eff": {
+        "B_eff_85pct": {
+          "B_eff_pct_of_hold": 85.0,
+          "B_eff_units": 813911,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1341577313.2,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 143.158,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 8574.027,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 276,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 20,
+                "critical_band_rate_pct": 37.037,
+                "nontrivial_query_pairs": 54,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.843,
+              "locked_area_unit_s": 914375495.18,
+              "overdrafts": 0,
+              "pool_queries_total": 160,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 49.51,
+              "wait_p95_admitted_s": 78.6078,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 4329.109,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 65,
+                "critical_band_rate_pct": 49.2424,
+                "nontrivial_query_pairs": 132,
+                "trips_ever_in_critical_band_pct": 5.1515
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.843,
+              "locked_area_unit_s": 914375495.18,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19151,
+              "pool_queries_total": 157,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 17.65,
+              "wait_p95_admitted_s": 92.0617,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 7061.131,
+              "zero_query_arrival_share_pct": 93.3333
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 766034,
+              "Bres_units": 47877,
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 40,
+                "critical_band_rate_pct": 36.6972,
+                "nontrivial_query_pairs": 109,
+                "trips_ever_in_critical_band_pct": 4.8485
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.843,
+              "locked_area_unit_s": 914375495.18,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 132,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 75.18,
+              "wait_p95_admitted_s": 14.1077,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2128.218,
+              "zero_query_arrival_share_pct": 93.3333
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 40,
+                "critical_band_rate_pct": 36.6972,
+                "nontrivial_query_pairs": 109,
+                "trips_ever_in_critical_band_pct": 4.8485
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.843,
+              "locked_area_unit_s": 914375495.18,
+              "overdrafts": 0,
+              "pool_queries_total": 132,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 75.18,
+              "wait_p95_admitted_s": 14.1077,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2128.218,
+              "zero_query_arrival_share_pct": 93.3333
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 80,
+            "B0_units": 766034,
+            "Bres_pct": 5,
+            "Bres_units": 47877
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 261,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1268707609.2,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 766034,
+              "unserved": 69,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 50.431,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 4817.269,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 261,
+              "critical_band_exposure": {
+                "critical_band_pairs": 14,
+                "critical_band_rate_pct": 28.5714,
+                "nontrivial_query_pairs": 49,
+                "trips_ever_in_critical_band_pct": 1.8182
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.873,
+              "locked_area_unit_s": 864334645.05,
+              "overdrafts": 0,
+              "pool_queries_total": 109,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 766034,
+              "unserved": 69,
+              "wait_cut_vs_matched_hold_pct": 69.7,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 1459.77,
+              "zero_query_arrival_share_pct": 96.0606
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": -21.1
+          }
+        },
+        "B_eff_90pct": {
+          "B_eff_pct_of_hold": 90.0,
+          "B_eff_units": 861788,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1431445231.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 63.7632,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 5654.705,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 295,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 16,
+                "critical_band_rate_pct": 38.0952,
+                "nontrivial_query_pairs": 42,
+                "trips_ever_in_critical_band_pct": 3.0303
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "overdrafts": 0,
+              "pool_queries_total": 134,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 29.51,
+              "wait_p95_admitted_s": 48.6,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 3986.017,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 42,
+                "critical_band_rate_pct": 50.6024,
+                "nontrivial_query_pairs": 83,
+                "trips_ever_in_critical_band_pct": 4.5455
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19151,
+              "pool_queries_total": 121,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 8.3,
+              "wait_p95_admitted_s": 32.6293,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 5185.211,
+              "zero_query_arrival_share_pct": 92.4242
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 813911,
+              "Bres_units": 47877,
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 28,
+                "critical_band_rate_pct": 40.5797,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 104,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 53.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2628.017,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 28,
+                "critical_band_rate_pct": 40.5797,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "overdrafts": 0,
+              "pool_queries_total": 104,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 53.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2628.017,
+              "zero_query_arrival_share_pct": 93.6364
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 85,
+            "B0_units": 813911,
+            "Bres_pct": 5,
+            "Bres_units": 47877
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1341577313.2,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 143.158,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 8574.027,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 276,
+              "critical_band_exposure": {
+                "critical_band_pairs": 40,
+                "critical_band_rate_pct": 36.6972,
+                "nontrivial_query_pairs": 109,
+                "trips_ever_in_critical_band_pct": 4.8485
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.843,
+              "locked_area_unit_s": 914375495.18,
+              "overdrafts": 0,
+              "pool_queries_total": 132,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 813911,
+              "unserved": 54,
+              "wait_cut_vs_matched_hold_pct": 75.18,
+              "wait_p95_admitted_s": 14.1077,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2128.218,
+              "zero_query_arrival_share_pct": 93.3333
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 21.21
+          }
+        },
+        "B_eff_92pct": {
+          "B_eff_pct_of_hold": 92.0,
+          "B_eff_units": 880939,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 301,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1459113753.2,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 880939,
+              "unserved": 29,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 4282.959,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 301,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 16,
+                "critical_band_rate_pct": 72.7273,
+                "nontrivial_query_pairs": 22,
+                "trips_ever_in_critical_band_pct": 3.3333
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.811,
+              "locked_area_unit_s": 994949081.24,
+              "overdrafts": 0,
+              "pool_queries_total": 85,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 880939,
+              "unserved": 29,
+              "wait_cut_vs_matched_hold_pct": 72.02,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 1198.477,
+              "zero_query_arrival_share_pct": 96.3636
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 301,
+              "critical_band_exposure": {
+                "critical_band_pairs": 40,
+                "critical_band_rate_pct": 86.9565,
+                "nontrivial_query_pairs": 46,
+                "trips_ever_in_critical_band_pct": 3.6364
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.811,
+              "locked_area_unit_s": 994949081.24,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19151,
+              "pool_queries_total": 85,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 880939,
+              "unserved": 29,
+              "wait_cut_vs_matched_hold_pct": 10.4,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 3837.465,
+              "zero_query_arrival_share_pct": 96.0606
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 861788,
+              "Bres_units": 19151,
+              "admitted": 301,
+              "critical_band_exposure": {
+                "critical_band_pairs": 24,
+                "critical_band_rate_pct": 63.1579,
+                "nontrivial_query_pairs": 38,
+                "trips_ever_in_critical_band_pct": 3.3333
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.811,
+              "locked_area_unit_s": 994949081.24,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 61,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 880939,
+              "unserved": 29,
+              "wait_cut_vs_matched_hold_pct": 90.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 405.477,
+              "zero_query_arrival_share_pct": 96.3636
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 301,
+              "critical_band_exposure": {
+                "critical_band_pairs": 24,
+                "critical_band_rate_pct": 63.1579,
+                "nontrivial_query_pairs": 38,
+                "trips_ever_in_critical_band_pct": 3.3333
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.811,
+              "locked_area_unit_s": 994949081.24,
+              "overdrafts": 0,
+              "pool_queries_total": 61,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 880939,
+              "unserved": 29,
+              "wait_cut_vs_matched_hold_pct": 90.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 405.477,
+              "zero_query_arrival_share_pct": 96.3636
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 861788,
+            "Bres_pct": 2,
+            "Bres_units": 19151
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1431445231.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 63.7632,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 5654.705,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 28,
+                "critical_band_rate_pct": 40.5797,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "overdrafts": 0,
+              "pool_queries_total": 104,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 53.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2628.017,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 41.35
+          }
+        },
+        "B_eff_95pct": {
+          "B_eff_pct_of_hold": 95.0,
+          "B_eff_units": 909665,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 319,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1549148118.0,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 909665,
+              "unserved": 11,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 26.431,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 319,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 1,
+                "critical_band_rate_pct": 16.6667,
+                "nontrivial_query_pairs": 6,
+                "trips_ever_in_critical_band_pct": 0.303
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.829,
+              "locked_area_unit_s": 1056075036.93,
+              "overdrafts": 0,
+              "pool_queries_total": 20,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 909665,
+              "unserved": 11,
+              "wait_cut_vs_matched_hold_pct": -737.94,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 19.0,
+              "wait_total_s": 221.477,
+              "zero_query_arrival_share_pct": 98.7879
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 319,
+              "critical_band_exposure": {
+                "critical_band_pairs": 1,
+                "critical_band_rate_pct": 20.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.303
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.829,
+              "locked_area_unit_s": 1056075036.93,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19151,
+              "pool_queries_total": 14,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 909665,
+              "unserved": 11,
+              "wait_cut_vs_matched_hold_pct": 41.44,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 15.477,
+              "zero_query_arrival_share_pct": 98.7879
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 861788,
+              "Bres_units": 47877,
+              "admitted": 319,
+              "critical_band_exposure": {
+                "critical_band_pairs": 1,
+                "critical_band_rate_pct": 20.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.303
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.829,
+              "locked_area_unit_s": 1056075036.93,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 14,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 909665,
+              "unserved": 11,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.7879
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 319,
+              "critical_band_exposure": {
+                "critical_band_pairs": 1,
+                "critical_band_rate_pct": 20.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.303
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.829,
+              "locked_area_unit_s": 1056075036.93,
+              "overdrafts": 0,
+              "pool_queries_total": 14,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 909665,
+              "unserved": 11,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.7879
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 861788,
+            "Bres_pct": 5,
+            "Bres_units": 47877
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1431445231.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 63.7632,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 5654.705,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 28,
+                "critical_band_rate_pct": 40.5797,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "overdrafts": 0,
+              "pool_queries_total": 104,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 53.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2628.017,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 86.54
+          }
+        },
+        "B_eff_98pct": {
+          "B_eff_pct_of_hold": 98.0,
+          "B_eff_units": 938391,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 329,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1594219654.0,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 938391,
+              "unserved": 1,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1486.465,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 329,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 10,
+                "critical_band_rate_pct": 71.4286,
+                "nontrivial_query_pairs": 14,
+                "trips_ever_in_critical_band_pct": 2.1212
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.834,
+              "locked_area_unit_s": 1086721751.69,
+              "overdrafts": 0,
+              "pool_queries_total": 17,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 938391,
+              "unserved": 1,
+              "wait_cut_vs_matched_hold_pct": 46.86,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 789.908,
+              "zero_query_arrival_share_pct": 97.2727
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 329,
+              "critical_band_exposure": {
+                "critical_band_pairs": 17,
+                "critical_band_rate_pct": 56.6667,
+                "nontrivial_query_pairs": 30,
+                "trips_ever_in_critical_band_pct": 2.1212
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.834,
+              "locked_area_unit_s": 1086721751.69,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19151,
+              "pool_queries_total": 47,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 938391,
+              "unserved": 1,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1486.465,
+              "zero_query_arrival_share_pct": 96.9697
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 861788,
+              "Bres_units": 76603,
+              "admitted": 329,
+              "critical_band_exposure": {
+                "critical_band_pairs": 9,
+                "critical_band_rate_pct": 69.2308,
+                "nontrivial_query_pairs": 13,
+                "trips_ever_in_critical_band_pct": 1.5152
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.834,
+              "locked_area_unit_s": 1086721751.69,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 21,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 938391,
+              "unserved": 1,
+              "wait_cut_vs_matched_hold_pct": 73.2,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 398.339,
+              "zero_query_arrival_share_pct": 97.8788
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 329,
+              "critical_band_exposure": {
+                "critical_band_pairs": 9,
+                "critical_band_rate_pct": 69.2308,
+                "nontrivial_query_pairs": 13,
+                "trips_ever_in_critical_band_pct": 1.5152
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.834,
+              "locked_area_unit_s": 1086721751.69,
+              "overdrafts": 0,
+              "pool_queries_total": 21,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 938391,
+              "unserved": 1,
+              "wait_cut_vs_matched_hold_pct": 73.2,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 398.339,
+              "zero_query_arrival_share_pct": 97.8788
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 861788,
+            "Bres_pct": 8,
+            "Bres_units": 76603
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1431445231.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 63.7632,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 5654.705,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 295,
+              "critical_band_exposure": {
+                "critical_band_pairs": 28,
+                "critical_band_rate_pct": 40.5797,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 3.9394
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.866,
+              "locked_area_unit_s": 975304573.26,
+              "overdrafts": 0,
+              "pool_queries_total": 104,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 861788,
+              "unserved": 35,
+              "wait_cut_vs_matched_hold_pct": 53.53,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 27436.0,
+              "wait_total_s": 2628.017,
+              "zero_query_arrival_share_pct": 93.6364
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 79.81
+          }
+        }
+      },
+      "refill_ms": 0
+    },
+    "rome_radius2_8slot_replenished_30m": {
+      "all_public_reserve_identities_exact": true,
+      "b_hold_zero_wait": 341656,
+      "by_matched_B_eff": {
+        "B_eff_85pct": {
+          "B_eff_pct_of_hold": 85.0,
+          "B_eff_units": 290408,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 15.3643,
+              "wait_p95_all_censored_s": 15.3643,
+              "wait_total_s": 668.436,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 330,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 61,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 15,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -13.55,
+              "wait_p95_admitted_s": 21.0,
+              "wait_p95_all_censored_s": 21.0,
+              "wait_total_s": 759.0,
+              "zero_query_arrival_share_pct": 95.4545
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 2,
+                "critical_band_rate_pct": 5.1282,
+                "nontrivial_query_pairs": 39,
+                "trips_ever_in_critical_band_pct": 0.6061
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 6833,
+              "pool_queries_total": 10,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9697
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 273325,
+              "Bres_units": 17083,
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 2,
+                "critical_band_rate_pct": 5.1282,
+                "nontrivial_query_pairs": 39,
+                "trips_ever_in_critical_band_pct": 0.6061
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 10,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9697
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 2,
+                "critical_band_rate_pct": 5.1282,
+                "nontrivial_query_pairs": 39,
+                "trips_ever_in_critical_band_pct": 0.6061
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 10,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9697
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 80,
+            "B0_units": 273325,
+            "Bres_pct": 5,
+            "Bres_units": 17083
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 273325,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 72.4704,
+              "wait_p95_all_censored_s": 72.4704,
+              "wait_total_s": 2184.93,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 19,
+                "critical_band_rate_pct": 27.5362,
+                "nontrivial_query_pairs": 69,
+                "trips_ever_in_critical_band_pct": 2.4242
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 19,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 273325,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 99.5,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 11.0,
+              "zero_query_arrival_share_pct": 95.4545
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 47.37
+          }
+        },
+        "B_eff_90pct": {
+          "B_eff_pct_of_hold": 90.0,
+          "B_eff_units": 307491,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307491,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 155.724,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 330,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 15,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 4,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307491,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -178.7,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 434.0,
+              "zero_query_arrival_share_pct": 98.7879
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 6833,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307491,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 290408,
+              "Bres_units": 17083,
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307491,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307491,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 85,
+            "B0_units": 290408,
+            "Bres_pct": 5,
+            "Bres_units": 17083
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 15.3643,
+              "wait_p95_all_censored_s": 15.3643,
+              "wait_total_s": 668.436,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 2,
+                "critical_band_rate_pct": 5.1282,
+                "nontrivial_query_pairs": 39,
+                "trips_ever_in_critical_band_pct": 0.6061
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 10,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 290408,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9697
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 50.0
+          }
+        },
+        "B_eff_92pct": {
+          "B_eff_pct_of_hold": 92.0,
+          "B_eff_units": 314323,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 314323,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 132.77,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 330,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 12,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 3,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 314323,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -226.88,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 434.0,
+              "zero_query_arrival_share_pct": 99.0909
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 6833,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 314323,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 307490,
+              "Bres_units": 6833,
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 314323,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 314323,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 307490,
+            "Bres_pct": 2,
+            "Bres_units": 6833
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 155.724,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 0.0
+          }
+        },
+        "B_eff_95pct": {
+          "B_eff_pct_of_hold": 95.0,
+          "B_eff_units": 324573,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 324573,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 20.477,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 330,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 324573,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -12.32,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 23.0,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 6833,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 324573,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 307490,
+              "Bres_units": 17083,
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 324573,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 324573,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 307490,
+            "Bres_pct": 5,
+            "Bres_units": 17083
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 155.724,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 80.0
+          }
+        },
+        "B_eff_98pct": {
+          "B_eff_pct_of_hold": 98.0,
+          "B_eff_units": 334822,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 334822,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 20.477,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 330,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 334822,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -12.32,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 23.0,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 6833,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 334822,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 307490,
+              "Bres_units": 27332,
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 334822,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 5,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 1,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 334822,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 99.697
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 307490,
+            "Bres_pct": 8,
+            "Bres_units": 27332
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1599278807.6,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 155.724,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 330,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 21,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 31.831,
+              "locked_area_unit_s": 1090204758.99,
+              "overdrafts": 0,
+              "pool_queries_total": 5,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 307490,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 98.4848
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 80.0
+          }
+        }
+      },
+      "refill_ms": 1800000
+    },
+    "taiwan_holdout_replenished_30m": {
+      "all_public_reserve_identities_exact": true,
+      "b_hold_zero_wait": 986665,
+      "by_matched_B_eff": {
+        "B_eff_85pct": {
+          "B_eff_pct_of_hold": 85.0,
+          "B_eff_units": 838665,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 170.0145,
+              "wait_p95_all_censored_s": 170.0145,
+              "wait_total_s": 51947.73,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 913,
+                "critical_band_rate_pct": 0.8301,
+                "nontrivial_query_pairs": 109991,
+                "trips_ever_in_critical_band_pct": 24.2
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 257,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 41.79,
+              "wait_p95_admitted_s": 109.0,
+              "wait_p95_all_censored_s": 109.0,
+              "wait_total_s": 30237.0,
+              "zero_query_arrival_share_pct": 87.3
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 330074,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19733,
+              "pool_queries_total": 766,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 42.35,
+              "wait_p95_admitted_s": 126.29,
+              "wait_p95_all_censored_s": 126.29,
+              "wait_total_s": 29946.09,
+              "zero_query_arrival_share_pct": 85.9
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 789332,
+              "Bres_units": 49333,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 82582,
+                "critical_band_rate_pct": 26.5863,
+                "nontrivial_query_pairs": 310619,
+                "trips_ever_in_critical_band_pct": 30.3
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 717,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 60.5,
+              "wait_p95_admitted_s": 90.3255,
+              "wait_p95_all_censored_s": 90.3255,
+              "wait_total_s": 20520.32,
+              "zero_query_arrival_share_pct": 84.2
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 82582,
+                "critical_band_rate_pct": 26.5863,
+                "nontrivial_query_pairs": 310619,
+                "trips_ever_in_critical_band_pct": 30.3
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 717,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 60.5,
+              "wait_p95_admitted_s": 90.3255,
+              "wait_p95_all_censored_s": 90.3255,
+              "wait_total_s": 20520.32,
+              "zero_query_arrival_share_pct": 84.2
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 80,
+            "B0_units": 789332,
+            "Bres_pct": 5,
+            "Bres_units": 49333
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 789332,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 246.0145,
+              "wait_p95_all_censored_s": 246.0145,
+              "wait_total_s": 91284.46,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 119889,
+                "critical_band_rate_pct": 29.5824,
+                "nontrivial_query_pairs": 405271,
+                "trips_ever_in_critical_band_pct": 33.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 957,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 789332,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 48.22,
+              "wait_p95_admitted_s": 165.0,
+              "wait_p95_all_censored_s": 165.0,
+              "wait_total_s": 47270.75,
+              "zero_query_arrival_share_pct": 82.25
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 25.08
+          }
+        },
+        "B_eff_90pct": {
+          "B_eff_pct_of_hold": 90.0,
+          "B_eff_units": 887998,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 96.3255,
+              "wait_p95_all_censored_s": 96.3255,
+              "wait_total_s": 23184.59,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 602,
+                "critical_band_rate_pct": 0.7479,
+                "nontrivial_query_pairs": 80489,
+                "trips_ever_in_critical_band_pct": 18.75
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 185,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 46.93,
+              "wait_p95_admitted_s": 50.05,
+              "wait_p95_all_censored_s": 50.05,
+              "wait_total_s": 12303.0,
+              "zero_query_arrival_share_pct": 90.8
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 219116,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19733,
+              "pool_queries_total": 500,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 58.11,
+              "wait_p95_admitted_s": 48.0145,
+              "wait_p95_all_censored_s": 48.0145,
+              "wait_total_s": 9711.3,
+              "zero_query_arrival_share_pct": 88.9
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 838665,
+              "Bres_units": 49333,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 44772,
+                "critical_band_rate_pct": 22.3817,
+                "nontrivial_query_pairs": 200038,
+                "trips_ever_in_critical_band_pct": 26.15
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 456,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 79.51,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 87.45
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 44772,
+                "critical_band_rate_pct": 22.3817,
+                "nontrivial_query_pairs": 200038,
+                "trips_ever_in_critical_band_pct": 26.15
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 456,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 79.51,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 87.45
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 85,
+            "B0_units": 838665,
+            "Bres_pct": 5,
+            "Bres_units": 49333
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 170.0145,
+              "wait_p95_all_censored_s": 170.0145,
+              "wait_total_s": 51947.73,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 82582,
+                "critical_band_rate_pct": 26.5863,
+                "nontrivial_query_pairs": 310619,
+                "trips_ever_in_critical_band_pct": 30.3
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 717,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 838665,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 60.5,
+              "wait_p95_admitted_s": 90.3255,
+              "wait_p95_all_censored_s": 90.3255,
+              "wait_total_s": 20520.32,
+              "zero_query_arrival_share_pct": 84.2
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 36.4
+          }
+        },
+        "B_eff_92pct": {
+          "B_eff_pct_of_hold": 92.0,
+          "B_eff_units": 907731,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 907731,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 69.0145,
+              "wait_p95_all_censored_s": 69.0145,
+              "wait_total_s": 14822.28,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 135,
+                "critical_band_rate_pct": 0.2059,
+                "nontrivial_query_pairs": 65569,
+                "trips_ever_in_critical_band_pct": 6.75
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 149,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 907731,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 46.79,
+              "wait_p95_admitted_s": 37.05,
+              "wait_p95_all_censored_s": 37.05,
+              "wait_total_s": 7887.0,
+              "zero_query_arrival_share_pct": 92.55
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 170802,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19733,
+              "pool_queries_total": 387,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 907731,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 67.95,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 90.9
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 887998,
+              "Bres_units": 19733,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 24290,
+                "critical_band_rate_pct": 16.9064,
+                "nontrivial_query_pairs": 143673,
+                "trips_ever_in_critical_band_pct": 24.75
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 325,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 907731,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 88.25,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1742.12,
+              "zero_query_arrival_share_pct": 89.45
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 24290,
+                "critical_band_rate_pct": 16.9064,
+                "nontrivial_query_pairs": 143673,
+                "trips_ever_in_critical_band_pct": 24.75
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 325,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 907731,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 88.25,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1742.12,
+              "zero_query_arrival_share_pct": 89.45
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 887998,
+            "Bres_pct": 2,
+            "Bres_units": 19733
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 96.3255,
+              "wait_p95_all_censored_s": 96.3255,
+              "wait_total_s": 23184.59,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 44772,
+                "critical_band_rate_pct": 22.3817,
+                "nontrivial_query_pairs": 200038,
+                "trips_ever_in_critical_band_pct": 26.15
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 456,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 79.51,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 87.45
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 28.73
+          }
+        },
+        "B_eff_95pct": {
+          "B_eff_pct_of_hold": 95.0,
+          "B_eff_units": 937331,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 937331,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 27.29,
+              "wait_p95_all_censored_s": 27.29,
+              "wait_total_s": 5534.94,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 29009,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 65,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 937331,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 25.27,
+              "wait_p95_admitted_s": 20.0,
+              "wait_p95_all_censored_s": 20.0,
+              "wait_total_s": 4136.0,
+              "zero_query_arrival_share_pct": 96.75
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 100448,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19733,
+              "pool_queries_total": 225,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 937331,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 85.61,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 796.67,
+              "zero_query_arrival_share_pct": 93.25
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 887998,
+              "Bres_units": 49333,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 70652,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 159,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 937331,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 92.05
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 70652,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 159,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 937331,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 92.05
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 887998,
+            "Bres_pct": 5,
+            "Bres_units": 49333
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 96.3255,
+              "wait_p95_all_censored_s": 96.3255,
+              "wait_total_s": 23184.59,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 44772,
+                "critical_band_rate_pct": 22.3817,
+                "nontrivial_query_pairs": 200038,
+                "trips_ever_in_critical_band_pct": 26.15
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 456,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 79.51,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 87.45
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 65.13
+          }
+        },
+        "B_eff_98pct": {
+          "B_eff_pct_of_hold": 98.0,
+          "B_eff_units": 966931,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 966931,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1050.28,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 1796,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 4,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 966931,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -71.48,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1801.0,
+              "zero_query_arrival_share_pct": 99.8
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 28005,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 19733,
+              "pool_queries_total": 62,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 966931,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 887998,
+              "Bres_units": 78933,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 28005,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 62,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 966931,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 28005,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 62,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 966931,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 96.9
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 887998,
+            "Bres_pct": 8,
+            "Bres_units": 78933
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1504466799.81,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 96.3255,
+              "wait_p95_all_censored_s": 96.3255,
+              "wait_total_s": 23184.59,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 44772,
+                "critical_band_rate_pct": 22.3817,
+                "nontrivial_query_pairs": 200038,
+                "trips_ever_in_critical_band_pct": 26.15
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.489,
+              "locked_area_unit_s": 1406838088.41,
+              "overdrafts": 0,
+              "pool_queries_total": 456,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 887998,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 79.51,
+              "wait_p95_admitted_s": 19.29,
+              "wait_p95_all_censored_s": 19.29,
+              "wait_total_s": 4750.95,
+              "zero_query_arrival_share_pct": 87.45
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 86.4
+          }
+        }
+      },
+      "refill_ms": 1800000
+    },
+    "taiwan_morning_replenished_30m": {
+      "all_public_reserve_identities_exact": true,
+      "b_hold_zero_wait": 1233361,
+      "by_matched_B_eff": {
+        "B_eff_85pct": {
+          "B_eff_pct_of_hold": 85.0,
+          "B_eff_units": 1048357,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 260.29,
+              "wait_p95_all_censored_s": 260.29,
+              "wait_total_s": 63881.45,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 489,
+                "critical_band_rate_pct": 0.3068,
+                "nontrivial_query_pairs": 159397,
+                "trips_ever_in_critical_band_pct": 14.1
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 298,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 33.6,
+              "wait_p95_admitted_s": 182.0,
+              "wait_p95_all_censored_s": 182.0,
+              "wait_total_s": 42419.0,
+              "zero_query_arrival_share_pct": 85.3
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 376639,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 24667,
+              "pool_queries_total": 730,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 31.82,
+              "wait_p95_admitted_s": 179.29,
+              "wait_p95_all_censored_s": 179.29,
+              "wait_total_s": 43555.36,
+              "zero_query_arrival_share_pct": 84.75
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 986689,
+              "Bres_units": 61668,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 55978,
+                "critical_band_rate_pct": 16.9607,
+                "nontrivial_query_pairs": 330046,
+                "trips_ever_in_critical_band_pct": 41.45
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 675,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 49.6,
+              "wait_p95_admitted_s": 143.34,
+              "wait_p95_all_censored_s": 143.34,
+              "wait_total_s": 32193.66,
+              "zero_query_arrival_share_pct": 84.75
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 55978,
+                "critical_band_rate_pct": 16.9607,
+                "nontrivial_query_pairs": 330046,
+                "trips_ever_in_critical_band_pct": 41.45
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 675,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 49.6,
+              "wait_p95_admitted_s": 143.34,
+              "wait_p95_all_censored_s": 143.34,
+              "wait_total_s": 32193.66,
+              "zero_query_arrival_share_pct": 84.75
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 80,
+            "B0_units": 986689,
+            "Bres_pct": 5,
+            "Bres_units": 61668
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 986689,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 353.34,
+              "wait_p95_all_censored_s": 353.34,
+              "wait_total_s": 108352.19,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 84490,
+                "critical_band_rate_pct": 18.0501,
+                "nontrivial_query_pairs": 468087,
+                "trips_ever_in_critical_band_pct": 46.4
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 911,
+              "total_capital_pct_of_hold": 80.0,
+              "total_committed_capital_B_eff": 986689,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 41.12,
+              "wait_p95_admitted_s": 231.29,
+              "wait_p95_all_censored_s": 231.29,
+              "wait_total_s": 63798.93,
+              "zero_query_arrival_share_pct": 79.85
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 25.91
+          }
+        },
+        "B_eff_90pct": {
+          "B_eff_pct_of_hold": 90.0,
+          "B_eff_units": 1110025,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 153.29,
+              "wait_p95_all_censored_s": 153.29,
+              "wait_total_s": 30915.58,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 294,
+                "critical_band_rate_pct": 0.3016,
+                "nontrivial_query_pairs": 97469,
+                "trips_ever_in_critical_band_pct": 13.25
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 198,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 42.75,
+              "wait_p95_admitted_s": 78.0,
+              "wait_p95_all_censored_s": 78.0,
+              "wait_total_s": 17698.0,
+              "zero_query_arrival_share_pct": 90.25
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 230729,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 24667,
+              "pool_queries_total": 483,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 40.81,
+              "wait_p95_admitted_s": 99.3255,
+              "wait_p95_all_censored_s": 99.3255,
+              "wait_total_s": 18298.77,
+              "zero_query_arrival_share_pct": 89.9
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 1048357,
+              "Bres_units": 61668,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 31942,
+                "critical_band_rate_pct": 16.7874,
+                "nontrivial_query_pairs": 190274,
+                "trips_ever_in_critical_band_pct": 32.5
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 423,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 62.96,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 89.9
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 31942,
+                "critical_band_rate_pct": 16.7874,
+                "nontrivial_query_pairs": 190274,
+                "trips_ever_in_critical_band_pct": 32.5
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 423,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 62.96,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 89.9
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 85,
+            "B0_units": 1048357,
+            "Bres_pct": 5,
+            "Bres_units": 61668
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 260.29,
+              "wait_p95_all_censored_s": 260.29,
+              "wait_total_s": 63881.45,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 55978,
+                "critical_band_rate_pct": 16.9607,
+                "nontrivial_query_pairs": 330046,
+                "trips_ever_in_critical_band_pct": 41.45
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 675,
+              "total_capital_pct_of_hold": 85.0,
+              "total_committed_capital_B_eff": 1048357,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 49.6,
+              "wait_p95_admitted_s": 143.34,
+              "wait_p95_all_censored_s": 143.34,
+              "wait_total_s": 32193.66,
+              "zero_query_arrival_share_pct": 84.75
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 37.33
+          }
+        },
+        "B_eff_92pct": {
+          "B_eff_pct_of_hold": 92.0,
+          "B_eff_units": 1134692,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 1134692,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 116.34,
+              "wait_p95_all_censored_s": 116.34,
+              "wait_total_s": 20962.56,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 265,
+                "critical_band_rate_pct": 0.3519,
+                "nontrivial_query_pairs": 75300,
+                "trips_ever_in_critical_band_pct": 8.25
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 162,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 1134692,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 50.65,
+              "wait_p95_admitted_s": 58.05,
+              "wait_p95_all_censored_s": 58.05,
+              "wait_total_s": 10346.0,
+              "zero_query_arrival_share_pct": 92.0
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 178595,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 24667,
+              "pool_queries_total": 385,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 1134692,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 45.37,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 91.8
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 1110025,
+              "Bres_units": 24667,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 22102,
+                "critical_band_rate_pct": 15.6099,
+                "nontrivial_query_pairs": 141590,
+                "trips_ever_in_critical_band_pct": 29.7
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 327,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 1134692,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 71.25,
+              "wait_p95_admitted_s": 15.0145,
+              "wait_p95_all_censored_s": 15.0145,
+              "wait_total_s": 6026.82,
+              "zero_query_arrival_share_pct": 91.8
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 22102,
+                "critical_band_rate_pct": 15.6099,
+                "nontrivial_query_pairs": 141590,
+                "trips_ever_in_critical_band_pct": 29.7
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 327,
+              "total_capital_pct_of_hold": 92.0,
+              "total_committed_capital_B_eff": 1134692,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 71.25,
+              "wait_p95_admitted_s": 15.0145,
+              "wait_p95_all_censored_s": 15.0145,
+              "wait_total_s": 6026.82,
+              "zero_query_arrival_share_pct": 91.8
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 1110025,
+            "Bres_pct": 2,
+            "Bres_units": 24667
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 153.29,
+              "wait_p95_all_censored_s": 153.29,
+              "wait_total_s": 30915.58,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 31942,
+                "critical_band_rate_pct": 16.7874,
+                "nontrivial_query_pairs": 190274,
+                "trips_ever_in_critical_band_pct": 32.5
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 423,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 62.96,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 89.9
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 22.7
+          }
+        },
+        "B_eff_95pct": {
+          "B_eff_pct_of_hold": 95.0,
+          "B_eff_units": 1171693,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 1171693,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 12.44,
+              "wait_p95_all_censored_s": 12.44,
+              "wait_total_s": 9121.16,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 44538,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 102,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 1171693,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 59.88,
+              "wait_p95_admitted_s": 1.0,
+              "wait_p95_all_censored_s": 1.0,
+              "wait_total_s": 3659.0,
+              "zero_query_arrival_share_pct": 94.9
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 105395,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 24667,
+              "pool_queries_total": 240,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 1171693,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 57.3,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 3894.47,
+              "zero_query_arrival_share_pct": 94.8
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 1110025,
+              "Bres_units": 61668,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 8375,
+                "critical_band_rate_pct": 12.0122,
+                "nontrivial_query_pairs": 69721,
+                "trips_ever_in_critical_band_pct": 20.55
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 174,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 1171693,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 90.07,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 905.77,
+              "zero_query_arrival_share_pct": 94.8
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 8375,
+                "critical_band_rate_pct": 12.0122,
+                "nontrivial_query_pairs": 69721,
+                "trips_ever_in_critical_band_pct": 20.55
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 174,
+              "total_capital_pct_of_hold": 95.0,
+              "total_committed_capital_B_eff": 1171693,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 90.07,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 905.77,
+              "zero_query_arrival_share_pct": 94.8
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 1110025,
+            "Bres_pct": 5,
+            "Bres_units": 61668
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 153.29,
+              "wait_p95_all_censored_s": 153.29,
+              "wait_total_s": 30915.58,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 31942,
+                "critical_band_rate_pct": 16.7874,
+                "nontrivial_query_pairs": 190274,
+                "trips_ever_in_critical_band_pct": 32.5
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 423,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 62.96,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 89.9
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 58.87
+          }
+        },
+        "B_eff_98pct": {
+          "B_eff_pct_of_hold": 98.0,
+          "B_eff_units": 1208694,
+          "arms_at_identical_B_eff": {
+            "Hold": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 1208694,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 1917.89,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_60s_Shortfall_Batching": {
+              "admitted": 2000,
+              "batch_window_s": 60,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 10406,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 22,
+              "shortfall_only": true,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 1208694,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": -7.51,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 2062.0,
+              "zero_query_arrival_share_pct": 98.9
+            },
+            "Pool_Mode_I_Guard_Margin_2pct": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 27462,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Same total capital B_eff; suppresses marginal critical-band queries by requiring A_pool >= sigma + 2%*B_hold.",
+              "overdrafts": 0,
+              "pool_guard_margin_units": 24667,
+              "pool_queries_total": 69,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 1208694,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 90.98,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 173.03,
+              "zero_query_arrival_share_pct": 97.95
+            },
+            "Pool_Mode_I_Public_Reserve_Bres": {
+              "B0_units": 1110025,
+              "Bres_units": 98669,
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 15879,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "note": "Fungible public reserve B_res added to B_0 gives B_base(0) = B_0 + B_res = B_eff, strictly matching Pool Mode I Raw at B_eff.",
+              "overdrafts": 0,
+              "pool_queries_total": 41,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 1208694,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 97.95
+            },
+            "Pool_Mode_I_Raw": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 15879,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 41,
+              "total_capital_pct_of_hold": 98.0,
+              "total_committed_capital_B_eff": 1208694,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 100.0,
+              "wait_p95_admitted_s": 0.0,
+              "wait_p95_all_censored_s": 0.0,
+              "wait_total_s": 0.0,
+              "zero_query_arrival_share_pct": 97.95
+            }
+          },
+          "decomposition_B0_plus_Bres": {
+            "B0_pct": 90,
+            "B0_units": 1110025,
+            "Bres_pct": 8,
+            "Bres_units": 98669
+          },
+          "public_reserve_equals_raw_at_B_eff_exact": true,
+          "reference_lower_capital_B0_arms": {
+            "Hold_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 0,
+                "critical_band_rate_pct": 0.0,
+                "nontrivial_query_pairs": 0,
+                "trips_ever_in_critical_band_pct": 0.0
+              },
+              "locked_area_saving_vs_matched_hold_pct": 0.0,
+              "locked_area_unit_s": 1098765758.68,
+              "overdrafts": 0,
+              "pool_queries_total": 0,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 0.0,
+              "wait_p95_admitted_s": 153.29,
+              "wait_p95_all_censored_s": 153.29,
+              "wait_total_s": 30915.58,
+              "zero_query_arrival_share_pct": 100.0
+            },
+            "Pool_Mode_I_Raw_at_B0": {
+              "admitted": 2000,
+              "critical_band_exposure": {
+                "critical_band_pairs": 31942,
+                "critical_band_rate_pct": 16.7874,
+                "nontrivial_query_pairs": 190274,
+                "trips_ever_in_critical_band_pct": 32.5
+              },
+              "locked_area_saving_vs_matched_hold_pct": 6.454,
+              "locked_area_unit_s": 1027849376.25,
+              "overdrafts": 0,
+              "pool_queries_total": 423,
+              "total_capital_pct_of_hold": 90.0,
+              "total_committed_capital_B_eff": 1110025,
+              "unserved": 0,
+              "wait_cut_vs_matched_hold_pct": 62.96,
+              "wait_p95_admitted_s": 62.29,
+              "wait_p95_all_censored_s": 62.29,
+              "wait_total_s": 11451.52,
+              "zero_query_arrival_share_pct": 89.9
+            },
+            "query_reduction_adding_Bres_vs_Pool_B0_pct": 90.31
+          }
+        }
+      },
+      "refill_ms": 1800000
+    }
+  },
+  "schema": "perc.unified.task3.direction_a_band_and_cost.v1"
+}
